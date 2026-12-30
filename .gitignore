@@ -18,9 +18,14 @@ campuswoche/campuswoche-static/
 42volt/42volt-static/
 *.wpress
 *.sql
+!images/src/schema/*.sql
+!images/tools/tables.sql
 *.sql.gz
 *.zip
 *.php
+!images/**/*.php
+images/config.php
+images/data/
 
 # internal files
 campuswoche/campuswoche-src/content/eventfrog/

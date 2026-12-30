@@ -18,6 +18,9 @@ site = os.path.join(os.path.dirname(os.path.abspath(__file__)), sys.argv[sys.arg
 login = sys.argv[sys.argv.index("--login") + 1]
 keep = [sys.argv[i + 1].strip("/") for i, a in enumerate(sys.argv) if a == "--keep"]
 delete = "--delete" in sys.argv
+# the images site keeps photos and settings only on the server: never treat them as leftovers
+if os.path.basename(site.rstrip("/")) == "images":
+    keep += [p for b in ("", "new/") for p in (b + "data", b + "config.php")] + ["old", ".well-known"]
 
 local = set()
 for d, _, files in os.walk(site):

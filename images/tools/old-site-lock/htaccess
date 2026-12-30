@@ -1,0 +1,9 @@
+# Old picture site is closed (public monitor login, guessable passwords). The former file is .htaccess-old.
+<IfModule pagespeed_module>
+ModPagespeed off
+</IfModule>
+ErrorDocument 403 "Die Bilderseite der Campuswoche macht gerade Pause. / The Campuswoche picture site is taking a break."
+RewriteEngine On
+# certificate renewal must keep working; /new has its own .htaccess and is the place for the new site
+RewriteRule ^(\.well-known|new)(/|$) - [L]
+RewriteRule ^ - [F,L]

@@ -1,0 +1,12 @@
+name: images-test
+services:
+  db:
+    image: mariadb:11.4
+    environment: {MARIADB_ROOT_PASSWORD: test, MARIADB_DATABASE: images}
+    tmpfs: /var/lib/mysql
+  web:
+    build: .
+    depends_on: [db]
+    ports: ["127.0.0.1:8700:80"]
+    environment: {IMAGES_CONFIG: /var/www/html/tests/config.test.php}
+    volumes: ["..:/var/www/html:ro"]

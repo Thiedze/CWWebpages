@@ -1,0 +1,5 @@
+RewriteEngine On
+<IfModule pagespeed_module>
+ModPagespeed off
+</IfModule>
+Header set X-Robots-Tag "noindex"

@@ -53,12 +53,18 @@ def sha1(path):
     return h.hexdigest()
 
 
+ignore_file = os.path.join(site, ".deployignore")   # optional: paths inside the site that are never uploaded
+ignored = [l.strip().strip("/") for l in open(ignore_file)] if os.path.exists(ignore_file) else []
+ignored = [i for i in ignored if i and not i.startswith("#")]
+
 current = {}
 for d, _, files in os.walk(site):
     for f in files:
         if f != ".DS_Store":
             local = os.path.join(d, f)
-            current[os.path.relpath(local, site).replace(os.sep, "/")] = sha1(local)
+            rel = os.path.relpath(local, site).replace(os.sep, "/")
+            if not any(rel == i or rel.startswith(i + "/") for i in ignored):
+                current[rel] = sha1(local)
 
 
 def save(st):

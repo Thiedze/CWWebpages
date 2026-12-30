@@ -1,0 +1,12 @@
+# The FTP root is the web root, so everything except public/ is kept away from the browser here.
+<IfModule pagespeed_module>
+ModPagespeed off
+</IfModule>
+Options -Indexes
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} campuswoche\.de$ [NC]
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+RewriteRule ^\.well-known/ - [L]
+# every other path becomes public/..., so src/, data/, bin/ and config.php have no address
+RewriteRule ^(?!public/)(.*)$ public/$1 [L]

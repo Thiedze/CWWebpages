@@ -1,0 +1,6 @@
+# folders and files in images/ that deploy.py must never upload
+tests
+tools
+data
+config.php
+.deployignore

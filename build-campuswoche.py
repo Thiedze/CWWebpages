@@ -541,6 +541,13 @@ def program_view(prog, compact=False):
 sitemap = []
 
 
+def images_text(t):
+    """Texts between <!-- images --> and <!-- /images --> appear once the photo site is online (site.json images_online)."""
+    if site.get("images_online"):
+        return re.sub(r"<!-- /?images -->", "", t)
+    return re.sub(r"<!-- images -->.*?<!-- /images -->\n*", "", t, flags=re.S)
+
+
 def main():
     global TOOL
     TOOL = imgtool()
@@ -549,7 +556,7 @@ def main():
     os.makedirs(OUT)
 
     pages = site["pages"]
-    seite = lambda slug: read(os.path.join(CONTENT, "seiten", slug + ".html"))
+    seite = lambda slug: images_text(read(os.path.join(CONTENT, "seiten", slug + ".html")))
     # current projects first, then a selection from earlier years (the page text speaks of "Projekte aus den letzten Jahren")
     projects = load(f"projekte-{YEAR}.json")["projects"] + [dict(p, archive=True) for p in load("projekte-archiv.json")["projects"]]
     projects = [p for p in projects if p.get("image") and original_of(p["image"])]   # only projects with a picture
