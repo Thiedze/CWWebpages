@@ -4,7 +4,7 @@ Reads  campuswoche-src/content/   texts (seiten/, news/, rueckblicke/), site.jso
                                    galerien.json, projekte-<year>.json, programm-<year>.json, sponsoren.json
        campuswoche-src/assets/    site.css, site.js, theme.js
        campuswoche-src/htaccess
-       campuswoche-static/        original images and files (read-only copy of the old site)
+       campuswoche-src/originals/  original images and files from the old site (gallery photos at most 1600 px wide)
 Writes campuswoche-modern/        the finished site, ready to upload
 
 Registration, newsletter signup and the contact form stay on the slim WordPress
@@ -30,8 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "campuswoche")   # sources, backup and builds of this site
 SRC = os.path.join(ROOT, "campuswoche-src")
 CONTENT = os.path.join(SRC, "content")
-STATIC = os.path.join(ROOT, "campuswoche-static")
-FONTS = os.path.join(HERE, "42volt", "42volt-static", "assets", "fonts")   # same self-hosted Google Fonts
+ORIGINALS = os.path.join(SRC, "originals")   # /wp-content/<folder>/... in the texts is originals/<folder>/...
 # --base /new builds a test copy that runs in a subfolder next to the old site (output: campuswoche-new)
 BASE = "/" + sys.argv[sys.argv.index("--base") + 1].strip("/") if "--base" in sys.argv else ""
 OUT = os.path.join(ROOT, "campuswoche-" + BASE.strip("/")) if BASE else os.path.join(ROOT, "campuswoche-modern")
@@ -121,9 +120,9 @@ def dims(path):
 
 def static_path(url):
     rel = urllib.parse.unquote(url).lstrip("/")
-    if rel.startswith("media/"):                     # own files (e.g. galleries from 2024 on), not from the WordPress mirror
+    if rel.startswith("media/"):                     # own files (e.g. galleries from 2024 on)
         return os.path.join(SRC, rel)
-    return os.path.join(STATIC, rel)
+    return os.path.join(ORIGINALS, rel.removeprefix("wp-content/"))
 
 
 def original_of(url):

@@ -4,7 +4,7 @@ Reads  42volt-modern-src/content/      texts (*.html), site.json, images.json, v
        42volt-modern-src/assets/       site.css, site.js, theme.js
        42volt-modern-src/htaccess
        42volt-modern-src/content/uploads/  images of new articles, linked as /wp-content/uploads/<name>
-       42volt-static/                  original image files and fonts (the backup, never changed)
+       42volt-modern-src/originals/     original images, downloads and fonts from the old site
 Writes 42volt-modern/                  the finished site, ready to upload
 
 Generated WebP files are cached in 42volt-modern-src/.imgcache, so only new or
@@ -25,7 +25,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "42volt")   # sources, backup and build of this site
 SRC = os.path.join(ROOT, "42volt-modern-src")
 CONTENT = os.path.join(SRC, "content")
-STATIC = os.path.join(ROOT, "42volt-static")
+ORIGINALS = os.path.join(SRC, "originals")   # images, downloads and fonts from the old site
 OUT = os.path.join(ROOT, "42volt-modern")
 CACHE = os.path.join(SRC, ".imgcache")
 SITE = "https://42volt.de"
@@ -34,17 +34,17 @@ WIDTHS = (480, 960, 1600)
 
 site = json.load(open(os.path.join(CONTENT, "site.json"), encoding="utf-8"))
 images = json.load(open(os.path.join(CONTENT, "images.json"), encoding="utf-8"))
-copy_files = set()   # site paths copied 1:1 from the static backup
+copy_files = set()   # site paths copied 1:1 from the originals
 
 
 def source(site_path):
-    """File behind a site path: new uploads live in content/uploads, everything else in the static backup."""
+    """File behind a site path: new uploads live in content/uploads, everything else in originals."""
     rel = site_path.lstrip("/")
     if rel.startswith("wp-content/uploads/"):
         new = os.path.join(CONTENT, "uploads", rel[len("wp-content/uploads/"):])
         if os.path.exists(new):
             return new
-    return os.path.join(STATIC, rel)
+    return os.path.join(ORIGINALS, rel.removeprefix("wp-content/"))
 
 
 def read(path):
@@ -500,14 +500,14 @@ def main():
     write(os.path.join(OUT, ".htaccess"), ht)
 
     # fonts: Montserrat Alternates + Open Sans only
-    fsrc = os.path.join(STATIC, "assets", "fonts")
+    fsrc = os.path.join(ORIGINALS, "fonts")
     css = read(os.path.join(fsrc, "fonts.css"))
     fonts_css = "\n".join(b for b in re.findall(r"/\*[^*]*\*/\s*@font-face\s*\{[^}]*\}", css) if "Condensed" not in b)
     write(os.path.join(OUT, "assets", "fonts", "fonts.css"), fonts_css)
     for f in set(re.findall(r"url\(([^)]+)\)", fonts_css)):
         shutil.copy(os.path.join(fsrc, f), os.path.join(OUT, "assets", "fonts", f))
 
-    # files copied unchanged from the backup: referenced uploads, icons, banner, downloads
+    # files copied unchanged from the originals: referenced uploads, icons, banner, downloads
     for d, _, files in os.walk(OUT):
         for f in files:
             if f.endswith((".html", ".css")):
