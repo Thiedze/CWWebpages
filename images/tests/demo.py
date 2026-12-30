@@ -22,7 +22,8 @@ p, a = Phone(), Phone()
 assert p.login("DEMODEMO2345", "2008"), "demo login failed"
 photos = sorted(glob.glob(os.path.join(here, "../../campuswoche/campuswoche-src/media/gallery/2026/*.jpg")))[:12]
 ids = [p.upload(open(f, "rb").read())["id"] for f in photos]
-assert a.form("/team/login", {"name": "Chef", "password": "richtig langes Passwort"}) == 303
+sh("sed -i -E 's/\"totp\":\"[^\"]*\"/\"totp\":\"\"/g' /testdata/admins.json")      # the tests have set up a phone nobody has
+assert admin(a), "admin login failed"
 for i in ids[:8]:
     a.act(i, "approve")
 a.act(ids[8], "reject", "quality")
@@ -31,4 +32,5 @@ Phone().form("/join/" + re.search(r"/join/([0-9a-f]{32})", a.body.decode()).grou
 calm()
 sql("DELETE FROM state WHERE name LIKE 'job_%'")
 sh("php /var/www/html/bin/cron.php; chown -R www-data /testdata")
+sh("sed -i -E 's/\"totp\":\"[^\"]*\"/\"totp\":\"\"/g' /testdata/admins.json")      # so you can set up your own phone at the first login
 print(f"demo ready: {len(ids)} photos")

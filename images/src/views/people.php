@@ -38,7 +38,7 @@ $button = function (int $id, string $action, string $label, string $class = '') 
   <?php elseif (!$declined): ?><p><?= e(t('nobody')) ?></p>
   <?php else: ?><ul class="list"><?php foreach ($declined as $x): ?><li><?= e($x) ?></li><?php endforeach ?></ul><?php endif ?>
 </section>
-<?php if ($admin): ?><p><a class="button" href="<?= url('/archive') ?>"><?= e(t('archive')) ?></a></p><?php endif ?>
+<?php if ($admin): ?><p><a class="button" href="<?= url('/archive') ?>"><?= e(t('archive')) ?></a> <a class="button" href="<?= url('/two-factor') ?>"><?= e(t('two_factor')) ?></a></p><?php endif ?>
 <?php if ($log): ?>
 <details><summary><?= e(t('log')) ?></summary><ul class="list small"><?php foreach ($log as $x): ?><li><span><?= e(date('d.m. H:i', strtotime($x['created_at']))) ?> · <?= e(who($x['owner'])) ?></span><span><?= e($x['action']) ?> <?= e(strlen($x['subject']) === 32 ? substr($x['subject'], 0, 6) : $x['subject']) ?></span></li><?php endforeach ?></ul></details>
 <?php endif ?>

@@ -2,7 +2,7 @@
 // Every request that is not a file in public/ ends here.
 define('IMAGES', true);
 $src = dirname(__DIR__) . '/src';
-foreach (['core', 'auth', 'eventfrog', 'photos', 'reports', 'people', 'jobs'] as $f) {
+foreach (['core', 'auth', 'eventfrog', 'photos', 'reports', 'people', 'jobs', 'twofactor'] as $f) {
     require "$src/$f.php";
 }
 date_default_timezone_set('Europe/Berlin');
@@ -93,6 +93,28 @@ if ($path === '/login' || $path === '/team/login') {
     view($team ? 'login_team' : 'login', ['title' => t('login'), 'error' => $error]);
 }
 
+if ($path === '/team/code') {
+    $name = step_name();
+    if (me() || $name === null) {
+        redirect(me() ? '/review' : '/team/login');
+    }
+    prepare_csrf();
+    $error = null;
+    if ($post) {
+        check_csrf();
+        if (second_ok($name, $in('code'))) {
+            set_cookie('step', '', 1);
+            start_session('admin', "admin:$name");
+            audit('login');
+            $left = count(admins()[$name]['recovery'] ?? []);
+            redirect($left < 3 ? '/two-factor' : '/review');
+        }
+        $error = second_blocked($name) ? 'login_wait' : 'code_wrong';
+        http_response_code(422);
+    }
+    view('code_enter', ['title' => t('login'), 'error' => $error]);
+}
+
 // ---- one-time code: opening it changes nothing, only the button uses it up
 if (preg_match('#^/join/([0-9a-f]{32})$#', $path, $m)) {
     prepare_csrf();
@@ -111,6 +133,9 @@ if (preg_match('#^/join/([0-9a-f]{32})$#', $path, $m)) {
 
 // ---- everything below needs a login
 $me = need();
+if ($me['role'] === 'admin' && !has_second(substr($me['owner'], 6)) && !in_array($path, ['/two-factor', '/logout'], true)) {
+    wants_json() ? stop(403) : redirect('/two-factor');      // no admin work before the second factor is set up
+}
 jobs_after_response();
 if ($post) {
     check_csrf();
@@ -256,6 +281,38 @@ switch ($path) {
         view('people', ['title' => t('people'), 'admin' => $admin, 'search' => $search, 'found' => $found, 'declined' => isset($_GET['no_photos']) ? $declined : null,
             'team' => q('SELECT * FROM team ORDER BY name')->fetchAll(),
             'log' => $admin ? q('SELECT * FROM log ORDER BY id DESC LIMIT 100')->fetchAll() : []]);
+
+    case '/two-factor':
+        need('admin');
+        $name = substr($me['owner'], 6);
+        $codes = $error = null;
+        if ($post && !has_second($name)) {
+            $codes = enrol($name, $in('code'));
+            $error = $codes ? null : 'code_wrong';
+        } elseif ($post) {
+            if (second_ok($name, $in('code'))) {
+                if ($in('action') === 'replace') {
+                    change_admins(function (array $a) use ($name) {
+                        unset($a[$name]['totp'], $a[$name]['recovery'], $a[$name]['last']);
+                        return $a;
+                    });
+                    audit('second_factor_removed', $name);
+                    redirect('/two-factor');
+                }
+                change_admins(function (array $a) use ($name, &$codes) {
+                    [$codes, $a[$name]['recovery']] = recovery_codes();
+                    return $a;
+                });
+                audit('recovery_codes', $name);
+            } else {
+                $error = 'code_wrong';
+            }
+        }
+        $error && http_response_code(422);
+        $active = has_second($name);
+        $secret = $active ? '' : offered_secret($name);
+        view('two_factor', ['title' => t('two_factor'), 'error' => $error, 'codes' => $codes, 'active' => $active, 'secret' => $secret,
+            'admin' => $name, 'left' => count(admins()[$name]['recovery'] ?? [])]);
 
     case '/logout':
         if ($post) {

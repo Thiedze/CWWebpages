@@ -77,6 +77,8 @@ form.bar > button { background: var(--surface-2); color: var(--text); margin: 0;
 form > button.no { background: #b3261e; }
 .list { list-style: none; padding: 0; margin: .5rem 0 0; } .list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .2rem 1rem; border-top: 1px solid var(--border); min-height: 46px; padding: .3rem 0; } .small { font-size: .85rem; }
 summary { min-height: 46px; display: flex; align-items: center; cursor: pointer; color: var(--brand-ink); } details { margin-top: 1rem; }
+.codes { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; } .codes code { display: block; font-size: 1.1rem; text-align: center; padding: .5rem; background: var(--surface-2); border-radius: 10px; }
+#code { letter-spacing: .15em; font-size: 1.2rem; }
 .center { text-align: center; } .qr { width: min(17rem, 100%); border-radius: 12px; display: block; margin: 1rem auto; } code { overflow-wrap: anywhere; font-size: .8rem; }
 #report button { width: 100%; margin-top: .5rem; } #report h2 { margin-top: 0; }
 #toast { position: fixed; left: 1rem; right: 1rem; bottom: calc(5rem + env(safe-area-inset-bottom)); margin: 0 auto; max-width: 30rem; background: var(--text); color: var(--bg); padding: .8rem 1.2rem; border-radius: 14px; z-index: 6; }

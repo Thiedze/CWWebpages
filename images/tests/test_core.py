@@ -3,6 +3,8 @@
 Usage: DOCKER_HOST=unix://$HOME/.rd/docker.sock python3 -I tests/test_core.py
 Resets the test database and the test photos. Never point this at the real site.
 """
+import base64
+import hmac
 import http.client
 import json
 import re
@@ -123,6 +125,37 @@ def exif(blob, orientation):
     return blob[:2] + b"\xff\xe1" + struct.pack(">H", len(t) + 2) + t + blob[2:]
 
 
+
+SECRET = {}
+
+
+def totp(secret, step=0):
+    """The same calculation as an authenticator app, written independently of the PHP code."""
+    k = base64.b32decode(secret)
+    h = hmac.new(k, struct.pack(">Q", int(time.time()) // 30 + step), "sha1").digest()
+    o = h[-1] & 15
+    return str((struct.unpack(">I", h[o:o + 4])[0] & 0x7FFFFFFF) % 1000000).zfill(6)
+
+
+def fresh():
+    """Tests log in more often than every 30 seconds, so forget which code was used last."""
+    sh("sed -i -E 's/\"last\":[0-9]+/\"last\":1/g' /testdata/admins.json")
+
+
+def admin(phone, name="Chef", password="richtig langes Passwort"):
+    """Log in as admin with both steps; sets up the second factor the first time."""
+    phone.form("/team/login", {"name": name, "password": password})
+    if phone.head.get("location") == "/team/code":
+        fresh()
+        phone.form("/team/code", {"code": totp(SECRET[name])})
+        return phone.code == 303
+    m = re.search(r"<code>([A-Z2-7 ]{39})</code>", phone.get("/two-factor"))
+    SECRET[name] = m.group(1).replace(" ", "")
+    phone.form("/two-factor", {"code": totp(SECRET[name])})
+    phone.recovery = re.findall(r"<code>([a-z2-7]{5}-[a-z2-7]{5})</code>", phone.body.decode())
+    return phone.code == 200 and len(phone.recovery) == 8
+
+
 # ---- clean start
 sql("SET FOREIGN_KEY_CHECKS=0; " + " ".join(f"DROP TABLE IF EXISTS `{t}`;" for t in sql("SHOW TABLES").split()))
 sh("rm -rf /testdata/* /testdata/.htaccess; chown www-data /testdata")
@@ -141,11 +174,47 @@ ok("setup closed", a.req("GET", "/setup") == 404)
 ok("admin wrong password", a.form("/team/login", {"name": "Chef", "password": "falsch"}) == 422)
 sh("touch /testdata/offline")
 ok("admin without Eventfrog", a.form("/team/login", {"name": "Chef", "password": "richtig langes Passwort"}) == 303)
+ok("no admin work before the second factor", a.req("GET", "/review") == 303 and a.head["location"] == "/two-factor" and a.req("GET", "/people") == 303 and a.req("GET", "/zip") == 303)
+ok("wrong code does not switch it on", a.form("/two-factor", {"code": "000000"}) == 422)
+ok("second factor set up", admin(a))
+rec = a.recovery
 sh("rm /testdata/offline")
+b2 = Phone()
+b2.form("/team/login", {"name": "Chef", "password": "richtig langes Passwort"})
+ok("password alone is not enough", b2.head["location"] == "/team/code" and b2.req("GET", "/review") == 303 and b2.head["location"] == "/login" and "images" not in b2.c)
+fresh()
+c1 = totp(SECRET["Chef"])
+ok("wrong code refused", b2.form("/team/code", {"code": str((int(c1) + 7) % 1000000).zfill(6)}) == 422)
+ok("right code", b2.form("/team/code", {"code": c1}) == 303 and b2.req("GET", "/review") == 200)
+b3 = Phone()
+b3.form("/team/login", {"name": "Chef", "password": "richtig langes Passwort"})
+ok("the same code does not work twice", b3.form("/team/code", {"code": c1}) == 422)
+ok("old code refused", b3.form("/team/code", {"code": totp(SECRET["Chef"], -4)}) == 422)
+ok("recovery code", b3.form("/team/code", {"code": rec[0].upper()}) == 303 and b3.req("GET", "/review") == 200)
+b4 = Phone()
+b4.form("/team/login", {"name": "Chef", "password": "richtig langes Passwort"})
+ok("recovery code works once", b4.form("/team/code", {"code": rec[0]}) == 422)
+good_step = b4.c["step"]
+until, who_, sig = good_step.split(".")
+for name, v in (("other name", f"{until}.{'Eve'.encode().hex()}.{sig}"), ("longer time", f"{int(until) + 999}.{who_}.{sig}"), ("nonsense", "x")):
+    b5 = Phone()
+    b5.c["step"] = v
+    ok("forged step cookie: " + name, b5.req("GET", "/team/code") == 303 and b5.head["location"] == "/team/login")
+for i in range(12):
+    b4.form("/team/code", {"code": "123456"})
+fresh()
+ok("guessing codes is blocked, even with the right one", b4.form("/team/code", {"code": totp(SECRET["Chef"])}) == 422)
+calm()
+raw = sh("cat /testdata/admins.json").decode()
+ok("secret and recovery codes are not readable in the file", SECRET["Chef"] not in raw and rec[1] not in raw and rec[1].replace("-", "") not in raw and base64.b32decode(SECRET["Chef"]).hex() not in raw)
+fresh()
+ok("new recovery codes replace the old ones", a.form("/two-factor", {"code": totp(SECRET["Chef"]), "action": "codes"}) == 200 and rec[1] not in a.body.decode() and len(re.findall(r"<code>[a-z2-7]{5}-", a.body.decode())) == 8)
+ok("old file format still works", sh("""php -r 'define("IMAGES",1);putenv("IMAGES_CONFIG=/var/www/html/tests/config.test.php");require "/var/www/html/src/core.php";require "/var/www/html/src/auth.php";file_put_contents("/tmp/x","");$f=json_decode(file_get_contents("/testdata/admins.json"),true);$f["admins"]["Alt"]=password_hash("altes langes Passwort",PASSWORD_DEFAULT);file_put_contents("/testdata/admins.json",json_encode($f));echo admins()["Alt"]["hash"][0];'; chown www-data /testdata/admins.json""") == b"$" and Phone().form("/team/login", {"name": "Alt", "password": "altes langes Passwort"}) == 303)
 ok("admin sees review", "Review" in a.get("/review") and a.code == 200)
 
 # ---- participant login
 calm()
+allow_sync()
 p = Phone()
 ok("no csrf refused", Phone().form("/login", {"number": "4SFN7YQWM49D", "year": "2009"}, csrf="0" * 64) == 400)
 ok("new ticket found by sync", p.login("4sfn 7yqw-m49d", "2009"), p.body[:300])
@@ -163,9 +232,13 @@ sql("UPDATE tickets SET locked_until='2000-01-01'")
 ok("open again after the lock", x.login("AAAABBBBCCC2", "2008"))
 calm()
 y = Phone()
-for i in range(5):
+for i in range(6):
     y.login("WRONGNUMBER" + str(i), "2008")
-ok("sixth try from one address blocked", not Phone().login("AAAABBBBCCC2", "2008") and "15 minutes" in (y.login("AAAABBBBCCC2", "2008") or y.body.decode()))
+ok("a few mistakes do not lock out the others on the Wi-Fi", Phone().login("AAAABBBBCCC2", "2008"))
+calm()
+for i in range(10):
+    y.login("WRONGNUMBER" + str(i), "2008")
+ok("eleventh try from one address blocked", not Phone().login("AAAABBBBCCC2", "2008") and "15 minutes" in (y.login("AAAABBBBCCC2", "2008") or y.body.decode()))
 t0 = time.time()
 ok("team login still possible and fast", Phone().form("/team/login", {"name": "Chef", "password": "richtig langes Passwort"}) == 303 and time.time() - t0 < 1)
 for i in range(20):
@@ -175,6 +248,39 @@ calm()
 sh("touch /testdata/offline")
 ok("known ticket while Eventfrog is down", Phone().login("AAAABBBBCCC2", "2008"))
 sh("rm /testdata/offline")
+
+calm()
+import threading
+got = []
+
+
+def guess(i):
+    z = Phone()
+    c = z.csrf("/login")
+    z.form("/login", {"number": "AAAABBBBCCC2", "year": str(1960 + i)}, csrf=c)
+    got.append(z.code)
+
+
+th = [threading.Thread(target=guess, args=(i,)) for i in range(30)]
+[t.start() for t in th]
+[t.join() for t in th]
+calm()
+ok("30 guesses at once: ticket locked, nobody in", 303 not in got and not Phone().login("AAAABBBBCCC2", "2008"))
+sql("UPDATE tickets SET wrong_years=0, locked_until=NULL")
+calm()
+day = time.strftime("eventfrog_%Y%m%d")
+sql(f"REPLACE INTO state VALUES ('{day}','900')")
+allow_sync()
+Phone().login("ABCDEFGH1234", "2008")
+ok("unknown numbers cannot use up Eventfrog", sql(f"SELECT value FROM state WHERE name='{day}'") == "900")
+sql("DELETE FROM state WHERE name LIKE 'job_%'")
+allow_sync()
+ok("regular sync goes on", "sync" in sh("php /var/www/html/bin/cron.php; chown -R www-data /testdata").decode())
+sql(f"DELETE FROM state WHERE name='{day}'")
+calm()
+for bad in ("images[]=1", "pre[]=1", "lang[]=1"):
+    z = Phone()
+    ok("strange cookie " + bad, z.req("GET", "/login", head={"Cookie": bad}) == 200)
 
 # ---- roles and addresses
 ok("participant not in review", p.req("GET", "/review") == 403)

@@ -6,17 +6,23 @@ const YEAR_FIELD = '/geburtsjahr|birth ?year|year of birth/i';
 const NAME_FIELD = '/^vorname|first ?name/i';
 const PHOTO_FIELD = '/foto|photo/i';
 
+function eventfrog_used(): int
+{
+    return (int) val('SELECT value FROM state WHERE name=?', ['eventfrog_' . date('Ymd')]);
+}
+
 function eventfrog(string $path): ?array
 {
     $c = cfg('eventfrog');
     if (empty($c['token'])) {
         return null;
     }
-    $today = 'eventfrog_' . date('Ymd');      // 2000 requests a day are allowed for the whole account
-    q('INSERT INTO state VALUES (?,1) ON DUPLICATE KEY UPDATE value=value+1', [$today]);
-    if (val('SELECT value FROM state WHERE name=?', [$today]) > 1000) {
+    // 2000 requests a day are allowed for the whole account. Unknown numbers may cause 900 of our 1500 (see login_ticket),
+    // the rest is reserved for the regular sync, so nobody can stop it by trying numbers.
+    if (eventfrog_used() >= 1500) {
         return null;
     }
+    q('INSERT INTO state VALUES (?,1) ON DUPLICATE KEY UPDATE value=value+1', ['eventfrog_' . date('Ymd')]);
     $h = curl_init(($c['url'] ?? 'https://api.eventfrog.net') . '/organizer/v1/events/' . $c['event'] . $path);
     curl_setopt_array($h, [
         CURLOPT_RETURNTRANSFER => true, CURLOPT_CONNECTTIMEOUT => 4, CURLOPT_TIMEOUT => 12,
