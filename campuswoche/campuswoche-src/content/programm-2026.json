@@ -1,0 +1,331 @@
+{
+ "year": 2026,
+ "days": [
+  {
+   "day": "Sonntag",
+   "events": [
+    {
+     "start": "16:00",
+     "end": "18:30",
+     "title": "Anreise",
+     "subtitle": "",
+     "color": "#cea8f4",
+     "description_html": "Wir freuen uns, euch am Sonntag ab 16:00 Uhr im Foyer der Hochschule zur Anmeldung begrüßen zu dürfen.<br />\n<br />\nHier erhaltet ihr eure Teilnehmerkarten und falls ihr bestellt hattet auch eure T-Shirts.<br />\n<br />\nIhr könnt dann eure Plätze und Schlafstätten einrichten und uns noch ein wenig beim Aufbauen der Campuswocheninfrastruktur helfen."
+    },
+    {
+     "start": "18:30",
+     "end": "22:00",
+     "title": "Kennenlernen am Lagerfeuer",
+     "subtitle": "",
+     "color": "#ffff84",
+     "description_html": "Eure Schlafquartiere sind bezogen.<br />\n<br />\nDie Formalitäten sind erledigt.<br />\n<br />\nDas Campuswochenzelt seht.<br />\n<br />\nZeit zum gemütlichen Kennenlernen rund um den Grill und Lagerfeuer."
+    }
+   ]
+  },
+  {
+   "day": "Montag",
+   "events": [
+    {
+     "start": "08:00",
+     "end": "09:30",
+     "title": "Frühstück",
+     "subtitle": "im Campuswochenzelt",
+     "color": "#ffd062",
+     "description_html": ""
+    },
+    {
+     "start": "09:30",
+     "end": "11:00",
+     "title": "Begrüßung",
+     "subtitle": "Hörsaal 1",
+     "color": "#ffa8a8",
+     "description_html": ""
+    },
+    {
+     "start": "11:00",
+     "end": "12:30",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "12:30",
+     "end": "13:30",
+     "title": "Mittagessen",
+     "subtitle": "in der Mensa",
+     "color": "#ffd062",
+     "description_html": "In der Mensa könnt ihr an der Selbstbedienungstheke euer Mittagessen auswählen. Eure Teller werden an der Wage gewogen und an der Kasse zeigt dann ihr eure Campuswochen-Teilnehmerkarte vor. Es stehen Hauptgericht, vegetarisches Gericht, Nudeltheke und Dessert, zur Auswahl. Wir bitten darum, sich die Getränke selbst mitzubringen, da sonnst unser Budgetrahmen überschritten wird.<br />\n<br />\nGuten Appetit"
+    },
+    {
+     "start": "13:30",
+     "end": "18:00",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "18:00",
+     "end": "20:00",
+     "title": "Abendessen",
+     "subtitle": "im Campuswochenzelt",
+     "color": "#ffd062",
+     "description_html": ""
+    },
+    {
+     "start": "20:00",
+     "end": "22:00",
+     "title": "Spieleabend",
+     "subtitle": "Bringt gerne Spiele mit!",
+     "color": "#bbdaff",
+     "description_html": ""
+    }
+   ]
+  },
+  {
+   "day": "Dienstag",
+   "events": [
+    {
+     "start": "08:00",
+     "end": "09:00",
+     "title": "Frühstück",
+     "subtitle": "im Campuswochenzelt",
+     "color": "#ffd062",
+     "description_html": ""
+    },
+    {
+     "start": "09:00",
+     "end": "12:30",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "12:30",
+     "end": "13:30",
+     "title": "Mittagessen",
+     "subtitle": "in der Mensa",
+     "color": "#ffd062",
+     "description_html": "In der Mensa könnt ihr an der Selbstbedienungstheke euer Mittagessen auswählen. Eure Teller werden an der Wage gewogen und an der Kasse zeigt dann ihr eure Campuswochen-Teilnehmerkarte vor. Es stehen Hauptgericht, vegetarisches Gericht, Nudeltheke und Dessert, zur Auswahl. Wir bitten darum, sich die Getränke selbst mitzubringen, da sonnst unser Budgetrahmen überschritten wird.<br />\n<br />\nGuten Appetit"
+    },
+    {
+     "start": "13:30",
+     "end": "18:00",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "18:00",
+     "end": "19:00",
+     "title": "Abendessen",
+     "subtitle": "im Campuswochenzelt",
+     "color": "#ffd062",
+     "description_html": ""
+    },
+    {
+     "start": "19:00",
+     "end": "22:00",
+     "title": "Campuswochen Quiz",
+     "subtitle": "",
+     "color": "#bbdaff",
+     "description_html": ""
+    }
+   ]
+  },
+  {
+   "day": "Mittwoch",
+   "events": [
+    {
+     "start": "08:00",
+     "end": "09:00",
+     "title": "Frühstück",
+     "subtitle": "im Campuswochenzelt",
+     "color": "#ffd062",
+     "description_html": ""
+    },
+    {
+     "start": "09:00",
+     "end": "12:30",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "12:30",
+     "end": "13:30",
+     "title": "Mittagessen",
+     "subtitle": "in der Mensa",
+     "color": "#ffd062",
+     "description_html": "In der Mensa könnt ihr an der Selbstbedienungstheke euer Mittagessen auswählen. Eure Teller werden an der Wage gewogen und an der Kasse zeigt dann ihr eure Campuswochen-Teilnehmerkarte vor. Es stehen Hauptgericht, vegetarisches Gericht, Nudeltheke und Dessert, zur Auswahl. Wir bitten darum, sich die Getränke selbst mitzubringen, da sonnst unser Budgetrahmen überschritten wird.<br />\n<br />\nGuten Appetit"
+    },
+    {
+     "start": "13:30",
+     "end": "18:00",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "18:00",
+     "end": "19:00",
+     "title": "Abendessen",
+     "subtitle": "im Campuswochenzelt",
+     "color": "#ffd062",
+     "description_html": ""
+    },
+    {
+     "start": "19:00",
+     "end": "20:30",
+     "title": "Vortrag d.velop AG",
+     "subtitle": "KI macht mich produktiver. Oder doch nicht?",
+     "color": "#bbdaff",
+     "description_html": "<p style=\"margin: 0px 0px 20px;padding: 0px;border: 0px;vertical-align: baseline\"><font color=\"#4c566a\" face=\"Ubuntu-Regular, Arial, Helvetica, sans-serif\">Künstliche Intelligenz: Hype oder echter Helfer?</font></p><p style=\"margin: 0px 0px 20px;padding: 0px;border: 0px;vertical-align: baseline\"><font color=\"#4c566a\" face=\"Ubuntu-Regular, Arial, Helvetica, sans-serif\">Im Rahmen der Campuswoche gehen zwei Softwareentwickler der d.velop AG der Frage nach, was Künstliche Intelligenz im Arbeitsalltag wirklich leistet – und wo sie an ihre Grenzen stößt.</font></p><p style=\"margin: 0px 0px 20px;padding: 0px;border: 0px;vertical-align: baseline\"><font color=\"#4c566a\" face=\"Ubuntu-Regular, Arial, Helvetica, sans-serif\">Unter dem Titel „KI macht mich produktiver. Oder doch nicht? – Ein ehrlicher Entwickleralltag\" teilen Jan Föcking und Sebastian Thiems ihre ganz persönlichen Erfahrungen mit KI-Werkzeugen. Kein Werbevortrag, sondern ein offener, ehrlicher Austausch mit Raum für Fragen.</font></p><p style=\"margin: 0px 0px 20px;padding: 0px;border: 0px;vertical-align: baseline\"><font color=\"#4c566a\" face=\"Ubuntu-Regular, Arial, Helvetica, sans-serif\">Der Vortrag richtet sich an alle Interessierten – Vorkenntnisse sind nicht nötig.</font></p><p style=\"margin: 0px 0px 20px;padding: 0px;border: 0px;vertical-align: baseline\"><font color=\"#4c566a\" face=\"Ubuntu-Regular, Arial, Helvetica, sans-serif\">Referenten: Jan Föcking und Sebastian Thiems (d.velop AG)<br></font><span style=\"font-family: Ubuntu-Regular, Arial, Helvetica, sans-serif;font-weight: inherit\">Wo: Hörsaal 1<br></span><span style=\"font-family: Ubuntu-Regular, Arial, Helvetica, sans-serif;font-weight: inherit\">Eintritt: frei</span></p>"
+    },
+    {
+     "start": "20:30",
+     "end": "22:00",
+     "title": "Produktivität oder Öffner-Request?",
+     "subtitle": "",
+     "color": "#ffff84",
+     "description_html": ""
+    },
+    {
+     "start": "22:00",
+     "end": "23:00",
+     "title": "Teslaspule",
+     "subtitle": "Blitzen ohne Ende (wetterabhängig)",
+     "color": "#e0ecff",
+     "description_html": ""
+    }
+   ]
+  },
+  {
+   "day": "Donnerstag",
+   "events": [
+    {
+     "start": "08:00",
+     "end": "09:00",
+     "title": "Frühstück",
+     "subtitle": "im Campuswochenzelt",
+     "color": "#ffd062",
+     "description_html": ""
+    },
+    {
+     "start": "09:00",
+     "end": "12:30",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "12:30",
+     "end": "13:30",
+     "title": "Mittagessen",
+     "subtitle": "in der Mensa",
+     "color": "#ffd062",
+     "description_html": "In der Mensa könnt ihr an der Selbstbedienungstheke euer Mittagessen auswählen. Eure Teller werden an der Wage gewogen und an der Kasse zeigt dann ihr eure Campuswochen-Teilnehmerkarte vor. Es stehen Hauptgericht, vegetarisches Gericht, Nudeltheke und Dessert, zur Auswahl. Wir bitten darum, sich die Getränke selbst mitzubringen, da sonnst unser Budgetrahmen überschritten wird.<br />\n<br />\nGuten Appetit"
+    },
+    {
+     "start": "13:30",
+     "end": "18:00",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "18:00",
+     "end": "19:00",
+     "title": "Abendessen",
+     "subtitle": "im Campuswochenzelt",
+     "color": "#ffd062",
+     "description_html": ""
+    },
+    {
+     "start": "19:00",
+     "end": "22:00",
+     "title": "Work hard, play hard!",
+     "subtitle": "",
+     "color": "#ffff84",
+     "description_html": ""
+    },
+    {
+     "start": "22:00",
+     "end": "23:00",
+     "title": "Teslaspule",
+     "subtitle": "Blitze ohne Ende ( wetterabhängig, Ausweichtermin)",
+     "color": "#ddeaff",
+     "description_html": ""
+    }
+   ]
+  },
+  {
+   "day": "Freitag",
+   "events": [
+    {
+     "start": "08:00",
+     "end": "09:00",
+     "title": "Frühstück",
+     "subtitle": "im Campuswochenzelt",
+     "color": "#ffd062",
+     "description_html": ""
+    },
+    {
+     "start": "09:00",
+     "end": "12:30",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "12:30",
+     "end": "13:30",
+     "title": "Mittagessen",
+     "subtitle": "in der Mensa",
+     "color": "#ffd062",
+     "description_html": "In der Mensa könnt ihr an der Selbstbedienungstheke euer Mittagessen auswählen. Eure Teller werden an der Wage gewogen und an der Kasse zeigt dann ihr eure Campuswochen-Teilnehmerkarte vor. Es stehen Hauptgericht, vegetarisches Gericht, Nudeltheke und Dessert, zur Auswahl. Wir bitten darum, sich die Getränke selbst mitzubringen, da sonnst unser Budgetrahmen überschritten wird.<br />\n<br />\nGuten Appetit"
+    },
+    {
+     "start": "13:30",
+     "end": "16:00",
+     "title": "Projekte",
+     "subtitle": "",
+     "color": "#D7E7A1",
+     "description_html": ""
+    },
+    {
+     "start": "16:00",
+     "end": "18:00",
+     "title": "Präsentationen der Projektergebnisse",
+     "subtitle": "Hörsaal 1",
+     "color": "#ffa8a8",
+     "description_html": "Präsentationen der Projektergebnisse<br />\n<br />\nAbschlussbesprechung"
+    },
+    {
+     "start": "18:00",
+     "end": "19:00",
+     "title": "Gemeinsames Aufräumen",
+     "subtitle": "",
+     "color": "#ff5959",
+     "description_html": "Jetzt machen wir nochmal alle Klarschiff. Werkzeuge und Ausrüstung wieder zurück an die vorgesehenen Plätze. Den gröbsten Dreck beseitigen und die eigenen Sachen aus den Schlafsälen räumen."
+    },
+    {
+     "start": "19:00",
+     "end": "21:00",
+     "title": "Abreise",
+     "subtitle": "Restegrillen",
+     "color": "#cea8f4",
+     "description_html": "Übrig muss nichts bleiben. Also feuern wir nochmal richtig die Grills an und schließen den Getränkewagen erst gar nicht mehr ab. Jeder darf sich noch einmal ordentlich den Wanst vollschlagen, ehe die Campuswoche 2023 zu Ende ist."
+    }
+   ]
+  }
+ ]
+}

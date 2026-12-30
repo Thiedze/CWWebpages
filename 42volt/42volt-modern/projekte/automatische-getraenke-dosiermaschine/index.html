@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automatische Getränke-Dosiermaschine · 42Volt</title>
+<meta name="description" content="Auf der Campuswoche 2009 haben wir damit angefangen, die Idee einer komplett vollautomatischen Getränkedosieranlage umzusetzen.">
+<link rel="canonical" href="https://42volt.de/projekte/automatische-getraenke-dosiermaschine/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Automatische Getränke-Dosiermaschine · 42Volt">
+<meta property="og:description" content="Auf der Campuswoche 2009 haben wir damit angefangen, die Idee einer komplett vollautomatischen Getränkedosieranlage umzusetzen.">
+<meta property="og:url" content="https://42volt.de/projekte/automatische-getraenke-dosiermaschine/">
+<meta property="og:image" content="https://42volt.de/media/csm_WH-13-232-EtB_01_25ce0f296d-20013.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-hardware">Hardware &amp; Mechanik</a></nav>
+  <h1>Automatische Getränke-Dosiermaschine</h1>
+  <div class="prose">
+<p>Auf der Campuswoche 2009 haben wir damit angefangen, die Idee einer komplett vollautomatischen Getränkedosieranlage umzusetzen.</p>
+<p>Ziel war es, die Anlage möglichst kostengünstig zu bauen. Da wir an der Mechanik nicht viel einsparen konnten, haben wir beschlossen, die Befüllung der Gläser mittels Webcam und elektrischem Hahn zu realisieren.</p>
+<p>In den folgenden Campuswochen haben wir immer wieder auf verschiedene Arten versucht, die Anlage ans Laufen zu bekommen. Mit reiner Microcontroller-Unterstützung oder Android-App und Android IO. Aber alles hat nicht zum erhofften Ziel geführt.</p>
+<p>Nachdem das Projekt mehr als ein Jahr nicht weiterentwickelt wurde, habe ich am Sonntagabend auf der Campuswoche 2013 mir ein, zwei Bier geschnappt und habe bis zum Campuswochen-Mittwoch versucht, mit OpenCV und Python einen Prototypen zu programmieren. Nachdem die ersten Versuche vielversprechend waren, haben wir in den nächsten 3 Campuswochen die Soft- und Hardware weiterentwickelt. Das Ergebnis seht ihr im verlinkten Video.</p>
+<div class="video r169"><a class="video-load" href="https://www.youtube.com/watch?v=nKC2dnGqSlA" data-embed="https://www.youtube-nocookie.com/embed/nKC2dnGqSlA?autoplay=1" data-title="Automatische Getränkedosieranlage [Campuswoche 2016, FH Bocholt]"><img class="video-poster" src="/media/img/poster/nKC2dnGqSlA-480.webp" srcset="/media/img/poster/nKC2dnGqSlA-480.webp 480w, /media/img/poster/nKC2dnGqSlA-960.webp 960w" sizes="(max-width: 820px) 100vw, 780px" alt="" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"></span><span class="video-title">Automatische Getränkedosieranlage [Campuswoche 2016, FH Bocholt]</span><span class="video-note">Video abspielen. Dabei wird eine Verbindung zu YouTube hergestellt.</span></a></div>
+<p>Im Video seht ihr den aktuellen Stand der Zapfanlage (Stand Campuswoche 2016).</p>
+<p>Features der Soft- und Hardware:</p>
+<ul>
+<li>Steuerung des Zapfhahns über einen Mikrocontroller</li>
+<li>Dieser arbeitet, wie die Software zur Bilderkennung, wie eine State-Machine</li>
+<li>Die Bilderkennung wird mit Hilfe von OpenCV realisiert</li>
+<li>Handshake zwischen Mikrocontroller und Bilderkennung. Hierdurch wird sichergestellt, dass Controller und Bilderkennung sich immer in einem definierten Zustand befinden
+<ul>
+<li>Falls einer sich nicht im erwarteten Zustand befindet, werden beide auf State Eins zurückgesetzt und der Ablauf beginnt von vorne</li>
+</ul>
+</li>
+<li>Wenn der Hahn länger als von uns definiert zapft, wird dieser ausgeschaltet, um zu verhindern, dass unnötig viel Getränk verschüttet wird</li>
+<li>Überflüssiges Getränk wird in einem Eimer unterhalb der Anlage gesammelt</li>
+<li>Fassungsvermögen 12 Gläser</li>
+<li>Wenn 2 &#8222;Runden&#8220; nicht gezapft wurde, wird der Prozess angehalten</li>
+</ul>
+<p>Den Sourcecode findet ihr auf <a href="https://github.com/Thiedze/CWBierzapfanlage">GitHub</a>.</p>
+<p>Hier noch ein paar Bilder von den Jahren 2009, 2013 und 2015:</p>
+<p><a href="/media/img/IMG_2848-2009-800.webp" class="zoom img-center"><picture><source type="image/webp" srcset="/media/img/IMG_2848-2009-480.webp 480w, /media/img/IMG_2848-2009-800.webp 800w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_2848-2009.jpg" width="300" height="200" alt="Aufbau der Getränke-Dosiermaschine: Alukoffer mit Gläsern, Laptop und Labornetzteil" loading="lazy" decoding="async"></picture></a></p>
+<p><a href="/media/img/IMG_0508-2009-600.webp" class="zoom img-center"><picture><source type="image/webp" srcset="/media/img/IMG_0508-2009-480.webp 480w, /media/img/IMG_0508-2009-600.webp 600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_0508-2009.jpg" width="300" height="200" alt="Studenten programmieren die Getränke-Dosiermaschine am Laptop" loading="lazy" decoding="async"></picture></a></p>
+<p><a href="/media/img/IMG_2233-2015-533.webp" class="zoom img-center"><picture><source type="image/webp" srcset="/media/img/IMG_2233-2015-480.webp 480w, /media/img/IMG_2233-2015-533.webp 533w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 200px"><img src="/media/IMG_2233-2015.jpg" width="200" height="300" alt="Gestell der Getränke-Dosiermaschine mit Steuerplatinen und blauer Beleuchtung" loading="lazy" decoding="async"></picture></a></p>
+<p><a href="/media/img/csm_WH-13-232-EtB_01_25ce0f296d-20013-800.webp" class="zoom img-center"><picture><source type="image/webp" srcset="/media/img/csm_WH-13-232-EtB_01_25ce0f296d-20013-480.webp 480w, /media/img/csm_WH-13-232-EtB_01_25ce0f296d-20013-800.webp 800w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/csm_WH-13-232-EtB_01_25ce0f296d-20013.jpg" width="300" height="200" alt="Zwei Studenten hinter der Getränke-Dosiermaschine mit gefüllten Gläsern" loading="lazy" decoding="async"></picture></a></p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/alfred-r2beer2/"><span>Vorheriges Projekt</span>🍺 Alfred alias R2Beer2</a><a class="pager-next" href="/projekte/3d-drucker/"><span>Nächstes Projekt</span>3D-Drucker</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

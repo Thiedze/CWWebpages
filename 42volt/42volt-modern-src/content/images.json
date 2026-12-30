@@ -1,0 +1,350 @@
+{
+ "/wp-content/uploads/IMG_0593-1024x683.jpg": {
+  "alt": "Tesla-Spule mit Funkenentladung bei Nacht vor dem Hochschulgebäude",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_0672-1024x683.jpg": {
+  "alt": "Mehrere bunt leuchtende LED-Projekte bei Nacht auf dem Pflaster",
+  "enhance": true
+ },
+ "/wp-content/uploads/img_2893-1024x683.jpg": {
+  "alt": "Selbstgebauter 3D-Drucker auf einem Labortisch",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_0862-1024x683.jpg": {
+  "alt": "Funken beim Anklemmen eines Kabels an einen Panasonic-Akku",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_9930-1024x682.jpg": {
+  "alt": "Gedruckte weiße Kunststoffteile für den 3D-Drucker, darunter ein Zahnrad",
+  "enhance": true
+ },
+ "/wp-content/uploads/Drucker2010.jpg": {
+  "alt": "Fertiger mechanischer Aufbau des 3D-Druckers aus Gewindestangen und Kunststoffteilen",
+  "enhance": true
+ },
+ "/wp-content/uploads/2013-09-13-16.08.26.jpg": {
+  "alt": "Rückseite der 7-Segment-Uhr mit Raspberry Pi und Netzteil, die Anzeige leuchtet blau",
+  "enhance": true
+ },
+ "/wp-content/uploads/2013-09-13-16.08.17.jpg": {
+  "alt": "Die 7-Segment-Uhr zeigt 16:08 in blauen LEDs",
+  "enhance": true
+ },
+ "/wp-content/uploads/2013-10-02-23.26.11.png": {
+  "alt": "Android-App Mega Clock mit Reglern für Grün, Blau, Rot und Helligkeit",
+  "enhance": false
+ },
+ "/wp-content/uploads/IMG_2848-2009.jpg": {
+  "alt": "Aufbau der Getränke-Dosiermaschine: Alukoffer mit Gläsern, Laptop und Labornetzteil",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_0508-2009.jpg": {
+  "alt": "Studenten programmieren die Getränke-Dosiermaschine am Laptop",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_2233-2015.jpg": {
+  "alt": "Gestell der Getränke-Dosiermaschine mit Steuerplatinen und blauer Beleuchtung",
+  "enhance": true
+ },
+ "/wp-content/uploads/csm_WH-13-232-EtB_01_25ce0f296d-20013.jpg": {
+  "alt": "Zwei Studenten hinter der Getränke-Dosiermaschine mit gefüllten Gläsern",
+  "enhance": true
+ },
+ "/wp-content/uploads/LM_Schaltung2.png": {
+  "alt": "Schaltplan der Ladeschaltung mit dem LM2575",
+  "enhance": false
+ },
+ "/wp-content/uploads/IMG_20140917_192037653_HDR.jpg": {
+  "alt": "Fertig bestückte Platine der Bleigel-Ladeschaltung",
+  "enhance": true
+ },
+ "/wp-content/uploads/chchildvisitingclock.png": {
+  "alt": "Child Visiting Clock: Holzgehäuse mit LED-Matrix neben einem Monitor",
+  "enhance": false
+ },
+ "/wp-content/uploads/chchildvisitingclock_html.png": {
+  "alt": "Weboberfläche zum Einstellen von Besuchszeit und Farben",
+  "enhance": false
+ },
+ "/wp-content/uploads/StepUp-Keksdose_Layout.png": {
+  "alt": "Platinenlayout des Step-up-Reglers in der Layout-Software",
+  "enhance": false
+ },
+ "/wp-content/uploads/StepUp-Keksdose_Fertig.jpg": {
+  "alt": "Fertig aufgebauter Step-up-Regler mit Spule und Elektrolytkondensatoren",
+  "enhance": true
+ },
+ "/wp-content/uploads/20120924_185511.jpg": {
+  "alt": "Getränkeautomat mit Dosen-Motiv im Labor, davor ein Getränkekasten",
+  "enhance": true
+ },
+ "/wp-content/uploads/20120924_185629.jpg": {
+  "alt": "Geöffneter Getränkeautomat mit Steuerplatine und provisorisch angeschlossener Batterie",
+  "enhance": true
+ },
+ "/wp-content/uploads/20120924_185656.jpg": {
+  "alt": "Oberer Teil der eigenen Schaltung an der Elektronik des Automaten",
+  "enhance": true
+ },
+ "/wp-content/uploads/20120924_185642.jpg": {
+  "alt": "Innenansicht des Getränkeautomaten mit der gesamten Schaltung",
+  "enhance": true
+ },
+ "/wp-content/uploads/karte.jpeg": {
+  "alt": "RFID-Karte des Labors mit RT-Customz- und 42Volt-Logo",
+  "enhance": false
+ },
+ "/wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit.jpg": {
+  "alt": "Intel Edison Arduino Breakout Kit",
+  "enhance": false
+ },
+ "/wp-content/uploads/Intel-Edison-Mini-Breakout-Kit.jpg": {
+  "alt": "Intel Edison Mini Breakout Kit mit Edison-Modul",
+  "enhance": false
+ },
+ "/wp-content/uploads/Auswahl-001.png": {
+  "alt": "Download-Tabelle der Edison-Images und SDKs auf der Intel-Seite",
+  "enhance": false
+ },
+ "/wp-content/uploads/Auswahl-0011.png": {
+  "alt": "Entpacken des Edison-Images im Dateimanager",
+  "enhance": false
+ },
+ "/wp-content/uploads/User-selection-001.png": {
+  "alt": "Installationsdialog des Intel XDK mit Auswahl der Benutzerinstallation",
+  "enhance": false
+ },
+ "/wp-content/uploads/Auswahl-0012.png": {
+  "alt": "Intel XDK: Verbindung zum Edison über seine IP-Adresse",
+  "enhance": false
+ },
+ "/wp-content/uploads/HeizRuehrer1.jpg": {
+  "alt": "PC-Lüfter mit aufgeklebtem Magneten als Antrieb für den Rührfisch",
+  "enhance": true
+ },
+ "/wp-content/uploads/HeizRuehrer3.jpg": {
+  "alt": "Innenleben der Heiz-Rührplatte: verkabelte Heizwiderstände im Blechgehäuse",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_0099.jpg": {
+  "alt": "LED-Würfel aus 64 RGB-LEDs auf seiner Platine, von oben",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_0107.jpg": {
+  "alt": "LED-Würfel von oben mit Flachbandkabel zur Steuerung",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_0103.jpg": {
+  "alt": "Vorderansicht des LED-Würfels",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild1.jpg": {
+  "alt": "Leuchtende RGB-LEDs der LED-Matrix im Dunkeln",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild21.jpg": {
+  "alt": "Mehrere LED-Matrix-Module leuchten in Regenbogenfarben auf dem Labortisch",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild32.jpg": {
+  "alt": "LED-Matrizen zeigen Schriftzeichen im Dunkeln",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild5.jpg": {
+  "alt": "Große LED-Matrix mit Farbverlauf im Dunkeln",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild11.jpg": {
+  "alt": "Nahaufnahme der roten und grünen LEDs auf einer Platine des LED-Towers",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild22.jpg": {
+  "alt": "Geöffneter Schaltschrank auf dem Dach",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild33.jpg": {
+  "alt": "Montage der LED-Module im Stahlgittermast",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild6.jpg": {
+  "alt": "Zwei Studenten verkabeln die Module auf dem Dach",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild51.jpg": {
+  "alt": "Mehrere fertig bestückte LED-Module auf einem Tisch",
+  "enhance": true
+ },
+ "/wp-content/uploads/Bild41.jpg": {
+  "alt": "Blick von unten in den Stahlgittermast mit blau leuchtenden LEDs",
+  "enhance": true
+ },
+ "/wp-content/uploads/Blasehase1.jpg": {
+  "alt": "Der Blasehase von oben: Holzplatte mit einem Ring aus Lüftern",
+  "enhance": true
+ },
+ "/wp-content/uploads/Blasehase2.jpg": {
+  "alt": "Lüfterring des Blasehasen schräg von oben",
+  "enhance": true
+ },
+ "/wp-content/uploads/Blasehase3.jpg": {
+  "alt": "Seitenansicht des Blasehasen mit den Lüfterreihen",
+  "enhance": true
+ },
+ "/wp-content/uploads/Blasehase4.jpg": {
+  "alt": "Lüfterreihe und Bedienknöpfe des Blasehasen",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMAG0307.jpg": {
+  "alt": "Handgezeichneter Schaltplan des mechanischen 7-Segment-Displays",
+  "enhance": true
+ },
+ "/wp-content/uploads/movieCollection1.png": {
+  "alt": "Movie Collection: Detailseite eines Films mit Titel, Darstellern und Beschreibung",
+  "enhance": false
+ },
+ "/wp-content/uploads/movieCollection2.png": {
+  "alt": "Movie Collection: Bewertungsseite mit eingebettetem Trailer",
+  "enhance": false
+ },
+ "/wp-content/uploads/movieCollection3.png": {
+  "alt": "Movie Collection: Verleihseite mit Entleiher und Rückgabedatum",
+  "enhance": false
+ },
+ "/wp-content/uploads/Screenshot_2012-06-01-14-09-12.png": {
+  "alt": "Android-App MovieCollectionScanner: Verbindung zum Server per IP-Adresse",
+  "enhance": false
+ },
+ "/wp-content/uploads/Screenshot_20160519-224315.png": {
+  "alt": "My Motorcycle Route: Eingabe von Start und Ziel",
+  "enhance": false
+ },
+ "/wp-content/uploads/Screenshot_20160519-224344.png": {
+  "alt": "Route zwischen Hamburg und München mit Wetterpunkten entlang der Strecke",
+  "enhance": false
+ },
+ "/wp-content/uploads/Screenshot_20160519-224338.png": {
+  "alt": "Route zwischen Hamburg und München mit Regenwarnung entlang der Strecke",
+  "enhance": false
+ },
+ "/wp-content/uploads/20120906_171816.jpg": {
+  "alt": "Alter Verstärker nach dem Ausschlachten: leeres Holzgehäuse mit Frontplatte",
+  "enhance": true
+ },
+ "/wp-content/uploads/20120906_181303.jpg": {
+  "alt": "Ausgebaute Tasten des alten Verstärkers",
+  "enhance": true
+ },
+ "/wp-content/uploads/Picoflasher-1024x683.jpg": {
+  "alt": "Vier Picoflasher-Module mit Kühlkörpern leuchten grün",
+  "enhance": true
+ },
+ "/wp-content/uploads/picoflasher_final-1024x1024.jpg": {
+  "alt": "Handskizze „Internet der Dinge“: Router, Cloud, WLAN und mehrere Picoflasher",
+  "enhance": true
+ },
+ "/wp-content/uploads/rt-42-time_36580122.png": {
+  "alt": "RT-42-Watchface auf der Pebble mit RT-Zeit, Uhrzeit, Datum und Wetter",
+  "enhance": false
+ },
+ "/wp-content/uploads/alexa_skill_homepage.png": {
+  "alt": "Startseite des Amazon Developer Portals",
+  "enhance": false
+ },
+ "/wp-content/uploads/alexa_skill_dachboard.png": {
+  "alt": "Dashboard des Amazon Developer Portals",
+  "enhance": false
+ },
+ "/wp-content/uploads/alexa_skill_get_started.png": {
+  "alt": "Get started with Alexa: Auswahl des Alexa Skills Kit",
+  "enhance": false
+ },
+ "/wp-content/uploads/alexa_skill_add_new_skill_skill_information-1.png": {
+  "alt": "Neuen Alexa Skill anlegen: Skill-Informationen",
+  "enhance": false
+ },
+ "/wp-content/uploads/alexa_skill_add_new_skill_interaction_model.png": {
+  "alt": "Interaction Model mit Intent Schema und Beispielsätzen",
+  "enhance": false
+ },
+ "/wp-content/uploads/alexa_skill_add_new_skill_configuration.png": {
+  "alt": "Skill-Konfiguration mit AWS Lambda als Endpoint",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_home_page.png": {
+  "alt": "Startseite der AWS Management Console",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_lambda_search.png": {
+  "alt": "Suche nach dem Lambda-Dienst in der AWS-Konsole",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_lambda_create_function.png": {
+  "alt": "Schaltfläche zum Erstellen einer Lambda-Funktion",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_lambda_trigger.png": {
+  "alt": "Auswahl des Triggers für die Lambda-Funktion",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_lambda_trigger_01.png": {
+  "alt": "Alexa Skills Kit als Trigger der Lambda-Funktion",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_lambda_function_details.png": {
+  "alt": "Konfiguration der Lambda-Funktion mit Name, Runtime Python 2.7 und Code",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_lambda_function_details_02.png": {
+  "alt": "Handler und Rolle der Lambda-Funktion",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_lambda_new_role.png": {
+  "alt": "Rollenübersicht mit lambda_basic_execution",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_lambda_function_details_03.png": {
+  "alt": "Zusammenfassung vor dem Erstellen der Lambda-Funktion",
+  "enhance": false
+ },
+ "/wp-content/uploads/aws_lambda_function_details_04.png": {
+  "alt": "Fertige Lambda-Funktion mit Alexa Skills Kit als Trigger",
+  "enhance": false
+ },
+ "/wp-content/uploads/alexa_skill_test.png": {
+  "alt": "Service Simulator: Testanfrage nach der nächsten Campuswoche mit JSON-Antwort",
+  "enhance": false
+ },
+ "/wp-content/uploads/IMG_20140123_211203-1024x768.jpg": {
+  "alt": "Arbeitsplatz im Labor mit Laptop und Werkzeug",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_20140124_014609.jpg": {
+  "alt": "Hauptplatine der Useless Box mit Arduino Nano",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_20140124_014601.jpg": {
+  "alt": "Blick in die Useless Box mit Hauptplatine, Batteriekasten und Ultraschallmodul",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_20140124_014616.jpg": {
+  "alt": "Geöffneter Deckel der Useless Box mit Ultraschallmodul",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_20140124_014549.jpg": {
+  "alt": "Deckelhälfte der Useless Box mit dem Kippschalter",
+  "enhance": true
+ },
+ "/wp-content/uploads/IMG_20140124_014543.jpg": {
+  "alt": "Deckelhälfte von unten mit dem Servo TowerPro SG90",
+  "enhance": true
+ },
+ "/wp-content/uploads/alfred-r2beer2-chassis.jpg": {
+  "alt": "Rohbau des Getränkeroboters Alfred: schwarzes Chassis aus Siebdruckplatte mit Luftreifen und roter Felge auf einer Werkbank",
+  "enhance": false
+ },
+ "/wp-content/uploads/alfred-r2beer2-innenleben.jpg": {
+  "alt": "Alfred von oben ohne Deckplatte: Akku, zwei Motoren, Schaltkasten mit Einplatinencomputer und vorne der gelbe Laserscanner",
+  "enhance": false
+ }
+}

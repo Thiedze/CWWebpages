@@ -1,0 +1,309 @@
+# Static site, no PHP
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+# The host's PageSpeed module caches and rewrites CSS/JS and can serve stale files; the build already optimizes everything
+<IfModule pagespeed_module>
+ModPagespeed off
+</IfModule>
+
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# Old WordPress URLs
+RewriteRule ^home/?$ / [R=301,L]
+RewriteRule ^(feed|comments/feed)(/.*)?$ / [R=301,L]
+RewriteRule ^projekte/(wall-of-light|software-apps)/?$ /#projekte [R=301,NE,L]
+# The project overview page was removed: the homepage section (with category filter) replaces it
+RewriteRule ^projekte/?$ /#projekte [R=301,NE,L]
+# Images moved from the old WordPress folder (links from other sites keep working)
+# Renamed files (WordPress size suffixes removed)
+RewriteRule ^wp-content/uploads/20120906_171816-300x225\.jpg$ /media/20120906_171816.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/20120906_181303-300x225\.jpg$ /media/20120906_181303.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/20120924_185511-225x300\.jpg$ /media/20120924_185511.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/20120924_185629-225x300\.jpg$ /media/20120924_185629.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/20120924_185642-225x300\.jpg$ /media/20120924_185642.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/20120924_185656-300x225\.jpg$ /media/20120924_185656.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/2013-09-13-16\.08\.17-300x225\.jpg$ /media/2013-09-13-16.08.17.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/2013-09-13-16\.08\.26-225x300\.jpg$ /media/2013-09-13-16.08.26.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/2013-10-02-23\.26\.11-180x300\.png$ /media/2013-10-02-23.26.11.png [R=301,L]
+RewriteRule ^wp-content/uploads/Auswahl-001-300x74\.png$ /media/Auswahl-001.png [R=301,L]
+RewriteRule ^wp-content/uploads/Auswahl-0011-300x218\.png$ /media/Auswahl-0011.png [R=301,L]
+RewriteRule ^wp-content/uploads/Auswahl-0012-300x89\.png$ /media/Auswahl-0012.png [R=301,L]
+RewriteRule ^wp-content/uploads/Bild1-300x200\.jpg$ /media/Bild1.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Bild11-300x200\.jpg$ /media/Bild11.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Bild21-300x200\.jpg$ /media/Bild21.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Bild22-300x200\.jpg$ /media/Bild22.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Bild32-300x200\.jpg$ /media/Bild32.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Bild33-300x200\.jpg$ /media/Bild33.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Bild41-300x200\.jpg$ /media/Bild41.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Bild5-300x200\.jpg$ /media/Bild5.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Bild51-300x200\.jpg$ /media/Bild51.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Bild6-300x200\.jpg$ /media/Bild6.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Blasehase1-300x272\.jpg$ /media/Blasehase1.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Blasehase2-300x200\.jpg$ /media/Blasehase2.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Blasehase3-300x200\.jpg$ /media/Blasehase3.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Blasehase4-300x200\.jpg$ /media/Blasehase4.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Drucker2010-300x235\.jpg$ /media/Drucker2010.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/HeizRuehrer1-300x200\.jpg$ /media/HeizRuehrer1.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/HeizRuehrer3-300x200\.jpg$ /media/HeizRuehrer3.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMAG0307-300x169\.jpg$ /media/IMAG0307.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_0099-300x225\.jpg$ /media/IMG_0099.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_0103-300x225\.jpg$ /media/IMG_0103.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_0107-300x225\.jpg$ /media/IMG_0107.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_0508-2009-300x200\.jpg$ /media/IMG_0508-2009.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_0593-300x200\.jpg$ /media/IMG_0593.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_0672-300x200\.jpg$ /media/IMG_0672.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_0862-300x200\.jpg$ /media/IMG_0862.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_20140123_211203-300x225\.jpg$ /media/IMG_20140123_211203.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_20140124_014543-300x225\.jpg$ /media/IMG_20140124_014543.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_20140124_014549-300x225\.jpg$ /media/IMG_20140124_014549.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_20140124_014601-300x225\.jpg$ /media/IMG_20140124_014601.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_20140124_014609-300x225\.jpg$ /media/IMG_20140124_014609.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_20140124_014616-300x225\.jpg$ /media/IMG_20140124_014616.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_20140917_192037653_HDR-300x168\.jpg$ /media/IMG_20140917_192037653_HDR.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_2233-2015-200x300\.jpg$ /media/IMG_2233-2015.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_2848-2009-300x200\.jpg$ /media/IMG_2848-2009.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/IMG_9930-300x200\.jpg$ /media/IMG_9930.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-300x300\.jpg$ /media/Intel-Edison-Arduino-Breakout-Kit.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-300x300\.jpg$ /media/Intel-Edison-Mini-Breakout-Kit.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/LM_Schaltung2-300x243\.png$ /media/LM_Schaltung2.png [R=301,L]
+RewriteRule ^wp-content/uploads/Picoflasher-1024x683\.jpg$ /media/Picoflasher.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Picoflasher-300x200\.jpg$ /media/Picoflasher.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/Screenshot_2012-06-01-14-09-12-300x180\.png$ /media/Screenshot_2012-06-01-14-09-12.png [R=301,L]
+RewriteRule ^wp-content/uploads/Screenshot_20160519-224315-169x300\.png$ /media/Screenshot_20160519-224315.png [R=301,L]
+RewriteRule ^wp-content/uploads/Screenshot_20160519-224338-169x300\.png$ /media/Screenshot_20160519-224338.png [R=301,L]
+RewriteRule ^wp-content/uploads/Screenshot_20160519-224344-169x300\.png$ /media/Screenshot_20160519-224344.png [R=301,L]
+RewriteRule ^wp-content/uploads/StepUp-Keksdose_Fertig-300x281\.jpg$ /media/StepUp-Keksdose_Fertig.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/StepUp-Keksdose_Layout-300x239\.png$ /media/StepUp-Keksdose_Layout.png [R=301,L]
+RewriteRule ^wp-content/uploads/User-selection-001-300x217\.png$ /media/User-selection-001.png [R=301,L]
+RewriteRule ^wp-content/uploads/alexa_skill_add_new_skill_configuration-300x252\.png$ /media/alexa_skill_add_new_skill_configuration.png [R=301,L]
+RewriteRule ^wp-content/uploads/alexa_skill_add_new_skill_interaction_model-300x286\.png$ /media/alexa_skill_add_new_skill_interaction_model.png [R=301,L]
+RewriteRule ^wp-content/uploads/alexa_skill_add_new_skill_skill_information-1-300x190\.png$ /media/alexa_skill_add_new_skill_skill_information-1.png [R=301,L]
+RewriteRule ^wp-content/uploads/alexa_skill_dachboard-300x62\.png$ /media/alexa_skill_dachboard.png [R=301,L]
+RewriteRule ^wp-content/uploads/alexa_skill_get_started-300x137\.png$ /media/alexa_skill_get_started.png [R=301,L]
+RewriteRule ^wp-content/uploads/alexa_skill_homepage-300x125\.png$ /media/alexa_skill_homepage.png [R=301,L]
+RewriteRule ^wp-content/uploads/alexa_skill_test-300x243\.png$ /media/alexa_skill_test.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_home_page-300x110\.png$ /media/aws_home_page.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_lambda_create_function-300x36\.png$ /media/aws_lambda_create_function.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_lambda_function_details-300x266\.png$ /media/aws_lambda_function_details.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_lambda_function_details_02-300x73\.png$ /media/aws_lambda_function_details_02.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_lambda_function_details_03-300x300\.png$ /media/aws_lambda_function_details_03.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_lambda_function_details_04-300x64\.png$ /media/aws_lambda_function_details_04.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_lambda_new_role-300x138\.png$ /media/aws_lambda_new_role.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_lambda_search-300x195\.png$ /media/aws_lambda_search.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_lambda_trigger-300x93\.png$ /media/aws_lambda_trigger.png [R=301,L]
+RewriteRule ^wp-content/uploads/aws_lambda_trigger_01-300x120\.png$ /media/aws_lambda_trigger_01.png [R=301,L]
+RewriteRule ^wp-content/uploads/chchildvisitingclock-300x211\.png$ /media/chchildvisitingclock.png [R=301,L]
+RewriteRule ^wp-content/uploads/chchildvisitingclock_html-300x192\.png$ /media/chchildvisitingclock_html.png [R=301,L]
+RewriteRule ^wp-content/uploads/cropped-Banner-3\.png$ /media/Banner-3.png [R=301,L]
+RewriteRule ^wp-content/uploads/cropped-Icon-180x180\.png$ /media/icon-180.png [R=301,L]
+RewriteRule ^wp-content/uploads/cropped-Icon-192x192\.png$ /media/icon-192.png [R=301,L]
+RewriteRule ^wp-content/uploads/cropped-Icon-32x32\.png$ /media/icon-32.png [R=301,L]
+RewriteRule ^wp-content/uploads/csm_WH-13-232-EtB_01_25ce0f296d-20013-300x200\.jpg$ /media/csm_WH-13-232-EtB_01_25ce0f296d-20013.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/img_2893-300x200\.jpg$ /media/img_2893.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/moodle-300x300\.png$ /media/moodle.png [R=301,L]
+RewriteRule ^wp-content/uploads/movieCollection1-300x225\.png$ /media/movieCollection1.png [R=301,L]
+RewriteRule ^wp-content/uploads/movieCollection2-300x223\.png$ /media/movieCollection2.png [R=301,L]
+RewriteRule ^wp-content/uploads/movieCollection3-300x224\.png$ /media/movieCollection3.png [R=301,L]
+RewriteRule ^wp-content/uploads/picoflasher_final-300x300\.jpg$ /media/picoflasher_final.jpg [R=301,L]
+RewriteRule ^media/20120906_171816-300x225\.jpg$ /media/20120906_171816.jpg [R=301,L]
+RewriteRule ^media/20120906_181303-300x225\.jpg$ /media/20120906_181303.jpg [R=301,L]
+RewriteRule ^media/20120924_185511-225x300\.jpg$ /media/20120924_185511.jpg [R=301,L]
+RewriteRule ^media/20120924_185629-225x300\.jpg$ /media/20120924_185629.jpg [R=301,L]
+RewriteRule ^media/20120924_185642-225x300\.jpg$ /media/20120924_185642.jpg [R=301,L]
+RewriteRule ^media/20120924_185656-300x225\.jpg$ /media/20120924_185656.jpg [R=301,L]
+RewriteRule ^media/2013-09-13-16\.08\.17-300x225\.jpg$ /media/2013-09-13-16.08.17.jpg [R=301,L]
+RewriteRule ^media/2013-09-13-16\.08\.26-225x300\.jpg$ /media/2013-09-13-16.08.26.jpg [R=301,L]
+RewriteRule ^media/2013-10-02-23\.26\.11-180x300\.png$ /media/2013-10-02-23.26.11.png [R=301,L]
+RewriteRule ^media/Auswahl-001-300x74\.png$ /media/Auswahl-001.png [R=301,L]
+RewriteRule ^media/Auswahl-0011-300x218\.png$ /media/Auswahl-0011.png [R=301,L]
+RewriteRule ^media/Auswahl-0012-300x89\.png$ /media/Auswahl-0012.png [R=301,L]
+RewriteRule ^media/Bild1-300x200\.jpg$ /media/Bild1.jpg [R=301,L]
+RewriteRule ^media/Bild11-300x200\.jpg$ /media/Bild11.jpg [R=301,L]
+RewriteRule ^media/Bild21-300x200\.jpg$ /media/Bild21.jpg [R=301,L]
+RewriteRule ^media/Bild22-300x200\.jpg$ /media/Bild22.jpg [R=301,L]
+RewriteRule ^media/Bild32-300x200\.jpg$ /media/Bild32.jpg [R=301,L]
+RewriteRule ^media/Bild33-300x200\.jpg$ /media/Bild33.jpg [R=301,L]
+RewriteRule ^media/Bild41-300x200\.jpg$ /media/Bild41.jpg [R=301,L]
+RewriteRule ^media/Bild5-300x200\.jpg$ /media/Bild5.jpg [R=301,L]
+RewriteRule ^media/Bild51-300x200\.jpg$ /media/Bild51.jpg [R=301,L]
+RewriteRule ^media/Bild6-300x200\.jpg$ /media/Bild6.jpg [R=301,L]
+RewriteRule ^media/Blasehase1-300x272\.jpg$ /media/Blasehase1.jpg [R=301,L]
+RewriteRule ^media/Blasehase2-300x200\.jpg$ /media/Blasehase2.jpg [R=301,L]
+RewriteRule ^media/Blasehase3-300x200\.jpg$ /media/Blasehase3.jpg [R=301,L]
+RewriteRule ^media/Blasehase4-300x200\.jpg$ /media/Blasehase4.jpg [R=301,L]
+RewriteRule ^media/Drucker2010-300x235\.jpg$ /media/Drucker2010.jpg [R=301,L]
+RewriteRule ^media/HeizRuehrer1-300x200\.jpg$ /media/HeizRuehrer1.jpg [R=301,L]
+RewriteRule ^media/HeizRuehrer3-300x200\.jpg$ /media/HeizRuehrer3.jpg [R=301,L]
+RewriteRule ^media/IMAG0307-300x169\.jpg$ /media/IMAG0307.jpg [R=301,L]
+RewriteRule ^media/IMG_0099-300x225\.jpg$ /media/IMG_0099.jpg [R=301,L]
+RewriteRule ^media/IMG_0103-300x225\.jpg$ /media/IMG_0103.jpg [R=301,L]
+RewriteRule ^media/IMG_0107-300x225\.jpg$ /media/IMG_0107.jpg [R=301,L]
+RewriteRule ^media/IMG_0508-2009-300x200\.jpg$ /media/IMG_0508-2009.jpg [R=301,L]
+RewriteRule ^media/IMG_0593-300x200\.jpg$ /media/IMG_0593.jpg [R=301,L]
+RewriteRule ^media/IMG_0672-300x200\.jpg$ /media/IMG_0672.jpg [R=301,L]
+RewriteRule ^media/IMG_0862-300x200\.jpg$ /media/IMG_0862.jpg [R=301,L]
+RewriteRule ^media/IMG_20140123_211203-300x225\.jpg$ /media/IMG_20140123_211203.jpg [R=301,L]
+RewriteRule ^media/IMG_20140124_014543-300x225\.jpg$ /media/IMG_20140124_014543.jpg [R=301,L]
+RewriteRule ^media/IMG_20140124_014549-300x225\.jpg$ /media/IMG_20140124_014549.jpg [R=301,L]
+RewriteRule ^media/IMG_20140124_014601-300x225\.jpg$ /media/IMG_20140124_014601.jpg [R=301,L]
+RewriteRule ^media/IMG_20140124_014609-300x225\.jpg$ /media/IMG_20140124_014609.jpg [R=301,L]
+RewriteRule ^media/IMG_20140124_014616-300x225\.jpg$ /media/IMG_20140124_014616.jpg [R=301,L]
+RewriteRule ^media/IMG_20140917_192037653_HDR-300x168\.jpg$ /media/IMG_20140917_192037653_HDR.jpg [R=301,L]
+RewriteRule ^media/IMG_2233-2015-200x300\.jpg$ /media/IMG_2233-2015.jpg [R=301,L]
+RewriteRule ^media/IMG_2848-2009-300x200\.jpg$ /media/IMG_2848-2009.jpg [R=301,L]
+RewriteRule ^media/IMG_9930-300x200\.jpg$ /media/IMG_9930.jpg [R=301,L]
+RewriteRule ^media/Intel-Edison-Arduino-Breakout-Kit-300x300\.jpg$ /media/Intel-Edison-Arduino-Breakout-Kit.jpg [R=301,L]
+RewriteRule ^media/Intel-Edison-Mini-Breakout-Kit-300x300\.jpg$ /media/Intel-Edison-Mini-Breakout-Kit.jpg [R=301,L]
+RewriteRule ^media/LM_Schaltung2-300x243\.png$ /media/LM_Schaltung2.png [R=301,L]
+RewriteRule ^media/Picoflasher-1024x683\.jpg$ /media/Picoflasher.jpg [R=301,L]
+RewriteRule ^media/Picoflasher-300x200\.jpg$ /media/Picoflasher.jpg [R=301,L]
+RewriteRule ^media/Screenshot_2012-06-01-14-09-12-300x180\.png$ /media/Screenshot_2012-06-01-14-09-12.png [R=301,L]
+RewriteRule ^media/Screenshot_20160519-224315-169x300\.png$ /media/Screenshot_20160519-224315.png [R=301,L]
+RewriteRule ^media/Screenshot_20160519-224338-169x300\.png$ /media/Screenshot_20160519-224338.png [R=301,L]
+RewriteRule ^media/Screenshot_20160519-224344-169x300\.png$ /media/Screenshot_20160519-224344.png [R=301,L]
+RewriteRule ^media/StepUp-Keksdose_Fertig-300x281\.jpg$ /media/StepUp-Keksdose_Fertig.jpg [R=301,L]
+RewriteRule ^media/StepUp-Keksdose_Layout-300x239\.png$ /media/StepUp-Keksdose_Layout.png [R=301,L]
+RewriteRule ^media/User-selection-001-300x217\.png$ /media/User-selection-001.png [R=301,L]
+RewriteRule ^media/alexa_skill_add_new_skill_configuration-300x252\.png$ /media/alexa_skill_add_new_skill_configuration.png [R=301,L]
+RewriteRule ^media/alexa_skill_add_new_skill_interaction_model-300x286\.png$ /media/alexa_skill_add_new_skill_interaction_model.png [R=301,L]
+RewriteRule ^media/alexa_skill_add_new_skill_skill_information-1-300x190\.png$ /media/alexa_skill_add_new_skill_skill_information-1.png [R=301,L]
+RewriteRule ^media/alexa_skill_dachboard-300x62\.png$ /media/alexa_skill_dachboard.png [R=301,L]
+RewriteRule ^media/alexa_skill_get_started-300x137\.png$ /media/alexa_skill_get_started.png [R=301,L]
+RewriteRule ^media/alexa_skill_homepage-300x125\.png$ /media/alexa_skill_homepage.png [R=301,L]
+RewriteRule ^media/alexa_skill_test-300x243\.png$ /media/alexa_skill_test.png [R=301,L]
+RewriteRule ^media/aws_home_page-300x110\.png$ /media/aws_home_page.png [R=301,L]
+RewriteRule ^media/aws_lambda_create_function-300x36\.png$ /media/aws_lambda_create_function.png [R=301,L]
+RewriteRule ^media/aws_lambda_function_details-300x266\.png$ /media/aws_lambda_function_details.png [R=301,L]
+RewriteRule ^media/aws_lambda_function_details_02-300x73\.png$ /media/aws_lambda_function_details_02.png [R=301,L]
+RewriteRule ^media/aws_lambda_function_details_03-300x300\.png$ /media/aws_lambda_function_details_03.png [R=301,L]
+RewriteRule ^media/aws_lambda_function_details_04-300x64\.png$ /media/aws_lambda_function_details_04.png [R=301,L]
+RewriteRule ^media/aws_lambda_new_role-300x138\.png$ /media/aws_lambda_new_role.png [R=301,L]
+RewriteRule ^media/aws_lambda_search-300x195\.png$ /media/aws_lambda_search.png [R=301,L]
+RewriteRule ^media/aws_lambda_trigger-300x93\.png$ /media/aws_lambda_trigger.png [R=301,L]
+RewriteRule ^media/aws_lambda_trigger_01-300x120\.png$ /media/aws_lambda_trigger_01.png [R=301,L]
+RewriteRule ^media/chchildvisitingclock-300x211\.png$ /media/chchildvisitingclock.png [R=301,L]
+RewriteRule ^media/chchildvisitingclock_html-300x192\.png$ /media/chchildvisitingclock_html.png [R=301,L]
+RewriteRule ^media/cropped-Banner-3\.png$ /media/Banner-3.png [R=301,L]
+RewriteRule ^media/cropped-Icon-180x180\.png$ /media/icon-180.png [R=301,L]
+RewriteRule ^media/cropped-Icon-192x192\.png$ /media/icon-192.png [R=301,L]
+RewriteRule ^media/cropped-Icon-32x32\.png$ /media/icon-32.png [R=301,L]
+RewriteRule ^media/csm_WH-13-232-EtB_01_25ce0f296d-20013-300x200\.jpg$ /media/csm_WH-13-232-EtB_01_25ce0f296d-20013.jpg [R=301,L]
+RewriteRule ^media/img_2893-300x200\.jpg$ /media/img_2893.jpg [R=301,L]
+RewriteRule ^media/moodle-300x300\.png$ /media/moodle.png [R=301,L]
+RewriteRule ^media/movieCollection1-300x225\.png$ /media/movieCollection1.png [R=301,L]
+RewriteRule ^media/movieCollection2-300x223\.png$ /media/movieCollection2.png [R=301,L]
+RewriteRule ^media/movieCollection3-300x224\.png$ /media/movieCollection3.png [R=301,L]
+RewriteRule ^media/picoflasher_final-300x300\.jpg$ /media/picoflasher_final.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/(.+)$ /media/$1 [R=301,L]
+RewriteRule ^(wp-admin|wp-json)(/.*)?$ - [G,L]
+RewriteRule ^(wp-login|xmlrpc|wp-cron|wp-config)\.php$ - [G,L]
+
+# Security headers
+<IfModule mod_headers.c>
+Header set Strict-Transport-Security "max-age=15768000; preload"
+Header set X-Frame-Options "SAMEORIGIN"
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+Header set Permissions-Policy "accelerometer=(), autoplay=(self \"https://www.youtube-nocookie.com\"), camera=(), encrypted-media=(self \"https://www.youtube-nocookie.com\"), fullscreen=(self \"https://www.youtube-nocookie.com\"), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self \"https://www.youtube-nocookie.com\"), usb=()"
+Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+</IfModule>
+
+# Compression for text files
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/xml text/xml text/plain application/json
+</IfModule>
+
+# Self-hosted video and its subtitles
+AddType video/mp4 .mp4
+AddType text/vtt .vtt
+
+# Caching
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType video/mp4 "access plus 1 month"
+ExpiresByType text/vtt "access plus 1 month"
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/webp "access plus 1 month"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+ExpiresByType text/javascript "access plus 1 year"
+ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# CSS and JS are linked with ?v=<version> and fonts never change: the browser may keep them
+# without asking the server again
+<IfModule mod_headers.c>
+<FilesMatch "\.(css|js|woff2)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+</IfModule>
+
+# Old WordPress ?page_id= links
+RewriteCond %{QUERY_STRING} (^|&)page_id=17(&|$)
+RewriteRule ^$ /? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=34(&|$)
+RewriteRule ^$ /projekte/rt-zeit/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=39(&|$)
+RewriteRule ^$ /projekte/heiz-ruhrplatte/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=46(&|$)
+RewriteRule ^$ /projekte/ethernet-laufschrift/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=55(&|$)
+RewriteRule ^$ /projekte/old-new-school-amp/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=66(&|$)
+RewriteRule ^$ /projekte/led-matrix/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=68(&|$)
+RewriteRule ^$ /projekte/getrankeautomat/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=72(&|$)
+RewriteRule ^$ /projekte/mach-schlott-den-frott/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=74(&|$)
+RewriteRule ^$ /projekte/bohrplotter/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=78(&|$)
+RewriteRule ^$ /projekte/led-tower/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=84(&|$)
+RewriteRule ^$ /projekte/movie-collection/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=87(&|$)
+RewriteRule ^$ /projekte/3d-drucker/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=89(&|$)
+RewriteRule ^$ /projekte/led-cube/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=91(&|$)
+RewriteRule ^$ /projekte/pa-anlage/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=161(&|$)
+RewriteRule ^$ /impressum/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=412(&|$)
+RewriteRule ^$ /projekte/kummerling-uhr/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=420(&|$)
+RewriteRule ^$ /projekte/7-segment-uhr/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=424(&|$)
+RewriteRule ^$ /projekte/mechanisches-7-segment-display/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=488(&|$)
+RewriteRule ^$ /projekte/useless-box/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=518(&|$)
+RewriteRule ^$ /projekte/automatische-getraenke-dosiermaschine/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=527(&|$)
+RewriteRule ^$ /projekte/arvik-arduino-vivarien-klimasteuerung/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=586(&|$)
+RewriteRule ^$ /projekte/bleigelladeschaltung/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=597(&|$)
+RewriteRule ^$ /projekte/ein-step-up-regler-fur-die-keksdose/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=607(&|$)
+RewriteRule ^$ /projekte/getting-started-with-node-js-on-intel-edison/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=627(&|$)
+RewriteRule ^$ /projekte/%C2%B5bot-android-app/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=811(&|$)
+RewriteRule ^$ /projekte/my-motercycle-route/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=835(&|$)
+RewriteRule ^$ /projekte/rt-42-watchface/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=876(&|$)
+RewriteRule ^$ /projekte/rt-alexa-skill/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=944(&|$)
+RewriteRule ^$ /projekte/child-visiting-clock/? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=951(&|$)
+RewriteRule ^$ /projekte/picoflasher/? [R=301,L]

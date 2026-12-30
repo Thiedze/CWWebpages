@@ -1,0 +1,28 @@
+<p>Nachdem wir vor kurzem festgestellt haben, dass man über diverse chinesische Anbieter für sehr kleines Geld an diverse Arduino-Microcontroller kommt, haben wir uns überlegt, was man damit so alles bauen könnte. Eine der ersten Ideen war dabei die Umsetzung einer schon länger im Ideenpool wartenden &#8222;Useless Box&#8220;.</p>
+<p>Für alle jene, die nun nicht wissen, was eine &#8222;Useless Box&#8220; darstellt:</p>
+<p>Es handelt sich hierbei um eine Box mit einem kleinen Schalter. Wird dieser Schalter auf &#8222;On&#8220; gelegt, öffnet sich der Deckel der Box, ein kleiner Arm kommt heraus und legt den Schalter wieder auf die &#8222;Off-Position&#8220;.</p>
+<p>Das war&#8217;s!</p>
+<p>Nutzlose Kiste, sagen Sie nun? Na ja, das deutet ja der Name bereits an! 🙂</p>
+<p>Wie schaut nun also unser Projekt aus?</p>
+<p>Wir möchten ebenfalls versuchen, eine kleine Useless Box zu realisieren. Zu diesem Zweck nutzen wir als Microcontroller einen &#8222;Arduino Nano&#8220;, einen &#8222;TowerPro SG90 Servo&#8220;, einen kleinen Piezosummer sowie ein Ultraschallmodul für Arduino. Außerdem natürlich noch die obligatorischen Kabel, Schalter, Batterien &#8230;</p>
+<p>Die Planungen sehen nun vor, eine Box zu bauen, welche sich nicht nur mit der Grundfunktion der Useless Box zufriedengibt, sondern darüber hinaus nach mehrmaligen Schaltvorgängen auch ihr Verhalten modifiziert.</p>
+<p>Der erste Schritt dieser Verhaltensmodifikation besteht zunächst darin, dass die Box irgendwann nicht mehr sofort den Schalter wieder zurückstellt, sondern damit beginnt, zufällig Zeitspannen abzuwarten, bevor sie reagiert. Auf der nächsten Stufe bleibt dann der Deckel halb geöffnet und die Box kann somit über den Ultraschallsensor wahrnehmen, wenn sich eine Hand dem Schalter nähert. In dem Fall schnellt der Arm vor, um der menschlichen Hand zuvorzukommen. Noch eine Stufe weiter soll die Box dann über kleine Lautsprecher &#8222;wütende&#8220; Signaltöne ausgeben, sobald der Schalter umgelegt wird. Optional ist auch denkbar, dass sie sich über ein kleines Rad in eine andere Richtung dreht und quasi die Flucht ergreift.</p>
+<p> 1. So schaut der Arbeitsplatz beim Basteln aus.</p>
+<p><img class="alignnone" src="/wp-content/uploads/IMG_20140123_211203-300x225.jpg" alt="IMG_20140123_211203" width="300" height="225" srcset="/wp-content/uploads/IMG_20140123_211203-300x225.jpg 300w, /wp-content/uploads/IMG_20140123_211203-1024x768.jpg 1024w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></p>
+
+<p>2. Ansicht der Hauptplatine im Bauch der Box. Als Mikrocontroller kommt ein <em>Arduino Nano</em> zum Einsatz.</p>
+<p><a href="/wp-content/uploads/IMG_20140124_014609.jpg"><img class="alignnone" src="/wp-content/uploads/IMG_20140124_014609-300x225.jpg" alt="IMG_20140124_014609" width="300" height="225" srcset="/wp-content/uploads/IMG_20140124_014609-300x225.jpg 300w, /wp-content/uploads/IMG_20140124_014609-1024x768.jpg 1024w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>
+
+<p>3. Blick in die Box. Links die Hauptplatine, mittig unten der Batteriekasten und rechts in der Deckelhälfte das Ultraschallmodul.</p>
+<p><a href="/wp-content/uploads/IMG_20140124_014601.jpg"><img class="alignnone" src="/wp-content/uploads/IMG_20140124_014601-300x225.jpg" alt="IMG_20140124_014601" width="300" height="225" srcset="/wp-content/uploads/IMG_20140124_014601-300x225.jpg 300w, /wp-content/uploads/IMG_20140124_014601-1024x768.jpg 1024w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a> </p>
+
+<p>4. Ansicht des geöffneten Deckels mit Ultraschallmodul.</p>
+<p><a href="/wp-content/uploads/IMG_20140124_014616.jpg"><img class="alignnone" src="/wp-content/uploads/IMG_20140124_014616-300x225.jpg" alt="IMG_20140124_014616" width="300" height="225" srcset="/wp-content/uploads/IMG_20140124_014616-300x225.jpg 300w, /wp-content/uploads/IMG_20140124_014616-1024x768.jpg 1024w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>
+
+<p>5. Zweite Deckelhälfte mit dem zu betätigenden Schalter. Rechts am Deckel ist der Arm zu erkennen, welcher den Schalter bedient.</p>
+<p><a href="/wp-content/uploads/IMG_20140124_014549.jpg"><img class="alignnone" src="/wp-content/uploads/IMG_20140124_014549-300x225.jpg" alt="IMG_20140124_014549" width="300" height="225" srcset="/wp-content/uploads/IMG_20140124_014549-300x225.jpg 300w, /wp-content/uploads/IMG_20140124_014549-1024x768.jpg 1024w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>
+
+<p>6. So sieht die zweite Deckelhälfte dann von unten aus. Bei dem aufgeklebten Servo handelt es sich um einen TowerPro SG90.</p>
+<p><a href="/wp-content/uploads/IMG_20140124_014543.jpg"><img class="alignnone" src="/wp-content/uploads/IMG_20140124_014543-300x225.jpg" alt="IMG_20140124_014543" width="300" height="225" srcset="/wp-content/uploads/IMG_20140124_014543-300x225.jpg 300w, /wp-content/uploads/IMG_20140124_014543-1024x768.jpg 1024w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>
+
+<p><a href="https://www.youtube.com/watch?v=0BkyVGoTNtI&#038;rel=0">https://www.youtube.com/watch?v=0BkyVGoTNtI&amp;rel=0</a></p>

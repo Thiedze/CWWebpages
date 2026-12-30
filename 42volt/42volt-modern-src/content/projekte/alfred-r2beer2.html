@@ -1,0 +1,38 @@
+<p>R2Beer2, genannt Alfred, ist unser neues Roboterprojekt: ein fahrender Getränkeservice, der Gäste selbstständig finden, zu ihnen fahren und ihnen ein Getränk (am liebsten ein kühles Bier) anbieten soll. Der Name ist Programm: R2Beer2 als Verbeugung vor dem wohl bekanntesten Droiden der Filmgeschichte, Alfred wie ein höflicher Butler. So spricht er auch mit seinen Gästen.</p>
+<h2>Das Chassis</h2>
+<p>Das Chassis besteht aus schwarzer Siebdruckplatte, also beschichtetem Birkensperrholz. Das passt zu einem Roboter, der mit Getränken unterwegs ist: Verschüttetes Bier lässt sich einfach abwischen.</p>
+<p>Die Platten sind CNC-gefräst und werden über Zapfen ineinandergesteckt. Die kleinen „Hundeknochen“ an den Ecken der Aussparungen sorgen dafür, dass die eckigen Zapfen trotz runden Fräsers sauber hineinpassen.</p>
+<p>Unter der großen, achteckigen Deckplatte sitzen seitlich luftbereifte Räder mit roten Felgen in eigenen Radkästen. Die Luftreifen schlucken Unebenheiten, damit auf dem Weg zum Gast nichts überschwappt.</p>
+<p><a href="/wp-content/uploads/alfred-r2beer2-chassis.jpg"><img src="/wp-content/uploads/alfred-r2beer2-chassis.jpg" alt="Rohbau von Alfred" width="800" height="600"></a></p>
+<h2>Die erste Fahrt: Las Vegas</h2>
+<p>Lange stand Alfred nicht still: Noch am selben Tag ist er zum ersten Mal gefahren. Auf „Alfred, Las Vegas!“ startet sein Partymodus. Alfred spielt Musik und tanzt dazu, indem er sich abwechselnd nach links und rechts dreht. Die Musik hört man im Video nicht, der Ton ist entfernt.</p>
+<figure class="clip">
+<video src="/wp-content/uploads/alfred-erste-fahrt.mp4" poster="/wp-content/uploads/alfred-erste-fahrt.jpg" width="720" height="1280" controls playsinline muted preload="none">
+<track kind="captions" src="/wp-content/uploads/alfred-erste-fahrt.vtt" srclang="de" label="Deutsch" default>
+</video>
+<figcaption>Alfred im Las-Vegas-Modus (ohne Ton, mit Untertitel)</figcaption>
+</figure>
+<h2>Ein Blick ins Innere</h2>
+<p>Ohne Deckplatte sieht man, was in Alfred steckt:</p>
+<ul>
+<li><strong>Gehirn:</strong> ein NVIDIA Jetson Orin Nano mit 8 GB im grünen Gehäuse aus dem 3D-Drucker. Die Software ist in Python geschrieben.</li>
+<li><strong>Energie:</strong> ein Lithium-Eisenphosphat-Akku (Accurat Traction T60) mit 25,6 V und 60 Ah, also gut 1,5 kWh. Sein Batteriemanagement funkt per Bluetooth, so kennt Alfred seinen Ladestand.</li>
+<li><strong>Antrieb:</strong> zwei Elektromotoren, je einer pro Rad. Dadurch kann Alfred auch auf der Stelle drehen. Der Jetson schickt die Fahrbefehle per USB an die Motorsteuerung. Die hat einen Watchdog: Kommen keine Befehle mehr an, bleiben die Motoren stehen.</li>
+<li><strong>Augen:</strong> vorne ein gelber Sicherheitslaserscanner von SICK (S300). Er tastet 190 Grad vor Alfred ab. Kommt ihm etwas näher als etwa 60 cm, schaltet er den Motoren direkt in der Hardware den Strom ab. Die Software bremst schon vorher: Ab 1,5 m wird Alfred langsamer, bei 80 cm hält er an.</li>
+<li><strong>Ohren und Stimme:</strong> oben auf dem Deckel ein ReSpeaker XVF3800 mit vier Mikrofonen (der leuchtende Ring im Video) und innen ein USB-Lautsprecher.</li>
+</ul>
+<p>Grüne Eckwinkel, ebenfalls aus dem 3D-Drucker, halten die Seitenwände zusammen.</p>
+<p><a href="/wp-content/uploads/alfred-r2beer2-innenleben.jpg"><img src="/wp-content/uploads/alfred-r2beer2-innenleben.jpg" alt="Innenleben von Alfred" width="480" height="640"></a></p>
+<h2>Sprachbefehle</h2>
+<p>Alfred hört aufs Wort, und zwar offline: Die Spracherkennung (Vosk) und seine deutsche Butlerstimme (Piper) laufen direkt auf dem Jetson. Damit Gespräche auf einer Party keine Befehle auslösen, reagiert er nur, wenn vorher sein Name fällt. Auf ein „Alfred“ piept er kurz und fragt: „Sie wünschen?“</p>
+<ul>
+<li><strong>„Beginne deine Arbeit“:</strong> Alfred fährt los und hält Ausschau nach durstigen Gästen.</li>
+<li><strong>„Las Vegas“:</strong> Partymodus mit Musik und Tanz.</li>
+<li><strong>„Benötigst du eine Pause?“:</strong> Alfred nennt seinen Ladestand.</li>
+<li><strong>„Hilfe“:</strong> Alfred zählt seine Befehle auf.</li>
+<li><strong>„Stopp“ oder „Halt“:</strong> Alfred bleibt stehen.</li>
+<li><strong>„Bier bitte“, „Folge mir“ und „Ladestation“</strong> versteht er schon, die passenden Fahrmodi kommen aber erst mit der Kamera.</li>
+</ul>
+<h2>Wie es weitergeht</h2>
+<p>Als Nächstes bekommt Alfred eine Kamera (Luxonis OAK-D Pro W). Mit ihr soll er Menschen erkennen, bis auf etwa 70 cm an sie heranfahren und per Handzeichen fragen, ob sie etwas trinken möchten: Daumen hoch heißt ja. Auf „Folge mir“ soll er seinem Gast in etwa einem Meter Abstand folgen, und auf „Ladestation“ findet er anhand von Markern selbst zurück zur Steckdose. Dazu kommt noch der Aufbau für die Getränke.</p>
+<p>Der Code liegt auf GitHub: <a href="https://github.com/Thiedze/CWR2Beer2" target="_blank" rel="noopener">Thiedze/CWR2Beer2</a>. Über die Fortschritte berichten wir hier.</p>

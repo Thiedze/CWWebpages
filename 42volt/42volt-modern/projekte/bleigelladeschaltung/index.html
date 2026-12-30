@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bleigelladeschaltung · 42Volt</title>
+<meta name="description" content="Als kleiner Ableger unseres Musik-aus-der-Dose-Projektes ist die Bleigelladeschaltung entstanden. Es wurde geboren, um die Notwendigkeit des ständigen …">
+<link rel="canonical" href="https://42volt.de/projekte/bleigelladeschaltung/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Bleigelladeschaltung · 42Volt">
+<meta property="og:description" content="Als kleiner Ableger unseres Musik-aus-der-Dose-Projektes ist die Bleigelladeschaltung entstanden. Es wurde geboren, um die Notwendigkeit des ständigen …">
+<meta property="og:url" content="https://42volt.de/projekte/bleigelladeschaltung/">
+<meta property="og:image" content="https://42volt.de/media/icon-192.png">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-campuswoche">Campuswochenprojekte</a></nav>
+  <h1>Bleigelladeschaltung</h1>
+  <div class="prose">
+<p>Als kleiner Ableger unseres Musik-aus-der-Dose-Projektes ist die Bleigelladeschaltung entstanden. Es wurde geboren, um die Notwendigkeit des ständigen Öffnens des Dosendeckels zum Laden des Bleigelakkus abzuschaffen. Und natürlich um das Laden ohne Zusatzgeräte zu ermöglichen.</p>
+<p>Als Erstes ging es darum, zu definieren, auf welche Spannung der Akku mit welchem maximalen Ladestrom geladen werden soll. Dies ist insbesondere wichtig, um eine unbeaufsichtigte Ladung zu ermöglichen und um die Lebensdauer des Akkus nicht zu verkürzen. <br>Nach einigem Datenblätterlesen sind wir dann zu dem Schluss gekommen, dass eine Ladeschlussspannung von 13,6 V und ein maximaler Ladestrom von 1 A für die verwendeten Akkus am besten geeignet sind.</p>
+<p>Dann ging es ans Planen, mit welcher Methode wir die Spannung und den Strom realisieren können. Nach mehrerem Hin und Her zwischen speziellen Lade-ICs oder einer einfachen Reglerschaltung mit Strombegrenzung sind wir dann zu dem Schluss gekommen, dass die einfachste Möglichkeit die beste ist. Natürlich auch um die Schaltung verständlich für Einsteiger zu halten. Als Regler wählten wir, aufgrund seiner geringen Kosten und absolut niedrigen Schaltungsaufwandes, den LM2575.</p>
+<figure class="img-right"><a href="/media/img/LM_Schaltung2-1033.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/LM_Schaltung2-480.webp 480w, /media/img/LM_Schaltung2-960.webp 960w, /media/img/LM_Schaltung2-1033.webp 1033w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/LM_Schaltung2.png" width="300" height="200" alt="Schaltplan der Ladeschaltung mit dem LM2575" loading="lazy" decoding="async"></picture></a><figcaption>Die LM2575-Beschaltung</figcaption></figure>
+<p>Nun war die Schaltung schnell gemacht und umgesetzt, doch dann stellte sich die Frage: Wie bekommen wir mit, dass der Akku voll ist? Und natürlich: Wann ist er überhaupt voll? E-Techniker wissen natürlich, dass die Ladekurve eines Akkumulators eine e-Funktion ist. Das heißt, der Ladestrom nimmt erst schnell und zum Ende immer langsamer ab. Er wird aber erst in der Unendlichkeit null. Also müssen wir einen Ladeendstrom definieren.</p>
+<p>Um diesen zu messen, haben wir in die Ladeleitung einen einfachen Messshunt eingebaut. Die darüber anliegende Spannung vergleichen wir dann über einen Komparator mit einer Referenz. Wird der Ladeendstrom unterschritten, bringt der Komparator eine LED zum Leuchten.</p>
+<p>Im Laufe der Entwicklung ist dann noch ein weiteres Feature hinzugekommen, das die Handhabung der Dose und des Akkus enorm verbessert. Wir haben eine Entladewarnung für den Akku hinzugefügt, um einer Tiefentladung vorzubeugen. Wird eine eingestellte Mindestspannung unterschritten, wird ein Summer eingeschaltet. Das Schöne dabei war, dass wir die Messstrecke des Reglers dafür missbrauchen konnten. Dies wurde auch wieder mit einer einfachen Komparatorschaltung gelöst.</p>
+<p>Für alle, die immer wieder fragen: &#8222;Wie? Wo?&#8220;<br>Hier die Anleitung zum Einstellen der Schaltung:<br><a href="/media/Einstellanleitung.pdf">EinstellanleitungBleigelladeschaltung</a></p>
+<figure class="img-plain"><a href="/media/img/IMG_20140917_192037653_HDR-1600.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/IMG_20140917_192037653_HDR-480.webp 480w, /media/img/IMG_20140917_192037653_HDR-960.webp 960w, /media/img/IMG_20140917_192037653_HDR-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_20140917_192037653_HDR.jpg" width="300" height="168" alt="Fertig bestückte Platine der Bleigel-Ladeschaltung" loading="lazy" decoding="async"></picture></a><figcaption>Die Ladeschaltung in Vollendung</figcaption></figure>
+<p>Lars Nienhaus</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><span></span><a class="pager-next" href="/projekte/ein-step-up-regler-fur-die-keksdose/"><span>Nächstes Projekt</span>Ein Step-up-Regler für die Keksdose</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

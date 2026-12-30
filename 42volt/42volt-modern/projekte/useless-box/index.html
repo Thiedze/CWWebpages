@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Useless Box · 42Volt</title>
+<meta name="description" content="Nachdem wir vor kurzem festgestellt haben, dass man über diverse chinesische Anbieter für sehr kleines Geld an diverse Arduino-Microcontroller kommt …">
+<link rel="canonical" href="https://42volt.de/projekte/useless-box/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Useless Box · 42Volt">
+<meta property="og:description" content="Nachdem wir vor kurzem festgestellt haben, dass man über diverse chinesische Anbieter für sehr kleines Geld an diverse Arduino-Microcontroller kommt …">
+<meta property="og:url" content="https://42volt.de/projekte/useless-box/">
+<meta property="og:image" content="https://42volt.de/media/icon-192.png">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-hacks">Hardwarehacks</a></nav>
+  <h1>Useless Box</h1>
+  <div class="prose">
+<p>Nachdem wir vor kurzem festgestellt haben, dass man über diverse chinesische Anbieter für sehr kleines Geld an diverse Arduino-Microcontroller kommt, haben wir uns überlegt, was man damit so alles bauen könnte. Eine der ersten Ideen war dabei die Umsetzung einer schon länger im Ideenpool wartenden &#8222;Useless Box&#8220;.</p>
+<p>Für alle jene, die nun nicht wissen, was eine &#8222;Useless Box&#8220; darstellt:</p>
+<p>Es handelt sich hierbei um eine Box mit einem kleinen Schalter. Wird dieser Schalter auf &#8222;On&#8220; gelegt, öffnet sich der Deckel der Box, ein kleiner Arm kommt heraus und legt den Schalter wieder auf die &#8222;Off-Position&#8220;.</p>
+<p>Das war&#8217;s!</p>
+<p>Nutzlose Kiste, sagen Sie nun? Na ja, das deutet ja der Name bereits an! 🙂</p>
+<p>Wie schaut nun also unser Projekt aus?</p>
+<p>Wir möchten ebenfalls versuchen, eine kleine Useless Box zu realisieren. Zu diesem Zweck nutzen wir als Microcontroller einen &#8222;Arduino Nano&#8220;, einen &#8222;TowerPro SG90 Servo&#8220;, einen kleinen Piezosummer sowie ein Ultraschallmodul für Arduino. Außerdem natürlich noch die obligatorischen Kabel, Schalter, Batterien &#8230;</p>
+<p>Die Planungen sehen nun vor, eine Box zu bauen, welche sich nicht nur mit der Grundfunktion der Useless Box zufriedengibt, sondern darüber hinaus nach mehrmaligen Schaltvorgängen auch ihr Verhalten modifiziert.</p>
+<p>Der erste Schritt dieser Verhaltensmodifikation besteht zunächst darin, dass die Box irgendwann nicht mehr sofort den Schalter wieder zurückstellt, sondern damit beginnt, zufällig Zeitspannen abzuwarten, bevor sie reagiert. Auf der nächsten Stufe bleibt dann der Deckel halb geöffnet und die Box kann somit über den Ultraschallsensor wahrnehmen, wenn sich eine Hand dem Schalter nähert. In dem Fall schnellt der Arm vor, um der menschlichen Hand zuvorzukommen. Noch eine Stufe weiter soll die Box dann über kleine Lautsprecher &#8222;wütende&#8220; Signaltöne ausgeben, sobald der Schalter umgelegt wird. Optional ist auch denkbar, dass sie sich über ein kleines Rad in eine andere Richtung dreht und quasi die Flucht ergreift.</p>
+<p> 1. So schaut der Arbeitsplatz beim Basteln aus.</p>
+<p><a href="/media/img/IMG_20140123_211203-1024.webp" class="zoom img-plain"><picture><source type="image/webp" srcset="/media/img/IMG_20140123_211203-480.webp 480w, /media/img/IMG_20140123_211203-960.webp 960w, /media/img/IMG_20140123_211203-1024.webp 1024w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_20140123_211203.jpg" width="300" height="225" alt="Arbeitsplatz im Labor mit Laptop und Werkzeug" loading="lazy" decoding="async"></picture></a></p>
+
+<p>2. Ansicht der Hauptplatine im Bauch der Box. Als Mikrocontroller kommt ein <em>Arduino Nano</em> zum Einsatz.</p>
+<p><a href="/media/img/IMG_20140124_014609-1600.webp" class="zoom img-plain"><picture><source type="image/webp" srcset="/media/img/IMG_20140124_014609-480.webp 480w, /media/img/IMG_20140124_014609-960.webp 960w, /media/img/IMG_20140124_014609-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_20140124_014609.jpg" width="300" height="225" alt="Hauptplatine der Useless Box mit Arduino Nano" loading="lazy" decoding="async"></picture></a></p>
+
+<p>3. Blick in die Box. Links die Hauptplatine, mittig unten der Batteriekasten und rechts in der Deckelhälfte das Ultraschallmodul.</p>
+<p><a href="/media/img/IMG_20140124_014601-1600.webp" class="zoom img-plain"><picture><source type="image/webp" srcset="/media/img/IMG_20140124_014601-480.webp 480w, /media/img/IMG_20140124_014601-960.webp 960w, /media/img/IMG_20140124_014601-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_20140124_014601.jpg" width="300" height="225" alt="Blick in die Useless Box mit Hauptplatine, Batteriekasten und Ultraschallmodul" loading="lazy" decoding="async"></picture></a> </p>
+
+<p>4. Ansicht des geöffneten Deckels mit Ultraschallmodul.</p>
+<p><a href="/media/img/IMG_20140124_014616-1600.webp" class="zoom img-plain"><picture><source type="image/webp" srcset="/media/img/IMG_20140124_014616-480.webp 480w, /media/img/IMG_20140124_014616-960.webp 960w, /media/img/IMG_20140124_014616-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_20140124_014616.jpg" width="300" height="225" alt="Geöffneter Deckel der Useless Box mit Ultraschallmodul" loading="lazy" decoding="async"></picture></a></p>
+
+<p>5. Zweite Deckelhälfte mit dem zu betätigenden Schalter. Rechts am Deckel ist der Arm zu erkennen, welcher den Schalter bedient.</p>
+<p><a href="/media/img/IMG_20140124_014549-1600.webp" class="zoom img-plain"><picture><source type="image/webp" srcset="/media/img/IMG_20140124_014549-480.webp 480w, /media/img/IMG_20140124_014549-960.webp 960w, /media/img/IMG_20140124_014549-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_20140124_014549.jpg" width="300" height="225" alt="Deckelhälfte der Useless Box mit dem Kippschalter" loading="lazy" decoding="async"></picture></a></p>
+
+<p>6. So sieht die zweite Deckelhälfte dann von unten aus. Bei dem aufgeklebten Servo handelt es sich um einen TowerPro SG90.</p>
+<p><a href="/media/img/IMG_20140124_014543-1600.webp" class="zoom img-plain"><picture><source type="image/webp" srcset="/media/img/IMG_20140124_014543-480.webp 480w, /media/img/IMG_20140124_014543-960.webp 960w, /media/img/IMG_20140124_014543-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_20140124_014543.jpg" width="300" height="225" alt="Deckelhälfte von unten mit dem Servo TowerPro SG90" loading="lazy" decoding="async"></picture></a></p>
+
+<p><a href="https://www.youtube.com/watch?v=0BkyVGoTNtI&#038;rel=0">https://www.youtube.com/watch?v=0BkyVGoTNtI&amp;rel=0</a></p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/old-new-school-amp/"><span>Vorheriges Projekt</span>Old New School Amp</a><span></span></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

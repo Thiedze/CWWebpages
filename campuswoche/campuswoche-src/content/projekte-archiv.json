@@ -1,0 +1,96 @@
+{
+  "note": "Older projects from the WordPress course list (Kurse), shown on /projekte/ after the current ones. Texts edited from the original descriptions.",
+  "projects": [
+    {
+      "name": "S.P.I.N",
+      "slug": "spin",
+      "image": "/wp-content/uploads/2025/04/ominwheel.png",
+      "description_html": "<p>S.P.I.N steht für „Smarte Platform für Intelligente Navigation“: eine selbst gebaute Transportplattform für Material, die dank Omni-Rädern in jede Richtung fahren kann.</p><p>Begonnen wurde das Projekt schon während des Semesters. In der Campuswoche ging es darum, die Plattform ausgiebig zu testen und um weitere Funktionen zu erweitern.</p>",
+      "max": "1"
+    },
+    {
+      "name": "DIY-Pflanzensensor",
+      "slug": "diy-pflanzensensor",
+      "image": "/wp-content/uploads/2025/04/chatgpt-image-apr-21-2025-12_17_42-pm.png",
+      "description_html": "<p>In diesem Projekt entsteht ein smarter Sensor, der die Bedürfnisse von Zimmerpflanzen messbar macht. Ein ESP32 erfasst Bodenfeuchtigkeit, Temperatur und Lichtintensität. So seht ihr, wann gegossen werden sollte, ob der Standort hell genug ist und ob die Temperatur passt.</p><p>Nebenbei ist der Sensor ein guter Einstieg in IoT, Datenübertragung und Smart-Home-Integration. Der ESP32 lässt später auch moderne Protokolle wie Zigbee und Thread zu.</p>",
+      "max": "2"
+    },
+    {
+      "name": "Autodarts",
+      "slug": "autodarts",
+      "image": "/wp-content/uploads/2025/04/img_3715-scaled.jpeg",
+      "description_html": "<p>Eine Steel-Dartscheibe, die selbst mitzählt: Das Projekt verbindet das klassische Dartspiel mit moderner Technik. Ziel ist es, die Punkte der Spieler:innen automatisch zu erkennen, zu zählen und anzuzeigen.</p>",
+      "max": "3"
+    },
+    {
+      "name": "Auto Saftbar",
+      "slug": "auto-saftbar",
+      "image": "/wp-content/uploads/2025/04/cocktailbot.png",
+      "description_html": "<p>Eine automatische Cocktailmaschine für die eigene Küche oder Bar. Ähnlich wie beim Thermomix wählt ihr ein Rezept aus einer Datenbank und werdet Schritt für Schritt durch die Zubereitung geführt.</p><p>Die Maschine misst alle flüssigen Zutaten ab und füllt sie automatisch ins Glas. Den Rest gebt ihr von Hand dazu.</p>",
+      "max": "2"
+    },
+    {
+      "name": "Micromouse",
+      "slug": "micromouse",
+      "image": "/wp-content/uploads/2024/03/image.png",
+      "description_html": "<p>Beim Micromouse-Wettbewerb finden kleine, autonome Roboter, die „Mäuse“, ihren Weg durch ein Labyrinth. Ziel ist es, das Labyrinth möglichst schnell und präzise zu erkunden.</p><p>Die Mäuse sind höchstens 10 × 10 × 10 cm groß und nutzen Sensoren und Algorithmen, um ihre Umgebung wahrzunehmen und den Weg zu finden. Neben der Standard-Disziplin um die schnellste Zeit gibt es eine Freestyle-Disziplin, in der Teams zusätzliche Aufgaben programmieren.</p><p>Ein Projekt für alle, die Robotik, Sensorik und Programmierung zusammenbringen wollen.</p>",
+      "max": "2"
+    },
+    {
+      "name": "Blade Your Way",
+      "slug": "blade-your-way",
+      "image": "/wp-content/uploads/2024/04/Blade_your_way.png",
+      "description_html": "<p>Ein Hobbyprojekt rund um eine eigene Cloud-Plattform auf Basis eines IBM BladeCenters. Eine selbst entwickelte Software erweitert die Plattform zu einer funktionsfähigen und skalierbaren Cloud-Infrastruktur.</p>",
+      "max": "1"
+    },
+    {
+      "name": "Selbstbalancierender Roboter",
+      "slug": "selbstbalancierender-roboter",
+      "image": "/wp-content/uploads/2023/04/WhatsApp_Bild_2023-04-06_um_21.20.41.jpg",
+      "description_html": "<p>Ein kleiner Roboter, der sich selbst in Balance hält. Herzstück sind ein ESP32 und präzise Schrittmotoren.</p><p>Versprochen wird vor allem eins: viel Spaß beim Bauen und Programmieren dieses kleinen Gefährts. Grundlegende Programmierkenntnisse sind Voraussetzung.</p>",
+      "max": "0"
+    },
+    {
+      "name": "C@mpus-AMP",
+      "slug": "campus-amp",
+      "image": "/wp-content/uploads/2023/03/raspberry-pi-raspi-electronics-microchip-chip-circuit.jpg",
+      "description_html": "<p>Die Idee entstand im Homeoffice während der Pandemie: Schreibtisch, Monitore und Kopfhörer waren schnell beisammen, nur eine gute Lösung für Hintergrundmusik fehlte. Etwas von der Stange kam nicht in Frage, und so wurde aus dem Office-AMP der C@mpus-AMP.</p><p>Im Projekt baut ihr euren eigenen Audioverstärker mit besonderen Funktionen. Gesteuert wird er von einem ESP32, den ihr mit Arduino programmiert.</p>",
+      "max": "4"
+    },
+    {
+      "name": "Campuswochen-Geocache",
+      "slug": "campuswochen-geocache",
+      "image": "/wp-content/uploads/2023/03/pastedImage-1.png",
+      "description_html": "<p>Ziel ist ein eigener Geocache auf dem Campus. Nach einer kurzen Einführung ins Geocaching und seine wichtigsten Regeln sammelt ihr Ideen und setzt sie gemeinsam um.</p><p>Weil die Gruppe klein ist, kann auf die Wünsche aller eingegangen werden. Am Ende steht ein unterhaltsamer Cache, den andere suchen können.</p>",
+      "max": "3"
+    },
+    {
+      "name": "ESP32-Internetradio",
+      "slug": "esp32-internetradio",
+      "image": "/wp-content/uploads/2023/03/photo_2023-03-15_11-33-46.jpg",
+      "description_html": "<p>Internetradio kaufen oder selbst bauen? Es geht, und zwar mit erstaunlich wenigen Bauteilen.</p><p>Ihr erlebt die Entwicklung eines Geräts von der Idee bis zum fertigen Radio: Anforderungen prüfen, Bauteile auswählen, Platinen herstellen und löten, ein Holzgehäuse bauen, alles einbauen und verdrahten. Danach geht es an die Software.</p><p>Erfahrung mit der Arduino-IDE und C oder C++ ist hilfreich. Das fertige Radio konnte man zum Selbstkostenpreis mitnehmen.</p>",
+      "max": "7"
+    },
+    {
+      "name": "Wortuhr",
+      "slug": "wortuhr",
+      "image": "/wp-content/uploads/2019/04/Wortuhr.jpg",
+      "description_html": "<p>Uhren gibt es viele, aber die Wortuhr ist anders: Sie zeigt die Uhrzeit in Wörtern auf einer Buchstabenmatrix an, minutengenau und in frei wählbaren Farben.</p><p>Ihr bekommt Einblicke in Elektrotechnik, Informatik und Mechanik. Programmier- oder Lötkenntnisse braucht ihr nicht. Wer die Uhr mit nach Hause nehmen wollte, zahlte einen Beitrag für das Material.</p>",
+      "max": "11"
+    },
+    {
+      "name": "BBB",
+      "slug": "bbb",
+      "image": "/wp-content/uploads/2019/04/Partypanzer.jpg",
+      "description_html": "<p>Ein WLAN-gesteuerter Roboter auf Basis eines ESP32, fast komplett aus selbst entworfener Hard- und Software: eigene Platinen, eigene 3D-Bauteile und eine eigene Steuersoftware in C mit der Arduino IDE.</p><p>Grundlage war ein Prototyp aus der Campuswoche 2018, der schon fahren, Hindernisse per Ultraschall erkennen und sich per Smartphone steuern ließ. Ziel war es, Roboter und Herstellung so zu verbessern, dass auch Einsteiger:innen ihn selbst bauen können.</p>",
+      "max": "4"
+    },
+    {
+      "name": "LED-Cube 5³",
+      "slug": "led-cube",
+      "image": "/wp-content/uploads/2018/04/LED_cube_5x5x5-e1524179669571.jpg",
+      "description_html": "<p>Ein LED-Würfel aus 5 × 5 × 5 = 125 LEDs, angesteuert von einem ARM-Cortex-M-Mikrocontroller. Jede LED lässt sich einzeln in 16 Millionen Farben ansteuern, so entstehen eigene Lichtmuster.</p><p>Zuerst wird fleißig gelötet, danach geht es an die Lichtmuster. Nach einer Woche haltet ihr einen funktionsfähigen Würfel in den Händen.</p>",
+      "max": "7"
+    }
+  ]
+}

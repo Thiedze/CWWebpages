@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arduino Vivarien Klimasteuerung · 42Volt</title>
+<meta name="description" content="Grundidee der ARVIK (Arduino Vivarien Klimasteuerung)">
+<link rel="canonical" href="https://42volt.de/projekte/arvik-arduino-vivarien-klimasteuerung/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Arduino Vivarien Klimasteuerung · 42Volt">
+<meta property="og:description" content="Grundidee der ARVIK (Arduino Vivarien Klimasteuerung)">
+<meta property="og:url" content="https://42volt.de/projekte/arvik-arduino-vivarien-klimasteuerung/">
+<meta property="og:image" content="https://42volt.de/media/icon-192.png">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-hacks">Hardwarehacks</a></nav>
+  <h1>Arduino Vivarien Klimasteuerung</h1>
+  <div class="prose">
+<p><strong>Grundidee der ARVIK (Arduino Vivarien Klimasteuerung)</strong></p>
+<p>Das ARVIK-Projekt widmet sich der Entwicklung, Konstruktion und Programmierung eines Kontrollcomputers zur Simulation und Steuerung von Klimaverhältnissen in Vivarien. Zu diesem Zweck verfügt die ARVIK über eine Reihe von Sensoren, um das Klima erfassen und über angeschlossene Gerätschaften live beeinflussen zu können. Anhand der Sensoren können dazu an bis zu vier Stellen im Terrarium sowohl die Temperatur als auch die Luftfeuchtigkeit und Helligkeit gemessen werden. Die ermittelten Werte werden dann mit den Zielvorgaben abgeglichen und die entsprechenden Endgeräte wie etwa Licht, Regen- bzw. Nebelanlage, Heizung oder Lüfter angesteuert.</p>
+<p><strong>1. Hardware</strong></p>
+<p>Die ARVIK basiert auf einem Arduino Mega als Steuereinheit. Selbiger ist verbunden mit einem Ethernet-Shield, um die ARVIK sowohl per USB als auch über ein Browserinterface zugänglich zu machen. Auf der Frontseite befinden sich im oberen Bereich zwei LCD-Displays mit jeweils 20&#215;4 Zeichen. Im unteren Bereich der Frontblende ist eine Reihe Umschalter angebracht, um jeden der Steuerkanäle zwischen Ein-Aus-Automatik durchschalten zu können. Eine darüber liegende RGB-LED zeigt über ihre Farbe jeweils den aktuellen Modus an.</p>
+<p>An der Rückseite der ARVIK liegt zunächst eine Kaltgerätebuchse mit Sicherung als Stromversorgung mit 230V. Daneben jeweils eine Buchse für USB und Ethernetanschluss. Außerdem mehrere Diodenbuchsen für die Sensoreingänge. Die Kanäle setzen sich zusammen aus acht Kaltgerätebuchsen für die Ansteuerung von Geräten mit 230V sowie zwei eventuell PWM-Diodenbuchsen zur Ansteuerung von RGB-LED-Leisten.</p>
+<p>Im Inneren der Steuerung werden die Signale vom Arduino ausgewertet und entsprechende Steuersignale über ein Relaismodul an die jeweiligen 230V-Kanäle weitergegeben. Außerdem befindet sich hier auch ein DCF77-Empfänger für die zeitliche Steuerung des Controllers.</p>
+<p><strong>2. Software</strong></p>
+<p>Die Hauptaufgabe der ARVIK ist die Steuerung des Klimas innerhalb des Vivariums. Dazu umfasst das Programm eine Reihe von ineinander verschachtelten Modi. Zunächst einmal kann der Betrieb zwischen festen Uhrzeiten und astronomischem Betrieb gewechselt werden. Dies bedeutet, dass je nach Auswahl der Sonnenauf- und -untergang zu festen Zeiten stattfinden oder aber mit dem natürlichen Tagesrhythmus synchronisiert werden.</p>
+<p>Darüber hinaus verfügt das Programm über die Möglichkeit, Jahreszeiten zu berücksichtigen und somit etwa zwischen Trocken- und Regenzeiten zu differenzieren, was jeweils direkten Einfluss auf die Ausprägung des Wetters hat. Die Wetterbedingungen liegen jeweils in unterschiedlichen Varianten vor und umfassen Modi wie etwa Sonnig, Wolkig, Regen, Gewitter &#8230; Dabei gibt es von jedem Modus mehrere Varianten mit unterschiedlich heftigen Wetterbedingungen. Die Abfolge der Modi wird täglich randomisiert ermittelt, wobei jedoch je nach Einstellung auch die Tageszeit und Jahreszeit Einfluss auf die Abfolge haben können, um eine naturgetreue Simulation zu ermöglichen.</p>
+<p> To be continued &#8230;</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><span></span><a class="pager-next" href="/projekte/old-new-school-amp/"><span>Nächstes Projekt</span>Old New School Amp</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

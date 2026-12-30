@@ -1,0 +1,39 @@
+# secrets and personal upload records
+.deploy-state/
+.netrc
+netrc
+.env*
+*.key
+*.pem
+*.p12
+id_rsa*
+id_ed25519*
+credentials*.json
+token
+
+# WordPress copies, backups and database dumps never belong in this repo
+backups/
+campuswoche/campuswoche-static/
+42volt/42volt/
+42volt/42volt-static/
+*.wpress
+*.sql
+*.sql.gz
+*.zip
+*.php
+
+# internal files
+campuswoche/campuswoche-src/content/eventfrog/
+campuswoche/campuswoche-src/content/news/
+campuswoche/campuswoche-src/content/news.json
+campuswoche/campuswoche-src/docs/
+campuswoche/campuswoche-src/mails/
+campuswoche/campuswoche-src/eventfrog-ticket/
+campuswoche/campuswoche-new/
+campuswoche/campuswoche-modern/test/
+eventfrog-test.py
+
+# generated
+.imgcache/
+__pycache__/
+.DS_Store

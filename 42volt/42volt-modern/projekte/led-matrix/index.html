@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED-Matrix · 42Volt</title>
+<meta name="description" content="Leuchtdioden gehören fest ins Programm des RT-Labors. Neben diversen kleineren LED-Clustern gab es des Öfteren den Wunsch, steuerbare LED-Objekte zu …">
+<link rel="canonical" href="https://42volt.de/projekte/led-matrix/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="LED-Matrix · 42Volt">
+<meta property="og:description" content="Leuchtdioden gehören fest ins Programm des RT-Labors. Neben diversen kleineren LED-Clustern gab es des Öfteren den Wunsch, steuerbare LED-Objekte zu …">
+<meta property="og:url" content="https://42volt.de/projekte/led-matrix/">
+<meta property="og:image" content="https://42volt.de/media/Bild21.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-anzeigen">Anzeigen &amp; Displays</a></nav>
+  <h1>LED-Matrix</h1>
+  <div class="prose">
+<p>Leuchtdioden gehören fest ins Programm des RT-Labors. Neben diversen kleineren LED-Clustern gab es des Öfteren den Wunsch, steuerbare LED-Objekte zu konstruieren. Den Anfang machte noch der Nachbau des Fnordlichts des CCC. Wie immer war das einigen unserer RT-Labor-Mitgliedern nicht genug. Als wir dann noch über eine erstklassige Software zur Ansteuerung von LED-Matrixen stolperten, war klar: Eine RGB-LED-Matrix musste her.</p>
+<figure class="img-left"><a href="/media/img/Bild1-576.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild1-480.webp 480w, /media/img/Bild1-576.webp 576w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild1.jpg" width="300" height="200" alt="Leuchtende RGB-LEDs der LED-Matrix im Dunkeln" loading="lazy" decoding="async"></picture></a><figcaption>Matrix in Aktion</figcaption></figure>
+<p>Da die Steuerungssoftware auf das DMX-Protokoll setzte, war die Frage der passenden Ansteuerung im Handumdrehen geklärt. Auf der Suche nach der besten Anordnung der Leuchtdioden half die Mathematik uns weiter. Ein DMX-Bus kann maximal 512 Kanäle verwalten. Diese Anzahl muss bei der Verwendung von RGB-Leuchtdioden gedrittelt werden, da jeder Farbe ein eigener Kanal zugeordnet werden muss. Ordnet man die LEDs dann noch rasterförmig an, ist 160 die sinnvollste Zahl, mit der sich eine Matrix aufbauen lässt, da sie sich gut in Blöcke à 4&#215;4 zerlegen lässt.</p>
+<p>So konstruierten wir also Einzelplatinen, bei denen die Leuchtdioden in 4&#215;4-Rasterung angeordnet waren. Die Abstände wurden so gewählt, dass man die Platinen endlos aneinanderreihen konnte. Wir entschieden uns letztendlich für eine 5&#215;2-Anordnung der 4&#215;4 fassenden Grundplatinen, womit wir wieder bei den angesprochenen 160 RGB-Leuchtdioden wären.</p>
+<p>Für die Helligkeitsregelung der einzelnen Kanäle setzten wir auf das bekannte Prinzip der Pulsweitenmodulation. Hier bot sich mit dem TLC59116-IC von TI ein sehr guter Treiberbaustein an. Dieser IC verfügt neben einem I2C-Interface zur Ansteuerung auch über 16 hochfrequente PWM-Kanäle mit eingebauten Konstantstromquellen. Dank der hohen Schaltfrequenz gibt es kein störendes Flimmern der Leuchtdioden, wie es sonst oft bei softwarebasierten PWM-Lösungen auftritt. Da sich der Software- und Schaltungsaufwand durch diesen IC stark reduzierte, beschlossen wir, aus dieser Schaltung gleich ein Campuswochenprojekt zu machen, bei dem jeder Teilnehmer sich ein 4&#215;4-Pixel mit nach Hause nehmen konnte.</p>
+<figure class="img-left"><a href="/media/img/Bild21-972.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild21-480.webp 480w, /media/img/Bild21-960.webp 960w, /media/img/Bild21-972.webp 972w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild21.jpg" width="300" height="200" alt="Mehrere LED-Matrix-Module leuchten in Regenbogenfarben auf dem Labortisch" loading="lazy" decoding="async"></picture></a><figcaption>Mehrere Matrizen</figcaption></figure>
+
+<figure class="img-right"><a href="/media/img/Bild32-972.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild32-480.webp 480w, /media/img/Bild32-960.webp 960w, /media/img/Bild32-972.webp 972w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild32.jpg" width="300" height="200" alt="LED-Matrizen zeigen Schriftzeichen im Dunkeln" loading="lazy" decoding="async"></picture></a><figcaption>Schrift auf einer Matrix</figcaption></figure>
+<p>Als Leuchtdioden wählten wir PLCC6-RGB-Dioden, da diese über eine sehr gute Farbmischung verfügen und mit ihrer geringen Stromaufnahme ideale Lasten für den TLC-IC darstellen. Einen RS485-Wandler vom Typ SN75176 und einen Atmega8-µController später war die Schaltungsauslegung auch schon abgeschlossen. Noch ein paar Block- und Pufferkondensatoren hinzugefügt und die Masterplatinen konnten in China geordert werden. Die Wartezeit bis zur Lieferung der Platinen wurde mit dem Programmieren der notwendigen Software überbrückt. Die quelloffene DMX-Empfangsroutine von Hendrik Hölscher bildete die Grundlage für den Empfang der DMX-Daten. Anschließend mussten die einzelnen Daten der Kanäle nur noch per I2C-Bus den Treiberbausteinen zugewiesen werden. Nach dieser 10-minütigen Programmierorgie gab es also noch viel Wartezeit mit anderen Projekten zu überbrücken, bis es endlich an die Montage der Matrix ging. Das Ergebnis hängt seitdem bei zweien unserer Kommilitonen im Wohnzimmer und sorgt für die richtige Lounge-Atmosphäre.</p>
+<figure class="img-left"><a href="/media/img/Bild5-972.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild5-480.webp 480w, /media/img/Bild5-960.webp 960w, /media/img/Bild5-972.webp 972w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild5.jpg" width="300" height="200" alt="Große LED-Matrix mit Farbverlauf im Dunkeln" loading="lazy" decoding="async"></picture></a><figcaption>Mehrere Matrizen</figcaption></figure>
+<p><a href="/media/Bild4.jpg"> </a></p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/kummerling-uhr/"><span>Vorheriges Projekt</span>Kümmerling-Uhr</a><a class="pager-next" href="/projekte/led-tower/"><span>Nächstes Projekt</span>LED-Tower</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

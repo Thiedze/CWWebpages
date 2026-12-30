@@ -1,0 +1,17 @@
+<figure class="alignleft" id="attachment_258"><img src="/wp-content/uploads/IMG_0099-300x225.jpg" alt="" width="300" height="225" srcset="/wp-content/uploads/IMG_0099-300x225.jpg 300w, /wp-content/uploads/IMG_0099.jpg 512w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"><figcaption id="caption-attachment-258">Cube von oben</figcaption></figure>
+<p>Schon relativ früh im Studium wollte ich einen RGB-Würfel (eigentlich 8³) bauen, konnte dies aber nicht umsetzen, da zu dem Zeitpunkt 2007/2008 die LEDs und PWM-Treiber recht teuer waren (Software-PWM kam nicht in Frage). Thanks to globalization :-D. 2011 wurde es dann endlich umgesetzt. Erstmal nur als kleine Variante.</p>
+
+<div>
+<div> </div>
+<div> </div>
+<div> </div>
+<div> </div>
+<div> </div>
+<div> </div>
+<figure class="alignleft" id="attachment_260"><a href="/wp-content/uploads/IMG_0107.jpg"><img src="/wp-content/uploads/IMG_0107-300x225.jpg" alt="Cube von Oben" width="300" height="225" srcset="/wp-content/uploads/IMG_0107-300x225.jpg 300w, /wp-content/uploads/IMG_0107.jpg 512w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a><figcaption id="caption-attachment-260">Cube von oben</figcaption></figure>
+<p>Der Würfel besteht aus 64 5mm RGB-LEDs (Rot, Grün, Blau). Die LEDs sind in der Ausführung mit gemeinsamer Kathode (R, G, B, GND). Jede der 3 Farben kann in ihrer Helligkeit geregelt werden (PWM 8 Bit pro Farbe). Um einen 3D-Effekt zu erreichen, werden 4 Matrizen aus 4&#215;4 LEDs übereinander gestapelt.</p>
+
+<figure class="alignleft" id="attachment_259"><a href="/wp-content/uploads/IMG_0103.jpg"><img src="/wp-content/uploads/IMG_0103-300x225.jpg" alt="Vorderansicht des Cubes" width="300" height="225" srcset="/wp-content/uploads/IMG_0103-300x225.jpg 300w, /wp-content/uploads/IMG_0103.jpg 512w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a><figcaption id="caption-attachment-259">Vorderansicht des Cubes</figcaption></figure>
+<p>Der Cube besteht aus 2 Platinen mit 200mm x 100mm. Jede Platine steuert 2 Ebenen und 32 LEDs. Die Kathoden einer Ebene können über einen FET getrennt zur Masse geschaltet werden (Multiplexen Empfehlung: 4x 100Hz → 2,5ms/Ebene). Die Ansteuerung kann mit einem Mikrocontroller erfolgen, der über ein SPI (o. Ä.) + 6 I/O-Leitungen verfügt.</p>
+<p>Herz einer Platine ist der TLC5947 von TI. Der TLC wird aber nur zur Erzeugung der PWM benutzt und nicht „zusätzlich“ als Konstantstromquelle für die LEDs. Die Datenleitungen sind über Optokoppler getrennt (max. 2MBit). Auf jeder Platine werden die Signale durch die Treiber 74HCT244/240 aufbereitet. Die Spannungsversorgung beträgt 5V und die Stromaufnahme (komplett weiß) ca. 2A.</p>
+</div>

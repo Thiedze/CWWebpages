@@ -1,0 +1,68 @@
+# Static site, no PHP
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+# The host's PageSpeed module caches and rewrites CSS/JS and can serve stale files; the build already optimizes everything
+<IfModule pagespeed_module>
+ModPagespeed off
+</IfModule>
+
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# Old WordPress URLs
+RewriteRule ^home/?$ / [R=301,L]
+RewriteRule ^(feed|comments/feed)(/.*)?$ / [R=301,L]
+RewriteRule ^projekte/(wall-of-light|software-apps)/?$ /#projekte [R=301,NE,L]
+# The project overview page was removed: the homepage section (with category filter) replaces it
+RewriteRule ^projekte/?$ /#projekte [R=301,NE,L]
+# Images moved from the old WordPress folder (links from other sites keep working)
+RewriteRule ^wp-content/uploads/(.+)$ /media/$1 [R=301,L]
+RewriteRule ^(wp-admin|wp-json)(/.*)?$ - [G,L]
+RewriteRule ^(wp-login|xmlrpc|wp-cron|wp-config)\.php$ - [G,L]
+
+# Security headers
+<IfModule mod_headers.c>
+Header set Strict-Transport-Security "max-age=15768000; preload"
+Header set X-Frame-Options "SAMEORIGIN"
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+Header set Permissions-Policy "accelerometer=(), autoplay=(self \"https://www.youtube-nocookie.com\"), camera=(), encrypted-media=(self \"https://www.youtube-nocookie.com\"), fullscreen=(self \"https://www.youtube-nocookie.com\"), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self \"https://www.youtube-nocookie.com\"), usb=()"
+Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+</IfModule>
+
+# Compression for text files
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/xml text/xml text/plain application/json
+</IfModule>
+
+# Self-hosted video and its subtitles
+AddType video/mp4 .mp4
+AddType text/vtt .vtt
+
+# Caching
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType video/mp4 "access plus 1 month"
+ExpiresByType text/vtt "access plus 1 month"
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/webp "access plus 1 month"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+ExpiresByType text/javascript "access plus 1 year"
+ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# CSS and JS are linked with ?v=<version> and fonts never change: the browser may keep them
+# without asking the server again
+<IfModule mod_headers.c>
+<FilesMatch "\.(css|js|woff2)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+</IfModule>

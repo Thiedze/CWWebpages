@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ein Step-up-Regler für die Keksdose · 42Volt</title>
+<meta name="description" content="Aus der Not der nicht abzuschätzenden Lieferzeiten chinesischer Hardwarehersteller ist dieses Miniprojekt entstanden. Die Verstärkermodule, die wir in …">
+<link rel="canonical" href="https://42volt.de/projekte/ein-step-up-regler-fur-die-keksdose/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Ein Step-up-Regler für die Keksdose · 42Volt">
+<meta property="og:description" content="Aus der Not der nicht abzuschätzenden Lieferzeiten chinesischer Hardwarehersteller ist dieses Miniprojekt entstanden. Die Verstärkermodule, die wir in …">
+<meta property="og:url" content="https://42volt.de/projekte/ein-step-up-regler-fur-die-keksdose/">
+<meta property="og:image" content="https://42volt.de/media/StepUp-Keksdose_Fertig.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-campuswoche">Campuswochenprojekte</a></nav>
+  <h1>Ein Step-up-Regler für die Keksdose</h1>
+  <div class="prose">
+<p>Aus der Not der nicht abzuschätzenden Lieferzeiten chinesischer Hardwarehersteller ist dieses Miniprojekt entstanden. Die Verstärkermodule, die wir in unseren Keksdosen einsetzen, benötigen 18V bis 32V Versorgungsspannung, ein Bleigelakku liefert aber nur 12V, aus diesem Grund ist ein Regler notwendig, der uns diese Spannungen generiert. Zu Anfang haben wir fertige Module bei einem chinesischen Hersteller gekauft. Die Lieferzeiten waren aber nie abzuschätzen. Da wir zur Campuswoche welche brauchten, aber nicht lange darauf warten konnten, kam mir die Aufgabe zu, schnell eine Alternative zu entwickeln.</p>
+<figure class="img-right"><a href="/media/img/StepUp-Keksdose_Layout-1280.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/StepUp-Keksdose_Layout-480.webp 480w, /media/img/StepUp-Keksdose_Layout-960.webp 960w, /media/img/StepUp-Keksdose_Layout-1280.webp 1280w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/StepUp-Keksdose_Layout.png" width="300" height="239" alt="Platinenlayout des Step-up-Reglers in der Layout-Software" loading="lazy" decoding="async"></picture></a><figcaption>Layout des Step-up-Reglers</figcaption></figure>
+<p>Nach kurzer Recherche zu Step-up-Reglern und deren Prinzip bin ich dann auf den LM2577 gestoßen. Ein IC, welches vieles der Regelung schon integriert hat und somit das Design erheblich vereinfacht. Also galt es nur noch, die bescheidene restliche Zusatzbeschaltung auszurechnen und das Layout zu erstellen. Die ersten Schritte waren schnell getan, aber an einigen Stellen haperte es dann doch. Es stellte sich heraus, dass doch einige Randbedingungen in die Berechnungen einfließen. Als ich es denn aber einmal verstanden und den Prozess durchexerziert hatte, war es gar nicht mehr so kompliziert.</p>
+<p>Die Schaltung wurde dann auch noch pünktlich zur Campuswoche fertig und konnte kurz vorher noch einigen Tests unterzogen werden.</p>
+<figure class="img-center"><a href="/media/img/StepUp-Keksdose_Fertig-1413.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/StepUp-Keksdose_Fertig-480.webp 480w, /media/img/StepUp-Keksdose_Fertig-960.webp 960w, /media/img/StepUp-Keksdose_Fertig-1413.webp 1413w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/StepUp-Keksdose_Fertig.jpg" width="300" height="281" alt="Fertig aufgebauter Step-up-Regler mit Spule und Elektrolytkondensatoren" loading="lazy" decoding="async"></picture></a><figcaption>Die fertige Schaltung</figcaption></figure>
+<p>Lars Nienhaus</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/bleigelladeschaltung/"><span>Vorheriges Projekt</span>Bleigelladeschaltung</a><a class="pager-next" href="/projekte/led-cube/"><span>Nächstes Projekt</span>LED-Cube</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

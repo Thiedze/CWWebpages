@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Campuswoche doodle tile: light bulb, gear, atom, chip, resistor, wrench, LED, soldering iron, star -->
+  <g transform="translate(28 22) rotate(-12 22 30)">
+    <path d="M22 4c-10 0-18 8-18 18 0 7 4 11 7 15 2 3 3 5 3 8h16c0-3 1-5 3-8 3-4 7-8 7-15 0-10-8-18-18-18z"/>
+    <path d="M14 51h16M15 57h14M18 63h8"/>
+    <path d="M22 45V30l-5-5M22 30l5-5"/>
+  </g>
+  <g transform="translate(200 18)">
+    <circle cx="30" cy="30" r="10"/>
+    <path d="M30 6v8M30 46v8M6 30h8M46 30h8M13 13l6 6M41 41l6 6M13 47l6-6M41 19l6-6"/>
+    <circle cx="30" cy="30" r="19"/>
+  </g>
+  <g transform="translate(120 110) rotate(18 30 30)">
+    <ellipse cx="30" cy="30" rx="28" ry="10"/>
+    <ellipse cx="30" cy="30" rx="28" ry="10" transform="rotate(60 30 30)"/>
+    <ellipse cx="30" cy="30" rx="28" ry="10" transform="rotate(-60 30 30)"/>
+    <circle cx="30" cy="30" r="3"/>
+  </g>
+  <g transform="translate(24 150) rotate(8 30 30)">
+    <rect x="12" y="12" width="36" height="36" rx="4"/>
+    <rect x="22" y="22" width="16" height="16" rx="2"/>
+    <path d="M20 4v8M30 4v8M40 4v8M20 48v8M30 48v8M40 48v8M4 20h8M4 30h8M4 40h8M48 20h8M48 30h8M48 40h8"/>
+  </g>
+  <g transform="translate(222 150) rotate(-25 30 10)">
+    <path d="M0 10h14M46 10h14"/>
+    <rect x="14" y="2" width="32" height="16" rx="6"/>
+    <path d="M22 2v16M30 2v16M38 2v16"/>
+  </g>
+  <g transform="translate(230 228) rotate(35 25 25)">
+    <path d="M10 40l20-20M30 20c-3-7 0-15 8-17l-5 7 3 5 6 1 5-6c2 8-5 15-13 13M10 40c-3 3-8 0-5-5"/>
+  </g>
+  <g transform="translate(120 230)">
+    <path d="M10 26c0-9 6-16 14-16s14 7 14 16v8H10z"/>
+    <path d="M8 34h32M18 34v20M30 34v14"/>
+    <path d="M24 2v4M8 8l3 3M40 8l-3 3"/>
+  </g>
+  <g transform="translate(30 250) rotate(-30 30 10)">
+    <path d="M2 10h22l6-5h22l6 5-6 5H30l-6-5"/>
+    <path d="M58 10h10"/>
+  </g>
+  <g transform="translate(270 100)">
+    <path d="M12 2l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z"/>
+  </g>
+  <g transform="translate(92 34)">
+    <path d="M2 14c6-12 14 12 20 0s14 12 20 0"/>
+  </g>
+  <g transform="translate(176 80)">
+    <circle cx="6" cy="6" r="5"/>
+  </g>
+  <g transform="translate(74 112)">
+    <path d="M2 2l10 10M12 2L2 12"/>
+  </g>
+</svg>

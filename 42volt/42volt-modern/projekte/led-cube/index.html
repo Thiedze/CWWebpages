@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED-Cube · 42Volt</title>
+<meta name="description" content="Schon relativ früh im Studium wollte ich einen RGB-Würfel (eigentlich 8³) bauen, konnte dies aber nicht umsetzen, da zu dem Zeitpunkt 2007/2008 die LEDs …">
+<link rel="canonical" href="https://42volt.de/projekte/led-cube/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="LED-Cube · 42Volt">
+<meta property="og:description" content="Schon relativ früh im Studium wollte ich einen RGB-Würfel (eigentlich 8³) bauen, konnte dies aber nicht umsetzen, da zu dem Zeitpunkt 2007/2008 die LEDs …">
+<meta property="og:url" content="https://42volt.de/projekte/led-cube/">
+<meta property="og:image" content="https://42volt.de/media/IMG_0099.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-campuswoche">Campuswochenprojekte</a></nav>
+  <h1>LED-Cube</h1>
+  <div class="prose">
+<figure class="img-left"><a href="/media/img/IMG_0099-512.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/IMG_0099-480.webp 480w, /media/img/IMG_0099-512.webp 512w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_0099.jpg" width="300" height="225" alt="LED-Würfel aus 64 RGB-LEDs auf seiner Platine, von oben" loading="lazy" decoding="async"></picture></a><figcaption>Cube von oben</figcaption></figure>
+<p>Schon relativ früh im Studium wollte ich einen RGB-Würfel (eigentlich 8³) bauen, konnte dies aber nicht umsetzen, da zu dem Zeitpunkt 2007/2008 die LEDs und PWM-Treiber recht teuer waren (Software-PWM kam nicht in Frage). Thanks to globalization :-D. 2011 wurde es dann endlich umgesetzt. Erstmal nur als kleine Variante.</p>
+
+<div>
+<div> </div>
+<div> </div>
+<div> </div>
+<div> </div>
+<div> </div>
+<div> </div>
+<figure class="img-left"><a href="/media/img/IMG_0107-512.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/IMG_0107-480.webp 480w, /media/img/IMG_0107-512.webp 512w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_0107.jpg" width="300" height="225" alt="LED-Würfel von oben mit Flachbandkabel zur Steuerung" loading="lazy" decoding="async"></picture></a><figcaption>Cube von oben</figcaption></figure>
+<p>Der Würfel besteht aus 64 5mm RGB-LEDs (Rot, Grün, Blau). Die LEDs sind in der Ausführung mit gemeinsamer Kathode (R, G, B, GND). Jede der 3 Farben kann in ihrer Helligkeit geregelt werden (PWM 8 Bit pro Farbe). Um einen 3D-Effekt zu erreichen, werden 4 Matrizen aus 4&#215;4 LEDs übereinander gestapelt.</p>
+
+<figure class="img-left"><a href="/media/img/IMG_0103-512.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/IMG_0103-480.webp 480w, /media/img/IMG_0103-512.webp 512w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/IMG_0103.jpg" width="300" height="225" alt="Vorderansicht des LED-Würfels" loading="lazy" decoding="async"></picture></a><figcaption>Vorderansicht des Cubes</figcaption></figure>
+<p>Der Cube besteht aus 2 Platinen mit 200mm x 100mm. Jede Platine steuert 2 Ebenen und 32 LEDs. Die Kathoden einer Ebene können über einen FET getrennt zur Masse geschaltet werden (Multiplexen Empfehlung: 4x 100Hz → 2,5ms/Ebene). Die Ansteuerung kann mit einem Mikrocontroller erfolgen, der über ein SPI (o. Ä.) + 6 I/O-Leitungen verfügt.</p>
+<p>Herz einer Platine ist der TLC5947 von TI. Der TLC wird aber nur zur Erzeugung der PWM benutzt und nicht „zusätzlich“ als Konstantstromquelle für die LEDs. Die Datenleitungen sind über Optokoppler getrennt (max. 2MBit). Auf jeder Platine werden die Signale durch die Treiber 74HCT244/240 aufbereitet. Die Spannungsversorgung beträgt 5V und die Stromaufnahme (komplett weiß) ca. 2A.</p>
+</div>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/ein-step-up-regler-fur-die-keksdose/"><span>Vorheriges Projekt</span>Ein Step-up-Regler für die Keksdose</a><a class="pager-next" href="/projekte/mach-schlott-den-frott/"><span>Nächstes Projekt</span>Mach Schlott den Frott</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

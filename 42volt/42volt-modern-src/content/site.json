@@ -1,0 +1,330 @@
+{
+  "contact": "<p>Westfälische Hochschule Campus Bocholt<br />\nSebastian Thiems<br />\nMünsterstrasse 265<br />\n46397 Bocholt</p>",
+  "categories": [
+    {
+      "name": "Software & Apps",
+      "slug": "software",
+      "projects": [
+        "child-visiting-clock",
+        "rt-alexa-skill",
+        "getting-started-with-node-js-on-intel-edison",
+        "movie-collection",
+        "rt-zeit",
+        "µbot-android-app",
+        "my-motercycle-route",
+        "rt-42-watchface"
+      ]
+    },
+    {
+      "name": "Anzeigen & Displays",
+      "slug": "anzeigen",
+      "projects": [
+        "7-segment-uhr",
+        "ethernet-laufschrift",
+        "kummerling-uhr",
+        "led-matrix",
+        "led-tower",
+        "mechanisches-7-segment-display"
+      ]
+    },
+    {
+      "name": "Hardware & Mechanik",
+      "slug": "hardware",
+      "projects": [
+        "alfred-r2beer2",
+        "automatische-getraenke-dosiermaschine",
+        "3d-drucker",
+        "bohrplotter",
+        "getrankeautomat",
+        "heiz-ruhrplatte",
+        "pa-anlage",
+        "picoflasher"
+      ]
+    },
+    {
+      "name": "Campuswochenprojekte",
+      "slug": "campuswoche",
+      "projects": [
+        "bleigelladeschaltung",
+        "ein-step-up-regler-fur-die-keksdose",
+        "led-cube",
+        "mach-schlott-den-frott"
+      ]
+    },
+    {
+      "name": "Hardwarehacks",
+      "slug": "hacks",
+      "projects": [
+        "arvik-arduino-vivarien-klimasteuerung",
+        "old-new-school-amp",
+        "useless-box"
+      ]
+    }
+  ],
+  "projects": {
+    "child-visiting-clock": {
+      "title": "Child Visiting Clock",
+      "cover": "/wp-content/uploads/chchildvisitingclock.png",
+      "focus": [
+        0.72,
+        0.5
+      ]
+    },
+    "rt-alexa-skill": {
+      "title": "RT-Alexa-Skill",
+      "cover": "/wp-content/uploads/alexa_skill_homepage.png",
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    "getting-started-with-node-js-on-intel-edison": {
+      "title": "Getting Started with Node.js on Intel Edison",
+      "cover": "/wp-content/uploads/Intel-Edison-Mini-Breakout-Kit.jpg",
+      "focus": [
+        0.55,
+        0.55
+      ]
+    },
+    "movie-collection": {
+      "title": "Movie Collection",
+      "cover": "/wp-content/uploads/movieCollection2.png",
+      "focus": [
+        0.55,
+        0.45
+      ]
+    },
+    "rt-zeit": {
+      "title": "RT-Zeit",
+      "cover": null,
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "µbot-android-app": {
+      "title": "µBot-Android-App",
+      "cover": null,
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "my-motercycle-route": {
+      "title": "My Motorcycle Route",
+      "cover": "/wp-content/uploads/Screenshot_20160519-224344.png",
+      "focus": [
+        0.5,
+        0.35
+      ]
+    },
+    "rt-42-watchface": {
+      "title": "RT 42 Watchface",
+      "cover": "/wp-content/uploads/rt-42-time_36580122.png",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    "7-segment-uhr": {
+      "title": "7-Segment-Uhr",
+      "cover": "/wp-content/uploads/2013-09-13-16.08.17.jpg",
+      "focus": [
+        0.62,
+        0.5
+      ]
+    },
+    "ethernet-laufschrift": {
+      "title": "Ethernet-Laufschrift",
+      "cover": null,
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "kummerling-uhr": {
+      "title": "Kümmerling-Uhr",
+      "cover": "video:FA_jldmBgyw",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "led-matrix": {
+      "title": "LED-Matrix",
+      "cover": "/wp-content/uploads/Bild21.jpg",
+      "focus": [
+        0.35,
+        0.5
+      ]
+    },
+    "led-tower": {
+      "title": "LED-Tower",
+      "cover": "/wp-content/uploads/Bild41.jpg",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    "mechanisches-7-segment-display": {
+      "title": "Mechanisches 7-Segment-Display",
+      "cover": "video:34G1Eek7shc",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "automatische-getraenke-dosiermaschine": {
+      "title": "Automatische Getränke-Dosiermaschine",
+      "cover": "/wp-content/uploads/csm_WH-13-232-EtB_01_25ce0f296d-20013.jpg",
+      "focus": [
+        0.4,
+        0.45
+      ]
+    },
+    "3d-drucker": {
+      "title": "3D-Drucker",
+      "cover": "/wp-content/uploads/Drucker2010.jpg",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    "bohrplotter": {
+      "title": "Bohrplotter",
+      "cover": null,
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "getrankeautomat": {
+      "title": "Getränkeautomat",
+      "cover": "/wp-content/uploads/20120924_185511.jpg",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    "heiz-ruhrplatte": {
+      "title": "Heiz-Rührplatte",
+      "cover": "/wp-content/uploads/HeizRuehrer3.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "pa-anlage": {
+      "title": "PA-Anlage",
+      "cover": "video:ZFxHxPN90eQ",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "picoflasher": {
+      "title": "Picoflasher",
+      "cover": "/wp-content/uploads/Picoflasher-1024x683.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "bleigelladeschaltung": {
+      "title": "Bleigelladeschaltung",
+      "cover": "/wp-content/uploads/IMG_20140917_192037653_HDR.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "ein-step-up-regler-fur-die-keksdose": {
+      "title": "Ein Step-up-Regler für die Keksdose",
+      "cover": "/wp-content/uploads/StepUp-Keksdose_Fertig.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "led-cube": {
+      "title": "LED-Cube",
+      "cover": "/wp-content/uploads/IMG_0099.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "mach-schlott-den-frott": {
+      "title": "Mach Schlott den Frott",
+      "cover": "/wp-content/uploads/Blasehase2.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "arvik-arduino-vivarien-klimasteuerung": {
+      "title": "Arduino Vivarien Klimasteuerung",
+      "cover": null,
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "old-new-school-amp": {
+      "title": "Old New School Amp",
+      "cover": "/wp-content/uploads/20120906_171816.jpg",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    "useless-box": {
+      "title": "Useless Box",
+      "cover": "/wp-content/uploads/IMG_20140124_014616.jpg",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    "alfred-r2beer2": {
+      "title": "🍺 Alfred alias R2Beer2",
+      "cover": "/wp-content/uploads/alfred-r2beer2-chassis.jpg",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    }
+  },
+  "page_ids": {
+    "944": "/projekte/child-visiting-clock/",
+    "876": "/projekte/rt-alexa-skill/",
+    "607": "/projekte/getting-started-with-node-js-on-intel-edison/",
+    "84": "/projekte/movie-collection/",
+    "34": "/projekte/rt-zeit/",
+    "627": "/projekte/%C2%B5bot-android-app/",
+    "811": "/projekte/my-motercycle-route/",
+    "835": "/projekte/rt-42-watchface/",
+    "420": "/projekte/7-segment-uhr/",
+    "46": "/projekte/ethernet-laufschrift/",
+    "412": "/projekte/kummerling-uhr/",
+    "66": "/projekte/led-matrix/",
+    "78": "/projekte/led-tower/",
+    "424": "/projekte/mechanisches-7-segment-display/",
+    "518": "/projekte/automatische-getraenke-dosiermaschine/",
+    "87": "/projekte/3d-drucker/",
+    "74": "/projekte/bohrplotter/",
+    "68": "/projekte/getrankeautomat/",
+    "39": "/projekte/heiz-ruhrplatte/",
+    "91": "/projekte/pa-anlage/",
+    "951": "/projekte/picoflasher/",
+    "586": "/projekte/bleigelladeschaltung/",
+    "597": "/projekte/ein-step-up-regler-fur-die-keksdose/",
+    "89": "/projekte/led-cube/",
+    "72": "/projekte/mach-schlott-den-frott/",
+    "527": "/projekte/arvik-arduino-vivarien-klimasteuerung/",
+    "55": "/projekte/old-new-school-amp/",
+    "488": "/projekte/useless-box/",
+    "17": "/",
+    "161": "/impressum/"
+  }
+}

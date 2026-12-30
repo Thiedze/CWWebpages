@@ -1,0 +1,85 @@
+<p>Da ich im Rahmen einer Semesterarbeit mit dem Intel Edison zu tun hatte, habe ich Euch hier mal kurz und bündig die notwendigen Schritte zusammengefasst, um auf dem Intel Edison Node.js-Anwendungen zu entwickeln und auszuführen.</p>
+<p> Als Betriebssystem auf meinem eigenen Rechner verwende ich Ubuntu 14.04, aber Intel stellt selbst auch Anleitungen bereit für Mac OSX (<a href="https://communities.intel.com/docs/DOC-23193" target="_blank" rel="noopener">hier</a>) und Windows (<a href="https://communities.intel.com/docs/DOC-23192" target="_blank" rel="noopener">hier</a>). Auf dem Edison läuft Linux Yocto, das extra für solche Embedded-Systeme initiiert wurde.</p>
+<p>Schritt 1.) Kauft Euch einen Intel Edison mit Breakout-Board</p>
+<p>Zurzeit gibt es 2 Breakout-<del></del>Boards:</p>
+<ul>
+<li>Ein großes (genannt &#8222;Arduino Breakout Kit&#8220;) mit allen möglichen Anschlüssen, die insbesondere für Entwickler gedacht sind, die auf dem Edison mit Arduino-Anwendungen arbeiten wollen</li>
+</ul>
+<p><a href="/wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit.jpg"><img class="alignnone" src="/wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-300x300.jpg" alt="Intel Edison Arduino Breakout Kit" width="300" height="300" srcset="/wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-300x300.jpg 300w, /wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-150x150.jpg 150w, /wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-45x45.jpg 45w, /wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-32x32.jpg 32w, /wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-64x64.jpg 64w, /wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-96x96.jpg 96w, /wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-128x128.jpg 128w, /wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit-100x100.jpg 100w, /wp-content/uploads/Intel-Edison-Arduino-Breakout-Kit.jpg 600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>
+<ul>
+<li>Ein kleines (genannt &#8222;Mini Breakout Kit&#8220;), das sich prinzipiell erstmal an alle richtet. Beide Breakout-Boards unterscheiden sich in der Anzahl der Anschlüsse, die Möglichkeiten, den Edison zu verwenden, sind jedoch bei beiden gleich, da beide diesen als Basis nutzen.</li>
+</ul>
+<p><a href="/wp-content/uploads/Intel-Edison-Mini-Breakout-Kit.jpg"><img class="alignnone" src="/wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-300x300.jpg" alt="Intel Edison Mini Breakout Kit" width="300" height="300" srcset="/wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-300x300.jpg 300w, /wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-150x150.jpg 150w, /wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-45x45.jpg 45w, /wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-32x32.jpg 32w, /wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-64x64.jpg 64w, /wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-96x96.jpg 96w, /wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-128x128.jpg 128w, /wp-content/uploads/Intel-Edison-Mini-Breakout-Kit-100x100.jpg 100w, /wp-content/uploads/Intel-Edison-Mini-Breakout-Kit.jpg 600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>
+<p>Ich werde im Folgenden mit dem Mini Breakout Kit arbeiten, da ich mit Arduino hier nichts am Hut habe.</p>
+<p>Schritt 2.) Anschluss</p>
+<ul>
+<li>Der Intel Edison wird einfach auf das Breakout-Board gesteckt und mit den beiliegenden Muttern handfest fixiert. Intel selbst schreibt, dass diese Muttern nicht wirklich wichtig sind, da der Stecker, der den Edison mit dem Breakout-Board verbindet, bereits ziemlich fest sitzt. Das kann ich nur bestätigen ^^.</li>
+<li>Am Breakout-Board sind 2 Micro-USB-Anschlüsse vorhanden. Beide müssen in den PC eingesteckt werden. Bei mir wollte das Breakout-Board erst angehen, als ich den unteren (aus Sicht des abgebildeten Bildes) Anschluss genutzt habe. Ich vermute daher, dass er für die Stromversorgung genutzt wird. Für das Flashen der Firmware in Schritt 3 werden definitiv beide Anschlüsse gebraucht, später kann es gut sein, dass es ausreicht, nur den Stromanschluss zu nutzen. Ich werde dies noch genauer herausfinden und hier ergänzen.</li>
+</ul>
+
+<p>Schritt 3.) Das Flashen der Firmware</p>
+<ul>
+<li>Wenn Ihr alles richtig angeschlossen habt, erscheint nun ein neues Laufwerk mit dem Namen &#8222;Edison&#8220;</li>
+<li>Öffnet dieses Laufwerk. Falls dort bereits Dateien vorhanden sind, müssen diese gelöscht werden, da sie (vermutlich) eine veraltete Version von Yocto Linux enthalten.
+<ul>
+<li>Dazu gebt Ihr Folgendes in die Konsole ein:</li>
+</ul>
+</li>
+</ul>
+<p><em>cd /media/[username]/Edison</em></p>
+<p>also bei mir beispielsweise:</p>
+<p><em>cd /media/jan/Edison/</em></p>
+<ul>
+<li>Anschließend müsst Ihr alle Dateien mit den folgenden Befehlen löschen:</li>
+</ul>
+<p><em>&#8222;rm -rf *&#8220;  </em>(dies löscht alle sichtbaren Dateien)</p>
+<p>und</p>
+<p><em>&#8222;rm -rf \.*&#8220;</em> (dies löscht alle unsichtbaren Dateien)</p>
+<ul>
+<li>Ladet Euch von <a href="https://communities.intel.com/docs/DOC-23242" target="_blank" rel="noopener">hier</a> das aktuelle Yocto-Linux-System herunter und entpackt die darin enthaltenen Dateien auf das Laufwerk des Intel Edison<a href="/wp-content/uploads/Auswahl-001.png"><img class="aligncenter" src="/wp-content/uploads/Auswahl-001-300x74.png" alt="Auswahl-001" width="300" height="74" srcset="/wp-content/uploads/Auswahl-001-300x74.png 300w, /wp-content/uploads/Auswahl-001.png 1009w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a><a href="/wp-content/uploads/Auswahl-0011.png"><img class="aligncenter" src="/wp-content/uploads/Auswahl-0011-300x218.png" alt="Auswahl-001" width="300" height="218" srcset="/wp-content/uploads/Auswahl-0011-300x218.png 300w, /wp-content/uploads/Auswahl-0011.png 1019w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></li>
+<li>Für den nächsten Schritt benötigen wir nun zuerst das Programm &#8222;screen&#8220;. Um es zu installieren, öffnet nun die Konsole und gebt Folgendes ein:</li>
+</ul>
+<p><em>sudo apt-get update</em></p>
+<p><em>sudo apt-get install screen</em></p>
+<ul>
+<li>Anschließend könnt Ihr auf den Edison mit Hilfe der Konsole zugreifen. Dazu Folgendes in die Konsole eingeben:</li>
+</ul>
+<p><em>sudo screen /dev/ttyUSB0 115200</em></p>
+<ul>
+<li>Wenn alles gut gelaufen ist, seht Ihr erst einmal gar nichts auf der Konsole. Das soll nicht weiter verwunderlich sein, einfach 2x Enter drücken und schon taucht Yocto-Linux auf.</li>
+<li> Als Benutzernamen gebt Ihr &#8222;<em>root</em>&#8220; ein und das Passwortfeld bestätigt Ihr einfach mit Enter.</li>
+<li>Anschließend muss folgender Befehl eingegeben werden, um den Edison dazu zu bewegen, das neue Yocto Linux zu installieren.</li>
+</ul>
+<p><em>&#8222;reboot ota&#8220;</em></p>
+<ul>
+<li>Der Edison rödelt nun eine ganze Weile, startet neu und anschließend seid Ihr wieder bei der Login-Maske.</li>
+</ul>
+<p>Schritt 4.) Installation der Entwicklungsumgebung Intel XDK IoT Edition</p>
+<ul>
+<li>Intel stellt für die Entwicklung mit Node.JS eine &#8222;eigene&#8220; Entwicklungsumgebung mit dem kryptischen Namen &#8222;Intel XDK IoT Edition&#8220; bereit, deren Editor auf dem Editor &#8222;Brackets&#8220; basiert.</li>
+<li>Ladet Euch die Entwicklungsumgebung <a href="https://software.intel.com/en-us/html5/xdk-iot" target="_blank" rel="noopener">hier</a> herunter. Beim Klick auf &#8222;Download Go!&#8220; landet Ihr auf einer übersichtlichen HTML5-Seite, die die Entwicklungsumgebung zuerst in Euren Browser lädt und Euch dazu sogar noch einen schicken Ladebalken anzeigt :O</li>
+<li>Nach dem Download der Entwicklungsumgebung entpackt Ihr diese und wechselt mit der Konsole in das Verzeichnis, in dem die entpackten Dateien liegen, also z. B. in den Ordner &#8222;Downloads&#8220;</li>
+</ul>
+<p><em>cd Downloads/iot_web_linux64/</em></p>
+<ul>
+<li>Die Installation startet ihr mit folgendem Befehl:</li>
+</ul>
+<p><em>./install.sh</em></p>
+<ul>
+<li>Alles Weitere macht das Installationsskript für Euch. Folgt einfach den Anweisungen auf dem Bildschirm. Evtl. müsst ihr euer Root-Passwort eingeben, das kommt ganz drauf an, was ihr bei &#8222;Select Installation mode&#8220; ausgewählt habt. <a href="/wp-content/uploads/User-selection-001.png"><img class="aligncenter" src="/wp-content/uploads/User-selection-001-300x217.png" alt="User selection-001" width="300" height="217" srcset="/wp-content/uploads/User-selection-001-300x217.png 300w, /wp-content/uploads/User-selection-001.png 700w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></li>
+<li>Nach erfolgreicher Installation könnt ihr über Dash nach XDK suchen und die Entwicklungsumgebung ausführen (Windows-Taste drücken, XDK eingeben, auf das Logo von Intel XDK IoT Edition klicken).</li>
+<li>Leider verlangt das Tool, dass man sich einen Nutzeraccount bei Intel anlegt, was uns aber nicht weiter aufhält. Wer mag, kann hier auch Fakedaten eingeben und bei Bedarf eine E-Mail-Adresse von <a href="http://10minutemail.com/">10minutemail.com</a> nehmen. Diese E-Mail-Adressen sind immer nur für 10 Minuten erreichbar und werden anschließend zerstört. Ideal also, um Werbung von Zwangsregistrierungen abzuwehren.</li>
+</ul>
+<p>Schritt 5.) Finish</p>
+<ul>
+<li>Glückwunsch! An diesem Punkt sind wir so weit, unsere ersten Anwendungen für den Edison zu entwickeln. Wer möchte, kann sich noch kurz durch die IDE führen lassen und ein paar (4 insgesamt) Punkte abklappern, die das Programm für wichtig hält. Wenn Ihr ein neues Projekt erstellt habt, könnt Ihr es auf euren Edison übertragen, indem Ihr in der unteren Hälfte der Entwicklungsumgebung euren Edison auswählt und wahlweise mit einem Klick auf Build (alle benötigten Pakete werden automatisch installiert und anschließend wird euer Projekt ausgeführt) oder Upload (das Projekt wird nur übertragen und ausgeführt) das Projekt starten.</li>
+</ul>
+<p><a href="/wp-content/uploads/Auswahl-0012.png"><img class="aligncenter" src="/wp-content/uploads/Auswahl-0012-300x89.png" alt="Auswahl-001" width="300" height="89" srcset="/wp-content/uploads/Auswahl-0012-300x89.png 300w, /wp-content/uploads/Auswahl-0012-1024x305.png 1024w, /wp-content/uploads/Auswahl-0012.png 1279w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>
+<ul>
+<li>Alles Weitere ist NodeJS-Sache und gehört meines Erachtens nicht in diese kurze Einführung.</li>
+</ul>
+<p>Ich hoffe, ich konnte Euch weiterhelfen und wir hören schon bald von vielen, vielen Edison-Anwendungen 😉</p>
+
+<p>Gruß</p>
+
+<p><em>JR</em></p>

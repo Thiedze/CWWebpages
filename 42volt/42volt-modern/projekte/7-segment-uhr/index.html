@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7-Segment-Uhr · 42Volt</title>
+<meta name="description" content="Bei diesem Projekt handelt es sich um eine große mehrstellige 7-Segment-Anzeige.">
+<link rel="canonical" href="https://42volt.de/projekte/7-segment-uhr/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="7-Segment-Uhr · 42Volt">
+<meta property="og:description" content="Bei diesem Projekt handelt es sich um eine große mehrstellige 7-Segment-Anzeige.">
+<meta property="og:url" content="https://42volt.de/projekte/7-segment-uhr/">
+<meta property="og:image" content="https://42volt.de/media/icon-192.png">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-anzeigen">Anzeigen &amp; Displays</a></nav>
+  <h1>7-Segment-Uhr</h1>
+  <div class="prose">
+<p>Bei diesem Projekt handelt es sich um eine große mehrstellige 7-Segment-Anzeige.</p>
+<p>Nachdem wir sehr günstig an RGB-LEDs gekommen waren, mussten Ideen her, wie wir diese verbauen können. Na ja, eine Idee davon war diese 7-Segment-Uhr. Die Daten werden von einem Raspberry Pi mit Raspbian über die SPI-Schnittstelle an die Uhr gesendet. Jedes Element selber besitzt ein Schieberegister, welches sich seine Daten nimmt und die restlichen weiterleitet.</p>
+<figure class="img-center"><a href="/media/img/2013-09-13-16.08.26-1600.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/2013-09-13-16.08.26-480.webp 480w, /media/img/2013-09-13-16.08.26-960.webp 960w, /media/img/2013-09-13-16.08.26-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 225px"><img src="/media/2013-09-13-16.08.26.jpg" width="225" height="300" alt="Rückseite der 7-Segment-Uhr mit Raspberry Pi und Netzteil, die Anzeige leuchtet blau" loading="lazy" decoding="async"></picture></a><figcaption>Pi und Spannungsversorgung 7-Segment-Uhr</figcaption></figure>
+<p>Eine vierstellige Uhr benötigt eine Spannung von 15 bis 32 Volt und ca. 1,5 A (bei max. Last -&gt; weiß und Achten).</p>
+<p>Nachdem die ersten beiden Testplatinen fertig bestückt waren, wurde es Zeit für die Software. Hierbei wird einfach ein bestimmtes Muster über die SPI-Schnittstelle an die Uhr gesendet. Nachdem das geklappt hat, mussten mehr Möglichkeiten her, die Uhr zu steuern. Da ich schon das eine oder andere Mal im Studium und in der Freizeit mit der Android-Programmierung zu tun hatte, war die Wahl nicht schwer.</p>
+<figure class="img-center"><a href="/media/img/2013-09-13-16.08.17-1600.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/2013-09-13-16.08.17-480.webp 480w, /media/img/2013-09-13-16.08.17-960.webp 960w, /media/img/2013-09-13-16.08.17-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/2013-09-13-16.08.17.jpg" width="300" height="225" alt="Die 7-Segment-Uhr zeigt 16:08 in blauen LEDs" loading="lazy" decoding="async"></picture></a><figcaption>Vorderseite der 7-Segment-Uhr</figcaption></figure>
+<p>Über die Android-App kann man die Farbe einstellen, die aktuelle lokale Temperatur anzeigen lassen und das Blinken der Doppelpunkte an- und ausschalten. Die Kommunikation geschieht über UDP. Warum UDP? Weil&#8217;s geht. 😉 Im Ernst, UDP ist sehr einfach zu implementieren und man benötigt nicht das OK der Gegenseite, sondern schickt nur seine Daten und hofft, dass diese ankommen (Fire and forget).</p>
+<p>Die App und die Uhr laufen jetzt schon ein paar Tage und werden immer wieder verbessert, aber im Großen und Ganzen funktioniert alles und ich hab eine neue Uhr im Wohnzimmer, mit der jeder meiner Gäste (Android-Phone vorausgesetzt) spielen kann.</p>
+<figure class="img-center"><a href="/media/img/2013-10-02-23.26.11-480.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/2013-10-02-23.26.11-480.webp 480w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 180px"><img src="/media/2013-10-02-23.26.11.png" width="180" height="300" alt="Android-App Mega Clock mit Reglern für Grün, Blau, Rot und Helligkeit" loading="lazy" decoding="async"></picture></a><figcaption>Android-App 2.0 7-Segment-Uhr</figcaption></figure>
+<p>Hier gibt es die <a title="MegaClock.apk" href="/MegaClock.apk">APK</a> zur Steuerung der Uhr.</p>
+<p>Den Sourcecode für den Pi sowie den Sourcecode der Android-App gibt es auf <a title="Mein Github Account" href="https://github.com/Thiedze" target="_blank" rel="noopener">GitHub</a> zu finden.</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><span></span><a class="pager-next" href="/projekte/ethernet-laufschrift/"><span>Nächstes Projekt</span>Ethernet-Laufschrift</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

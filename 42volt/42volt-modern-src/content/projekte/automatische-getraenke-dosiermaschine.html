@@ -1,0 +1,27 @@
+<p>Auf der Campuswoche 2009 haben wir damit angefangen, die Idee einer komplett vollautomatischen Getränkedosieranlage umzusetzen.</p>
+<p>Ziel war es, die Anlage möglichst kostengünstig zu bauen. Da wir an der Mechanik nicht viel einsparen konnten, haben wir beschlossen, die Befüllung der Gläser mittels Webcam und elektrischem Hahn zu realisieren.</p>
+<p>In den folgenden Campuswochen haben wir immer wieder auf verschiedene Arten versucht, die Anlage ans Laufen zu bekommen. Mit reiner Microcontroller-Unterstützung oder Android-App und Android IO. Aber alles hat nicht zum erhofften Ziel geführt.</p>
+<p>Nachdem das Projekt mehr als ein Jahr nicht weiterentwickelt wurde, habe ich am Sonntagabend auf der Campuswoche 2013 mir ein, zwei Bier geschnappt und habe bis zum Campuswochen-Mittwoch versucht, mit OpenCV und Python einen Prototypen zu programmieren. Nachdem die ersten Versuche vielversprechend waren, haben wir in den nächsten 3 Campuswochen die Soft- und Hardware weiterentwickelt. Das Ergebnis seht ihr im verlinkten Video.</p>
+<div class="video r169"><a class="video-load" href="https://www.youtube.com/watch?v=nKC2dnGqSlA" data-embed="https://www.youtube-nocookie.com/embed/nKC2dnGqSlA?autoplay=1" data-title="Automatische Getränkedosieranlage [Campuswoche 2016, FH Bocholt]"><span class="video-play" aria-hidden="true"></span><span class="video-title">Automatische Getränkedosieranlage [Campuswoche 2016, FH Bocholt]</span><span class="video-note">Video abspielen. Dabei wird eine Verbindung zu YouTube hergestellt.</span></a></div>
+<p>Im Video seht ihr den aktuellen Stand der Zapfanlage (Stand Campuswoche 2016).</p>
+<p>Features der Soft- und Hardware:</p>
+<ul>
+<li>Steuerung des Zapfhahns über einen Mikrocontroller</li>
+<li>Dieser arbeitet, wie die Software zur Bilderkennung, wie eine State-Machine</li>
+<li>Die Bilderkennung wird mit Hilfe von OpenCV realisiert</li>
+<li>Handshake zwischen Mikrocontroller und Bilderkennung. Hierdurch wird sichergestellt, dass Controller und Bilderkennung sich immer in einem definierten Zustand befinden
+<ul>
+<li>Falls einer sich nicht im erwarteten Zustand befindet, werden beide auf State Eins zurückgesetzt und der Ablauf beginnt von vorne</li>
+</ul>
+</li>
+<li>Wenn der Hahn länger als von uns definiert zapft, wird dieser ausgeschaltet, um zu verhindern, dass unnötig viel Getränk verschüttet wird</li>
+<li>Überflüssiges Getränk wird in einem Eimer unterhalb der Anlage gesammelt</li>
+<li>Fassungsvermögen 12 Gläser</li>
+<li>Wenn 2 &#8222;Runden&#8220; nicht gezapft wurde, wird der Prozess angehalten</li>
+</ul>
+<p>Den Sourcecode findet ihr auf <a href="https://github.com/Thiedze/CWBierzapfanlage">GitHub</a>.</p>
+<p>Hier noch ein paar Bilder von den Jahren 2009, 2013 und 2015:</p>
+<p><a href="/?attachment_id=928"><img class="aligncenter" src="/wp-content/uploads/IMG_2848-2009-300x200.jpg" alt="" width="300" height="200" srcset="/wp-content/uploads/IMG_2848-2009-300x200.jpg 300w, /wp-content/uploads/IMG_2848-2009.jpg 800w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>
+<p><a href="/?attachment_id=926"><img class="aligncenter" src="/wp-content/uploads/IMG_0508-2009-300x200.jpg" alt="" width="300" height="200" srcset="/wp-content/uploads/IMG_0508-2009-300x200.jpg 300w, /wp-content/uploads/IMG_0508-2009.jpg 600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>
+<p><a href="/?attachment_id=927"><img class="aligncenter" src="/wp-content/uploads/IMG_2233-2015-200x300.jpg" alt="" width="200" height="300" srcset="/wp-content/uploads/IMG_2233-2015-200x300.jpg 200w, /wp-content/uploads/IMG_2233-2015.jpg 533w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 200px" loading="lazy" decoding="async"></a></p>
+<p><a href="/?attachment_id=925"><img class="aligncenter" src="/wp-content/uploads/csm_WH-13-232-EtB_01_25ce0f296d-20013-300x200.jpg" width="300" height="200" srcset="/wp-content/uploads/csm_WH-13-232-EtB_01_25ce0f296d-20013-300x200.jpg 300w, /wp-content/uploads/csm_WH-13-232-EtB_01_25ce0f296d-20013.jpg 800w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px" loading="lazy" decoding="async"></a></p>

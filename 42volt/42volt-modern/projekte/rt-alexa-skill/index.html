@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RT-Alexa-Skill · 42Volt</title>
+<meta name="description" content="Nachdem ich nun meinen zweiten Echo Dot mein Eigen nennen kann, wollte ich auch mal einen Skill selber programmieren. Um den Einstieg leichter zu machen …">
+<link rel="canonical" href="https://42volt.de/projekte/rt-alexa-skill/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="RT-Alexa-Skill · 42Volt">
+<meta property="og:description" content="Nachdem ich nun meinen zweiten Echo Dot mein Eigen nennen kann, wollte ich auch mal einen Skill selber programmieren. Um den Einstieg leichter zu machen …">
+<meta property="og:url" content="https://42volt.de/projekte/rt-alexa-skill/">
+<meta property="og:image" content="https://42volt.de/media/icon-192.png">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-software">Software &amp; Apps</a></nav>
+  <h1>RT-Alexa-Skill</h1>
+  <div class="prose">
+<p>Nachdem ich nun meinen zweiten Echo Dot mein Eigen nennen kann, wollte ich auch mal einen Skill selber programmieren. Um den Einstieg leichter zu machen, habe ich mir als erste Aufgabe die <a href="/?page_id=34">RT 42 Zeit</a> vorgenommen. Die Idee: Alexa sagt mir die aktuelle Uhrzeit zur Basis 42 an.</p>
+<p>Ich werde euch schrittweise meine Erfahrungen mit meinem ersten Alexa-Skill als eine Art Tutorial zeigen.</p>
+<h3>Alexa-Skill erstellen (Teil 1/2)</h3>
+<p>Als Erstes wollen wir den Skill bauen. Dazu gehen wir auf die Seite https://developer.amazon.com/ und melden uns dort an. Falls ihr noch nicht registriert seid, könnt ihr das einfach mit eurem bestehenden Amazon-Account machen.</p>
+<figure class="img-center"><a href="/media/img/alexa_skill_homepage-1424.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/alexa_skill_homepage-480.webp 480w, /media/img/alexa_skill_homepage-960.webp 960w, /media/img/alexa_skill_homepage-1424.webp 1424w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/alexa_skill_homepage.png" width="300" height="125" alt="Startseite des Amazon Developer Portals" loading="lazy" decoding="async"></picture></a><figcaption><a href="https://developer.amazon.com/">https://developer.amazon.com/</a></figcaption></figure>
+<p>Wenn ihr euch erfolgreich angemeldet habt, kommen wir zum Erstellen des RT-Skills.</p>
+<figure class="img-center"><a href="/media/img/alexa_skill_dachboard-1209.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/alexa_skill_dachboard-480.webp 480w, /media/img/alexa_skill_dachboard-960.webp 960w, /media/img/alexa_skill_dachboard-1209.webp 1209w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/alexa_skill_dachboard.png" width="300" height="62" alt="Dashboard des Amazon Developer Portals" loading="lazy" decoding="async"></picture></a><figcaption>Dashboard</figcaption></figure>
+<p>Auf dem Dashboard müsst ihr den Reiter Alexa auswählen.</p>
+<figure class="img-center"><a href="/media/img/alexa_skill_get_started-908.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/alexa_skill_get_started-480.webp 480w, /media/img/alexa_skill_get_started-908.webp 908w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/alexa_skill_get_started.png" width="300" height="137" alt="Get started with Alexa: Auswahl des Alexa Skills Kit" loading="lazy" decoding="async"></picture></a><figcaption>Alexa-Reiter</figcaption></figure>
+<p>Wir möchten einen Skill mit dem &#8222;Alexa Skills Kit&#8220; erstellen. Also wählen wir &#8222;Get started&#8220; des &#8222;Alexa Skills Kit&#8220; aus.</p>
+<figure class="img-center"><a href="/media/img/alexa_skill_add_new_skill_skill_information-1-1034.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/alexa_skill_add_new_skill_skill_information-1-480.webp 480w, /media/img/alexa_skill_add_new_skill_skill_information-1-960.webp 960w, /media/img/alexa_skill_add_new_skill_skill_information-1-1034.webp 1034w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/alexa_skill_add_new_skill_skill_information-1.png" width="300" height="190" alt="Neuen Alexa Skill anlegen: Skill-Informationen" loading="lazy" decoding="async"></picture></a><figcaption>Skill-Informationen</figcaption></figure>
+<p>Auf dem Reiter &#8222;Skill Informations&#8220; müssen wir allgemeine Informationen für unseren Skill angeben:</p>
+<ul>
+<li>Skill Type -&gt; &#8222;Custom Interaction Model&#8220;</li>
+<li>Language -&gt; German</li>
+<li>Name -&gt; Hier könnt ihr den Namen eintragen, der später im Skill-Store angezeigt werden soll</li>
+<li>Invocation Name -&gt; Hier müsst ihr euer &#8222;Skill-Aktivierungs&#8220;-Wort eintragen. In meinem Fall ist das &#8222;r t&#8220;</li>
+<li>Global Fields -&gt; No</li>
+</ul>
+<p>Next.</p>
+<figure class="img-center"><a href="/media/img/alexa_skill_add_new_skill_interaction_model-1044.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/alexa_skill_add_new_skill_interaction_model-480.webp 480w, /media/img/alexa_skill_add_new_skill_interaction_model-960.webp 960w, /media/img/alexa_skill_add_new_skill_interaction_model-1044.webp 1044w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/alexa_skill_add_new_skill_interaction_model.png" width="300" height="286" alt="Interaction Model mit Intent Schema und Beispielsätzen" loading="lazy" decoding="async"></picture></a><figcaption>Interaction Model</figcaption></figure>
+<p>Im Reiter &#8222;Interaction Model&#8220; werden wir unsere Trigger (Intents) definieren. In meinem Beispiel werden keine zusätzlich gesprochenen Informationen (slots) weitergegeben. Es werden lediglich Trigger-Sätze definiert, die auf der anderen Seite (Lambda-Funktion) entgegengenommen werden können.</p>
+<section>
+<ul>
+<li>Intent Schema -&gt; Hier werden die Trigger definiert</li>
+<li>Custom Slot Types -&gt; Hier können eigene Slot-Typen definiert werden, falls die Standardtypen nicht ausreichen sollten.</li>
+<li>Sample Utterances -&gt; Hier werden die Sätze festgelegt, mit denen die Trigger ausgelöst werden sollen</li>
+</ul>
+<p>Next.</p>
+<figure class="img-center"><a href="/media/img/alexa_skill_add_new_skill_configuration-1041.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/alexa_skill_add_new_skill_configuration-480.webp 480w, /media/img/alexa_skill_add_new_skill_configuration-960.webp 960w, /media/img/alexa_skill_add_new_skill_configuration-1041.webp 1041w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/alexa_skill_add_new_skill_configuration.png" width="300" height="252" alt="Skill-Konfiguration mit AWS Lambda als Endpoint" loading="lazy" decoding="async"></picture></a><figcaption>Skill Configuration</figcaption></figure>
+</section>
+<p>An dieser Stelle wechseln wir zur Amazon Console und erstellen eine AWS-Lambda-Funktion. Die hierbei entstehende ARN-Nummer werden wir im &#8222;Skill Configuration&#8220;-Reiter später eintragen.</p>
+<h3>AWS-Lambda-Funktion erstellen</h3>
+<p>Genau wie beim Skill-Erstellen müsst ihr euch auch bei der Amazon Management Console anmelden (https://aws.amazon.com/de/console/). Lasst euch nicht abschrecken, wenn ihr eure Kreditkartendaten eintragen müsst, die normalen Funktionen, die wir hier benutzen, sind alle umsonst.</p>
+<figure class="img-center"><a href="/media/img/aws_home_page-1600.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_home_page-480.webp 480w, /media/img/aws_home_page-960.webp 960w, /media/img/aws_home_page-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_home_page.png" width="300" height="110" alt="Startseite der AWS Management Console" loading="lazy" decoding="async"></picture></a><figcaption>https://aws.amazon.com/de/console/</figcaption></figure>
+<p>Nachdem ihr euch angemeldet habt, könnt ihr oben rechts nach dem Lambda-Service suchen.</p>
+<figure class="img-center"><a href="/media/img/aws_lambda_search-1416.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_lambda_search-480.webp 480w, /media/img/aws_lambda_search-960.webp 960w, /media/img/aws_lambda_search-1416.webp 1416w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_lambda_search.png" width="300" height="195" alt="Suche nach dem Lambda-Dienst in der AWS-Konsole" loading="lazy" decoding="async"></picture></a><figcaption>Lambda-Service-Suche</figcaption></figure>
+<figure class="img-center"><a href="/media/img/aws_lambda_create_function-1437.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_lambda_create_function-480.webp 480w, /media/img/aws_lambda_create_function-960.webp 960w, /media/img/aws_lambda_create_function-1437.webp 1437w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_lambda_create_function.png" width="300" height="36" alt="Schaltfläche zum Erstellen einer Lambda-Funktion" loading="lazy" decoding="async"></picture></a><figcaption>Lambda-Funktion erstellen</figcaption></figure>
+<p>Nachdem ihr die Lambda-Service-Seite aufgerufen habt, könnt ihr eine neue Funktion erstellen.</p>
+<figure class="img-center"><a href="/media/img/aws_lambda_trigger-955.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_lambda_trigger-480.webp 480w, /media/img/aws_lambda_trigger-955.webp 955w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_lambda_trigger.png" width="300" height="93" alt="Auswahl des Triggers für die Lambda-Funktion" loading="lazy" decoding="async"></picture></a><figcaption>Trigger</figcaption></figure>
+<figure class="img-center"><a href="/media/img/aws_lambda_trigger_01-959.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_lambda_trigger_01-480.webp 480w, /media/img/aws_lambda_trigger_01-959.webp 959w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_lambda_trigger_01.png" width="300" height="120" alt="Alexa Skills Kit als Trigger der Lambda-Funktion" loading="lazy" decoding="async"></picture></a><figcaption>Alexa-Skill-Trigger zuweisen</figcaption></figure>
+<p>Als Erstes müsst ihr der Lambda-Funktion den Alexa-Skills-Kit-Trigger zuweisen.</p>
+<p>Next.</p>
+<figure class="img-center"><a href="/media/img/aws_lambda_function_details-981.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_lambda_function_details-480.webp 480w, /media/img/aws_lambda_function_details-960.webp 960w, /media/img/aws_lambda_function_details-981.webp 981w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_lambda_function_details.png" width="300" height="266" alt="Konfiguration der Lambda-Funktion mit Name, Runtime Python 2.7 und Code" loading="lazy" decoding="async"></picture></a><figcaption>Lambda-Funktion: Informationen</figcaption></figure>
+<p>Hier könnt ihr Informationen zur Funktion eingeben. Um mein Beispiel zu benutzen, müsst ihr als Sprache Python 2.7 auswählen und den Source-Code in das vorgesehene Feld einfügen.</p>
+<figure class="img-center"><a href="/media/img/aws_lambda_function_details_02-961.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_lambda_function_details_02-480.webp 480w, /media/img/aws_lambda_function_details_02-960.webp 960w, /media/img/aws_lambda_function_details_02-961.webp 961w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_lambda_function_details_02.png" width="300" height="73" alt="Handler und Rolle der Lambda-Funktion" loading="lazy" decoding="async"></picture></a><figcaption>Lambda-Funktion: Informationen, Rolle definieren</figcaption></figure>
+<p>Eine wichtige Einstellung ist die Rolle, mit der ihr diese Funktion ausführen wollt. Falls ihr noch keine Rolle definiert habt, könnt ihr das mit der Einstellung &#8222;Create a custom role&#8220;. Hier einfach wie folgt die Rolle erstellen:</p>
+<figure class="img-center"><a href="/media/img/aws_lambda_new_role-605.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_lambda_new_role-480.webp 480w, /media/img/aws_lambda_new_role-605.webp 605w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_lambda_new_role.png" width="300" height="138" alt="Rollenübersicht mit lambda_basic_execution" loading="lazy" decoding="async"></picture></a><figcaption>Neue Rolle anlegen</figcaption></figure>
+<p>Wenn ihr diese dann auswählt, könnt ihr die anderen Einstellungen ignorieren und einen Schritt weitergehen.</p>
+<figure class="img-center"><a href="/media/img/aws_lambda_function_details_03-969.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_lambda_function_details_03-480.webp 480w, /media/img/aws_lambda_function_details_03-960.webp 960w, /media/img/aws_lambda_function_details_03-969.webp 969w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_lambda_function_details_03.png" width="300" height="300" alt="Zusammenfassung vor dem Erstellen der Lambda-Funktion" loading="lazy" decoding="async"></picture></a><figcaption>Lambda-Funktion: Informationen, Zusammenfassung</figcaption></figure>
+<p>Wenn die Zusammenfassung ungefähr so aussieht wie bei mir, seid ihr auf dem richtigen Weg.</p>
+<figure class="img-center"><a href="/media/img/aws_lambda_function_details_04-1600.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/aws_lambda_function_details_04-480.webp 480w, /media/img/aws_lambda_function_details_04-960.webp 960w, /media/img/aws_lambda_function_details_04-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/aws_lambda_function_details_04.png" width="300" height="64" alt="Fertige Lambda-Funktion mit Alexa Skills Kit als Trigger" loading="lazy" decoding="async"></picture></a><figcaption>Fertige Funktion</figcaption></figure>
+<p>Als Letztes müssen wir noch die generierte ARN-Nummer kopieren (oben rechts).</p>
+<h3>Alexa-Skill erstellen (Teil 2/2)</h3>
+<p>Wechselt wieder zurück zur &#8222;Skill-Erstellung&#8220; und fügt die ARN-Nummer im Reiter &#8222;Skill configuration&#8220; ein. Next.</p>
+<p>Ihr seid nun in der Lage, mit dem Lambda-Service über einen Sprachbefehl zu kommunizieren. Um das zu testen, könnt ihr im Reiter &#8222;Test&#8220; einen der drei definierten Sätze im Feld &#8222;Enter Utterance&#8220; eintippen und abschicken. Die Antwort müsste in etwa so aussehen.</p>
+<figure class="img-center"><a href="/media/img/alexa_skill_test-836.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/alexa_skill_test-480.webp 480w, /media/img/alexa_skill_test-836.webp 836w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/alexa_skill_test.png" width="300" height="243" alt="Service Simulator: Testanfrage nach der nächsten Campuswoche mit JSON-Antwort" loading="lazy" decoding="async"></picture></a><figcaption>Alexa-Skill-Test</figcaption></figure>
+<p>Ich hoffe, ihr seid bis hier gekommen und bekommt eine korrekte Antwort der Lambda-Funktion.</p>
+<p>Wenn ihr jetzt euren Echo fragt &#8222;Alexa, frage r t nach der Uhrzeit&#8220;, wird dieser mit &#8222;Die aktuelle Uhrzeit lautet 4 6 @ L B Ü&#8220; (die Zeit ist natürlich dann eine andere bei euch) antworten.</p>
+<p>Viel Spaß beim Nachprogrammieren.</p>
+<p>Ihr könnt wie immer sämtlichen Sourcecode auf <a href="https://github.com/Thiedze/CWRT42TimeAlexa">GitHub</a> finden.</p>
+<p>Der RT42-Alexa-Skill ist ab sofort auch online bei <a href="https://www.amazon.de/dp/B072JX78M2/ref=sr_1_1?ie=UTF8&amp;qid=1497298370&amp;sr=8-1&amp;keywords=thiedze" target="_blank" rel="noopener">Amazon verfügbar</a>. Einfach aktivieren und sich die aktuelle Uhrzeit ausgeben lassen.</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/child-visiting-clock/"><span>Vorheriges Projekt</span>Child Visiting Clock</a><a class="pager-next" href="/projekte/getting-started-with-node-js-on-intel-edison/"><span>Nächstes Projekt</span>Getting Started with Node.js on Intel Edison</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

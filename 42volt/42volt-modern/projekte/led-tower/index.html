@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED-Tower · 42Volt</title>
+<meta name="description" content="Die Idee, den FH-eigenen Antennenmast zu beleuchten, ist an sich nicht neu. Schon vor einigen Jahren entstand während der jährlichen Campuswoche eine …">
+<link rel="canonical" href="https://42volt.de/projekte/led-tower/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="LED-Tower · 42Volt">
+<meta property="og:description" content="Die Idee, den FH-eigenen Antennenmast zu beleuchten, ist an sich nicht neu. Schon vor einigen Jahren entstand während der jährlichen Campuswoche eine …">
+<meta property="og:url" content="https://42volt.de/projekte/led-tower/">
+<meta property="og:image" content="https://42volt.de/media/Bild41.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-anzeigen">Anzeigen &amp; Displays</a></nav>
+  <h1>LED-Tower</h1>
+  <div class="prose">
+<p>Die Idee, den FH-eigenen Antennenmast zu beleuchten, ist an sich nicht neu. Schon vor einigen Jahren entstand während der jährlichen Campuswoche eine Beleuchtung basierend auf farbigen Glühlampen, welche mittels einer Relais-Schlacht etagenweise angesteuert werden konnten.</p>
+<p>Leider erwies sich diese Konstruktion weder als besonders wartungsfreundlich noch als witterungsbeständig. Daher musste im Jahre 2008 diese Beleuchtung aus Sicherheitsgründen entfernt werden.</p>
+<p>Allerdings genoss dieser überdimensionierte Hau-den-Lukas einen gewissen Kultstatus, somit war schnell der Entschluss gefasst, eine neue Installation aufzubauen. Als dem RT-Labor dann noch durch einen glücklichen Zufall die passenden High-Power-LEDs in die Hände fielen, war klar, dass die neue Beleuchtung nicht nur eine Farbe pro Etage aufweisen musste. Nein, sie sollte auf jeder Seite RGB-Leuchtmittel haben und diese dann auch noch für jede Himmelsrichtung einzeln einstellbar. Das Resultat ist heute auch von Weitem, an so manchem Abend, über der FH zu sehen.</p>
+<figure class="img-left"><a href="/media/img/Bild11-912.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild11-480.webp 480w, /media/img/Bild11-912.webp 912w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild11.jpg" width="300" height="200" alt="Nahaufnahme der roten und grünen LEDs auf einer Platine des LED-Towers" loading="lazy" decoding="async"></picture></a><figcaption>Nahaufnahme der LEDs</figcaption></figure>
+<p>Der Weg dahin war jedoch kein einfacher. Zuerst mussten einige grundlegende Fragen beantwortet werden. Wie sollten die Module befestigt werden, wie erfolgt die Ansteuerung und wie die Spannungsversorgung? Alles in allem sind somit von der ersten Idee bis zur Fertigstellung im Februar 2011 drei Jahre vergangen.</p>
+<p>Der erste Schritt war die Festlegung auf ein grundlegendes Systemkonzept. Jedes Modul sollte eine eigene Spannungsversorgung erhalten, um Kabelverluste zu minimieren. Für die Ansteuerung bot sich ein DMX-Bus an, mit dem es im Labor bereits Erfahrungen gab. Jedoch musste der Bus aus Blitzschutzgründen galvanisch getrennt werden, und um das DMX-Signal überhaupt auf das Dach zu bekommen, bot sich die bereits auf dem Dach vorhandene Ethernetschnittstelle an.</p>
+<figure class="img-left"><a href="/media/img/Bild22-912.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild22-480.webp 480w, /media/img/Bild22-912.webp 912w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild22.jpg" width="300" height="200" alt="Geöffneter Schaltschrank auf dem Dach" loading="lazy" decoding="async"></picture></a><figcaption>Schaltschrank auf dem Dach</figcaption></figure>
+<p>Danach wurde das Gehäuse- und Befestigungskonzept entwickelt. Eine passende Plexiglasabdeckung war schnell gefunden und mit Hilfe unserer Maschbauer wurde die zugehörige Grundplatte angefertigt. Fehlten nur noch zusätzliche Querstreben, um die Module in der Mitte des Turmes zu befestigen. Diesen Einbau überließen wir der Firma, welche den Antennenmast ursprünglich aufgebaut hatte, da die statische Sicherheit des Turmes nicht aus den Augen gelassen werden durfte.</p>
+<figure class="img-left"><a href="/media/img/Bild33-912.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild33-480.webp 480w, /media/img/Bild33-912.webp 912w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild33.jpg" width="300" height="200" alt="Montage der LED-Module im Stahlgittermast" loading="lazy" decoding="async"></picture></a><figcaption>Montage im Mast</figcaption></figure>
+<p>Leider erwiesen sich die ausgewählten DC/DC-Wandler, welche für die Spannungsversorgung der einzelnen Module zuständig sein sollten, als nicht besonders EMV-freundlich. Somit wurde der Einsatz eines Filternetzwerkes nötig, was den vorhandenen Bauraum stark reduzierte.</p>
+<p>Das Ergebnis wochenlanger Messungen und Tüfteleien ist ein kompaktes Modul mit mehreren Ebenen. Der DC/DC-Wandler mit seinem Filternetzwerk ist die unterste Ebene, welche direkt auf die Alu-Grundplatte geschraubt wird. Darauf kommt dann die Steuerungslogik mit dem µController für die insgesamt 12 PWM-Kanäle pro Modul sowie der Ansteuerung über den galvanisch getrennten DMX-Bus. Eingerahmt wird das Ganze von vier winkelförmigen LED-Modulen mit jeweils 3 High-Power-LEDs in den Primärfarben Rot, Blau und Grün.</p>
+<p>Allein der Aufbau der nötigen Platinen für die insgesamt 20 Module hat gute 4 Monate in Anspruch genommen. Dazu kam dann noch die Anfertigung des Schaltschranks am Antennenfuß mit der nötigen Spannungsversorgung, DMX-Verteilern und, nicht zu vergessen, einem AVR-basierten ArtNet-Node zur Umsetzung Ethernet auf DMX. Als alles endlich vorbereitet und getestet war, war es mitten im Winter, so wurde die Installation der Beleuchtung eine Härteprobe für uns. Aber auch die Tatsache, einen Tag bei Minusgraden im Antennenmast zu verbringen, konnte uns nicht von der Fertigstellung abhalten. Eine Reihe von Eindrücken, die während der Entstehung und den ersten Betriebsstunden aufgenommen worden sind, könnt ihr auf <a title="LED Tower" href="http://www.youtube.com/watch?v=O17HtMsCjgM">YouTube</a> sehen.</p>
+<p><figure class="img-left"><a href="/media/img/Bild6-912.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild6-480.webp 480w, /media/img/Bild6-912.webp 912w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild6.jpg" width="300" height="200" alt="Zwei Studenten verkabeln die Module auf dem Dach" loading="lazy" decoding="async"></picture></a><figcaption>Verkabelung der Module auf dem Dach</figcaption></figure><figure class="img-left"><a href="/media/img/Bild51-912.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild51-480.webp 480w, /media/img/Bild51-912.webp 912w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild51.jpg" width="300" height="200" alt="Mehrere fertig bestückte LED-Module auf einem Tisch" loading="lazy" decoding="async"></picture></a><figcaption>Einzelne Module</figcaption></figure><figure class="img-left"><a href="/media/img/Bild41-912.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Bild41-480.webp 480w, /media/img/Bild41-912.webp 912w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Bild41.jpg" width="300" height="200" alt="Blick von unten in den Stahlgittermast mit blau leuchtenden LEDs" loading="lazy" decoding="async"></picture></a><figcaption>Blick nach oben</figcaption></figure></p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/led-matrix/"><span>Vorheriges Projekt</span>LED-Matrix</a><a class="pager-next" href="/projekte/mechanisches-7-segment-display/"><span>Nächstes Projekt</span>Mechanisches 7-Segment-Display</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

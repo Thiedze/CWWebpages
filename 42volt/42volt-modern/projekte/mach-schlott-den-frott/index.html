@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mach Schlott den Frott · 42Volt</title>
+<meta name="description" content="Auf der Campuswoche 2011 haben wir neben den normalen Projekten ein ganz spezielles angeboten. Nachdem dem Rechnertechnik-Labor vor einigen Jahren eine …">
+<link rel="canonical" href="https://42volt.de/projekte/mach-schlott-den-frott/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Mach Schlott den Frott · 42Volt">
+<meta property="og:description" content="Auf der Campuswoche 2011 haben wir neben den normalen Projekten ein ganz spezielles angeboten. Nachdem dem Rechnertechnik-Labor vor einigen Jahren eine …">
+<meta property="og:url" content="https://42volt.de/projekte/mach-schlott-den-frott/">
+<meta property="og:image" content="https://42volt.de/media/Blasehase2.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-campuswoche">Campuswochenprojekte</a></nav>
+  <h1>Mach Schlott den Frott</h1>
+  <div class="prose">
+<p>Auf der Campuswoche 2011 haben wir neben den normalen Projekten ein ganz spezielles angeboten. Nachdem dem Rechnertechnik-Labor vor einigen Jahren eine Vielzahl von PC-Lüftern geschenkt wurde, kam uns die Idee, aus ihnen, neben den eigentlichen Projekten der Campuswoche, was zu basteln.</p>
+<p>Die ersten Ideen waren unter anderem, einen Hovercraft zu bauen. Leider stießen wir auf leichte Spannungsversorgungsprobleme. Da kam uns die Idee, ein Spiel zu bauen. Nachdem am Whiteboard die groben Skizzen angefertigt worden sind, haben wir angefangen, uns die Spielregeln und das Verhalten des Spiels zu definieren. Um jetzt nicht seitenlang zu versuchen, das Spiel zu erklären, hier ein Bild des fertigen Aufbaus.</p>
+<figure class="img-center"><a href="/media/img/Blasehase1-643.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Blasehase1-480.webp 480w, /media/img/Blasehase1-643.webp 643w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Blasehase1.jpg" width="300" height="272" alt="Der Blasehase von oben: Holzplatte mit einem Ring aus Lüftern" loading="lazy" decoding="async"></picture></a><figcaption>Blasehase von oben</figcaption></figure>
+<p>Wie man auf dem Bild sieht, gibt es zwei Ebenen von Lüftern. Die obere Reihe dient dazu, den Spielball zu lenken, die untere soll zur letzten Rettung dienen. Daneben hat jeder der vier Spieler zwei Regler und einen Knopf. Die Regler sind zum Steuern der acht vom Spieler gegenüberliegenden Lüfter (Schub und Richtung). Der rote Knopf löst die vorher schon beschriebene letzte Rettung aus.</p>
+<figure class="img-left"><a href="/media/img/Blasehase2-972.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Blasehase2-480.webp 480w, /media/img/Blasehase2-960.webp 960w, /media/img/Blasehase2-972.webp 972w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Blasehase2.jpg" width="300" height="200" alt="Lüfterring des Blasehasen schräg von oben" loading="lazy" decoding="async"></picture></a><figcaption>Blasehase von oben</figcaption></figure>
+<p>Nun zu den technischen Details:</p>
+<p>Das Ganze läuft über unser Campuswochen-Microcontroller-Board. Hier werden die acht Regler zur Steuerung eingelesen, um somit die passenden Lüfter anzusprechen. Ein weiterer Teil, der programmiert ist, ist die letzte Rettung, welche nur einmal pro Spiel benutzt werden kann.</p>
+
+<figure class="img-left"><a href="/media/img/Blasehase3-972.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Blasehase3-480.webp 480w, /media/img/Blasehase3-960.webp 960w, /media/img/Blasehase3-972.webp 972w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Blasehase3.jpg" width="300" height="200" alt="Seitenansicht des Blasehasen mit den Lüfterreihen" loading="lazy" decoding="async"></picture></a><figcaption>Blasehase von der Seite</figcaption></figure>
+
+<p>Spielablauf:</p>
+<p>Nachdem der Spielball (Tischtennisball) in die Mitte gelegt wurde, dürfen alle Spieler ihre Lüfter anmachen. Dabei muss man versuchen, den Spielball in das vorm Spieler liegende Loch zu pusten. Eigentlich ganz einfach 😉. Zur Not kann man den Spielball einmal aus dem Loch des Gegners pusten (letzte Rettung). Dabei wird Luft aus allen Löchern, außer aus seinem eigenen, gepustet.</p>
+<p>Das Ganze wurde von einem Teil der Campuswochen-Teilnehmer 2011 in zwei schlaflosen Nächten gebastelt.</p>
+<figure class="img-plain"><a href="/media/img/Blasehase4-972.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/Blasehase4-480.webp 480w, /media/img/Blasehase4-960.webp 960w, /media/img/Blasehase4-972.webp 972w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Blasehase4.jpg" width="300" height="200" alt="Lüfterreihe und Bedienknöpfe des Blasehasen" loading="lazy" decoding="async"></picture></a><figcaption>Steuerung vom Blasehase</figcaption></figure>
+<p>Schnell kam die Idee auf, die ganze Aktion „Mach Flott den Schrott“ zu nennen. Da wir aber nicht Ärger mit heise.de bekommen wollten, tauften wir das Projekt „Mach Schlott den Frott“.</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/led-cube/"><span>Vorheriges Projekt</span>LED-Cube</a><span></span></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

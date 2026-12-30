@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getränkeautomat · 42Volt</title>
+<meta name="description" content="Nachdem wir letztes Jahr schon einen Getränkeautomaten geschenkt bekommen haben für die Fachschaften, diesen aber leider aus technischen Gründen (Kühlung …">
+<link rel="canonical" href="https://42volt.de/projekte/getrankeautomat/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Getränkeautomat · 42Volt">
+<meta property="og:description" content="Nachdem wir letztes Jahr schon einen Getränkeautomaten geschenkt bekommen haben für die Fachschaften, diesen aber leider aus technischen Gründen (Kühlung …">
+<meta property="og:url" content="https://42volt.de/projekte/getrankeautomat/">
+<meta property="og:image" content="https://42volt.de/media/20120924_185511.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-hardware">Hardware &amp; Mechanik</a></nav>
+  <h1>Getränkeautomat</h1>
+  <div class="prose">
+<p>Nachdem wir letztes Jahr schon einen Getränkeautomaten geschenkt bekommen haben für die Fachschaften, diesen aber leider aus technischen Gründen (Kühlung funktionierte nicht mehr und wäre zu teuer gewesen zu ersetzen) nie in Gang gesetzt hatten, haben wir vor der diesjährigen (2012) Campuswoche den Getränkeautomaten aus einem anderen Labor geschenkt bekommen. (Bei dem guten Stück tat die Kühlung auch noch.)</p>
+<p>Benutzt wurde der Automat nicht wirklich mehr. Vor langer Zeit hatten sich mal ein paar Studenten daran versucht (und auch geschafft) per SMS ein Getränk am Automaten zu bestellen. Leider waren die Platinen hinüber und die Software zu den Platinen hatte auch keiner mehr. Und da wir noch einen Automaten gesucht hatten, haben wir diesen für noppes bekommen. Schnell waren auch alle Platinen unserer Vorgänger entfernt, mit der Hoffnung, dass der Automat wieder in den Originalzustand gebracht werden kann und somit auch wieder funktioniert.</p>
+<p>Leider kam alles anders. Nach ein paar RT-Labor-Nächten und der endlich gefundenen Bedienungsanleitung des spanischen Herstellers (zum Glück auf Englisch) haben wir herausgefunden, warum der Automat nicht das tut, was wir gehofft hatten. Eine der fest eingebauten Batterien war defekt.</p>
+<p><figure class="img-left"><a href="/media/img/20120924_185511-612.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/20120924_185511-480.webp 480w, /media/img/20120924_185511-612.webp 612w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 225px"><img src="/media/20120924_185511.jpg" width="225" height="300" alt="Getränkeautomat mit Dosen-Motiv im Labor, davor ein Getränkekasten" loading="lazy" decoding="async"></picture></a><figcaption>Getränkeautomat am neuen Standplatz im Labor</figcaption></figure><figure class="img-right"><a href="/media/img/20120924_185629-612.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/20120924_185629-480.webp 480w, /media/img/20120924_185629-612.webp 612w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 225px"><img src="/media/20120924_185629.jpg" width="225" height="300" alt="Geöffneter Getränkeautomat mit Steuerplatine und provisorisch angeschlossener Batterie" loading="lazy" decoding="async"></picture></a><figcaption>Workaround der Batterie</figcaption></figure></p>
+
+<p>Schnell ein Workaround und der Getränkeautomat tat wieder das, wozu er gebaut wurde. Getränke ausspucken. Jetzt konnten wir uns an die eigentliche Idee machen, die wir mit dem Maschinchen vorhatten. Damit wir unseren Getränke-Tourismus unterbinden, brauchten wir eine Zugangskontrolle zu unseren Getränken. Da wir noch einen Fertigbausatz-RFID-Empfänger in der Schublade hatten, war die Technik, mit der wir die Zugangskontrolle realisieren wollten, quasi vorgegeben. Jetzt fehlte nur noch das Wie.</p>
+<figure class="img-right"><a href="/media/img/20120924_185656-816.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/20120924_185656-480.webp 480w, /media/img/20120924_185656-816.webp 816w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/20120924_185656.jpg" width="300" height="225" alt="Oberer Teil der eigenen Schaltung an der Elektronik des Automaten" loading="lazy" decoding="async"></picture></a><figcaption>Oberer Teil unserer Schaltung</figcaption></figure>
+<p>Da wir so wenig wie möglich in die Elektronik des Automaten eingreifen wollten, entschlossen wir uns, einfach das Tastenfeld mit Hilfe des RFID-Boards freizuschalten oder, falls keine Berechtigung vorliegt, gesperrt zu lassen. Durch ein bisschen C-Code können wir nun bis zu 50 verschiedene RFID-Karten einspeichern (Anzahl ist durch die Größe des µC auf dem Board vorgegeben) oder auch wieder löschen. Die gespeicherten Karten landen im EEPROM, damit sie nicht verloren gehen, wenn mal keine Spannung anliegt. Die Authentifizierung der Karten erfolgt auch über den µC auf dem RFID-Board, welcher dann auch bei positiver Authentifizierung das Tastenfeld freischaltet.</p>
+<p>Natürlich haben wir uns auch unsere Karten bedrucken lassen. Alles andere wäre ja langweilig gewesen.</p>
+<figure class="img-left"><a href="/media/img/20120924_185642-612.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/20120924_185642-480.webp 480w, /media/img/20120924_185642-612.webp 612w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 225px"><img src="/media/20120924_185642.jpg" width="225" height="300" alt="Innenansicht des Getränkeautomaten mit der gesamten Schaltung" loading="lazy" decoding="async"></picture></a><figcaption>Gesamte innere Schaltung</figcaption></figure>
+<p>Seitdem steht der Automat bei uns im Labor und erledigt seine Sache recht gut. Einziges Manko an dem Getränkeautomaten ist, dass wir noch nicht das richtige Setting für die Flaschenschächte herausgefunden haben und somit der Automat ab und zu noch ein wenig streikt. Aber ich denke, das wird sich auch bald erledigt haben und dann braucht man ihn nur noch fleißig mit Getränken aufzufüllen.</p>
+<figure class="img-right"><a href="/media/img/karte-167.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/karte-167.webp 167w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 167px"><img src="/media/karte.jpeg" width="167" height="108" alt="RFID-Karte des Labors mit RT-Customz- und 42Volt-Logo" loading="lazy" decoding="async"></picture></a><figcaption>RFID-Labor-Karte</figcaption></figure>
+<p>UPDATE: Problem mit dem Setting ist gelöst und nun haben wir einen voll funktionsfähigen Getränkeautomaten mit Zugangskontrolle.</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/bohrplotter/"><span>Vorheriges Projekt</span>Bohrplotter</a><a class="pager-next" href="/projekte/heiz-ruhrplatte/"><span>Nächstes Projekt</span>Heiz-Rührplatte</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

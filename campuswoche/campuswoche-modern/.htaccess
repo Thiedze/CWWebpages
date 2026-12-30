@@ -1,0 +1,86 @@
+# Static site, no PHP
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+# The host's PageSpeed module caches and rewrites CSS/JS and served stale files; the build already optimizes everything
+<IfModule pagespeed_module>
+ModPagespeed off
+</IfModule>
+
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# One address: www.campuswoche.de, campus-woche.de and www.campus-woche.de lead to campuswoche.de
+RewriteCond %{HTTP_HOST} !^campuswoche\.de$ [NC]
+RewriteRule (.*) https://campuswoche.de%{REQUEST_URI} [R=301,L]
+
+# Old WordPress URLs
+# the test copy under /new is gone: send old links to the real pages
+RewriteRule ^new(?:/(.*))?$ /$1 [R=301,L]
+# Renamed files (WordPress year/month folders and size suffixes removed)
+RewriteRule ^wp-content/uploads/2016/03/fachschaft-150x150\.png$ /media/fachschaft.png [R=301,L]
+RewriteRule ^wp-content/uploads/2023/04/cropped-Banner\.jpg$ /media/Banner.jpg [R=301,L]
+RewriteRule ^wp-content/uploads/2024/01/campuswoche_neu\.png$ /media/campuswoche_neu.png [R=301,L]
+RewriteRule ^wp-content/uploads/2024/03/Einverstaendniserklaerung-einer_eines-Erziehungsberechtigten-1\.pdf$ /media/Einverstaendniserklaerung-einer_eines-Erziehungsberechtigten-1.pdf [R=301,L]
+RewriteRule ^wp-content/(.+)$ /media/$1 [R=301,L]
+RewriteRule ^informationen/die-woche/?$ / [R=301,L]
+RewriteRule ^informationen/?$ / [R=301,L]
+RewriteRule ^(archive|colibri-wp)/?$ / [R=301,L]
+RewriteRule ^anmeldung/?$ /informationen/anmeldung/ [R=301,L]
+RewriteRule ^projekte-2/?(.*)$ /projekte/$1 [R=301,L]
+RewriteRule ^bilder/?$ /rueckblicke/ [R=301,L]
+RewriteRule ^bilder/bilder-(\d{4})(/.*)?$ /rueckblicke/$1/ [R=301,L]
+RewriteRule ^gallery(/.*)?$ /rueckblicke/ [R=301,L]
+RewriteRule ^videos/?$ /rueckblicke/videos/ [R=301,L]
+RewriteRule ^sponsoren/sponsoren-(\d{4})/?$ /sponsoren/$1/ [R=301,L]
+# News were removed (2026-11): old blog, category, archive and post URLs go to the homepage
+RewriteRule ^(blog|category|tag|author)(/.*)?$ / [R=301,L]
+RewriteRule ^(19|20)\d\d(/\d\d){0,2}/?$ / [R=301,L]
+RewriteRule ^(19|20)\d\d/\d\d/\d\d/[^/]+/?$ / [R=301,L]
+RewriteRule ^veranstaltungen(/.*)?$ /programm/ [R=301,L]
+RewriteRule ^(feed|comments/feed)(/.*)?$ / [R=301,L]
+RewriteRule ^info-zur-anmeldung/?$ /informationen/anmeldung/ [R=301,L]
+RewriteRule ^benachrichtigung/?$ /informationen/benachrichtigung/ [R=301,L]
+RewriteRule ^(wp-admin|wp-json)(/.*)?$ - [G,L]
+RewriteRule ^(wp-login|xmlrpc|wp-cron|wp-config)\.php$ - [G,L]
+
+# Security headers
+<IfModule mod_headers.c>
+Header set Strict-Transport-Security "max-age=15768000"
+Header set X-Frame-Options "SAMEORIGIN"
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+Header set Permissions-Policy "accelerometer=(), autoplay=(self \"https://www.youtube-nocookie.com\"), camera=(), encrypted-media=(self \"https://www.youtube-nocookie.com\"), fullscreen=(self \"https://www.youtube-nocookie.com\"), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), picture-in-picture=(self \"https://www.youtube-nocookie.com\"), usb=()"
+Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; frame-src https://www.youtube-nocookie.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://1c969710.sibforms.com; connect-src 'self' https://1c969710.sibforms.com; frame-ancestors 'self'"
+</IfModule>
+
+# Compression for text files (HTML is already compressed by the host)
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/xml text/xml text/plain application/json
+</IfModule>
+
+# Caching
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/webp "access plus 1 month"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType image/svg+xml "access plus 1 month"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+ExpiresByType text/javascript "access plus 1 year"
+ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# CSS and JS are linked with ?v=<version> and fonts never change: the browser may keep them
+# without asking the server again
+<IfModule mod_headers.c>
+<FilesMatch "\.(css|js|woff2)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+</IfModule>

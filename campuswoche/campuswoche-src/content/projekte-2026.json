@@ -1,0 +1,101 @@
+{
+  "year": 2026,
+  "projects": [
+    {
+      "name": "Linux Crashkurs",
+      "slug": "linux-crashkurs",
+      "image": "/wp-content/uploads/2026/04/Firefly_Gemini-Flash_Erstelle-mir-ein-Bild-mit-einem-Linux-Terminal-632209.png",
+      "max": 7,
+      "description_html": "<p>Diese Schulung vermittelt die Grundlagen von Linux – praxisnah und ohne Vorkenntnisse. Teilnehmende erfahren, was Linux ausmacht, wie Distributionen sich unterscheiden und wie man effizient mit dem Terminal arbeitet. Dazu gehören Datei- und Benutzerverwaltung, Softwareinstallation mit apt, Snap und Flatpak sowie der sichere Umgang mit Rechten und Prozessen. Auch erste Schritte in der Automatisierung mit Bash-Skripten sind Teil des Programms. Ziel ist ein fundiertes Verständnis für den Aufbau und die Arbeitsweise eines Linux-Systems – inklusive eigenem kleinen Projekt zum Abschluss.</p>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "RedTeaming",
+      "slug": "redteaming",
+      "image": "/wp-content/uploads/2026/04/redteaming1.png",
+      "max": 12,
+      "description_html": "<p>Bist du bereit, die digitale Fassade moderner Großkonzerne einzureißen und in die tiefsten Abgründe der Netzinfrastruktur abzutauchen? In unserem Red-Teaming-Intensivkurs lernst du nicht nur, wie man Sicherheitslücken findet, sondern wie man ein komplettes Active Directory mit der Präzision und Skrupellosigkeit einer staatlich finanzierten APT-Gruppe systematisch zerlegt. Wir reden hier nicht von simplen Skripten, sondern von der totalen Übernahme der Domäne, bis du der alleinige Herrscher über jedes Nutzerkonto und jeden Server im Netzwerk bist.&nbsp;</p>\n<div></div>\n<div>Vergiss staubige Vorlesungen ohne Praxisbezug, denn bei uns ist der Name Programm: Wir werfen dich direkt ins kalte Wasser der Cyber-Kriegsführung. Der Kurs ist als dynamisches Wechselspiel aufgebaut, bei dem wir nach jedem Theorieblock sofort zum Angriff übergehen. In mehreren Teams bekommt ihr eure eigene, hochkomplexe Lab-Umgebung gestellt, die nur darauf wartet, von euch infiltriert zu werden. Während wir im Frontalunterricht die neuesten Techniken der Privilegieneskalation und des Lateral Movement besprechen, setzt ihr das Gelernte im nächsten Moment direkt im Lab um, um eure Konkurrenten im Wettlauf um den Domain-Admin-Status alt aussehen zu lassen.<br /><span style=\"font-family: inherit;font-weight: inherit\"><br />Du wirst lernen, wie man Kerberos-Tickets fälscht, Vertrauensstellungen zwischen Forests missbraucht und am Ende die \"Keys to the Kingdom\" an dich reißt, genau wie es die Profis bei echten Red-Teaming-Einsätzen tun. Wir zeigen dir, wie du unentdeckt bleibst, während du dich durch das Active Directory bewegst. Dieser Kurs ist die ultimative Herausforderung für alle, die die Kunst des Angriffs auf höchstem Niveau meistern möchten. Wenn du das Zeug dazu hast, die Kontrolle über eine gesamte IT-Infrastruktur zu übernehmen, dann ist dies deine Chance, zum digitalen Albtraum eines jeden Systemadministrators zu werden.</span></div>\n<div><span style=\"font-family: inherit;font-weight: inherit\"><br /></span></div>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "FPGA: Bau dir deine Grafikkarte",
+      "slug": "fpga-bau-dir-deine-grafikkarte",
+      "image": "/wp-content/uploads/2025/05/shitty_gpu.jpg",
+      "max": 7,
+      "description_html": "<div><span lang=\"DE\">In diesem Projekt werden wir uns mit&nbsp;</span>Field Programmable Gate Arrays&nbsp;(FPGA) beschäftigen. Mit diesen Bausteinen lassen sich komplexe Logikschaltungen realisieren. Sie kommen typischerweise dann zum Einsatz, wenn man viele Daten in Echtzeit verarbeiten muss, z.B. in wissenschaftlichen Instrumenten oder schnellen Kamerasystemen.</div>\n<div></div>\n<div><span lang=\"DE\">Wir beginnen mit einem kleinen Überblick, wie FPGAs funktionieren und lernen dann natürlich, wie man sie programmiert. Zum Schluss versuchen wir einen großen PC-Monitor von einem Arduino aus anzusteuern! Wir bauen also sowas wie eine Grafikkarte.&nbsp;</span><span lang=\"DE\">😊</span></div>\n<div></div>\n<div><span lang=\"DE\">Dieses Projekt ist etwas anspruchsvoller. Als Grundlage solltest du schon programmieren können. Am besten kennst du dich auch schon etwas mit FlipFlops und Logikgattern aus, aber auch wenn du erstmal nur Interesse an der Digitaltechnik hast, bist du willkommen!</span></div>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "Cards Counter",
+      "slug": "cards-counter",
+      "image": "/wp-content/uploads/2025/04/e02101a8-bdf2-48aa-bbf2-5fcb1a9dd20a.jpg",
+      "max": 3,
+      "description_html": "<p>Doppelkopf spielen - was in der Mittagspause und zwischen den Vorlesungen begann und dann schnell zum Stammtisch wurde.<br />\nNur das Kartenzählen nach jeder Runde macht keinen Spaß, da muss es doch eine Lösung für geben, haben wir uns als Software-Entwickler gedacht. Und so ist über die letzten 2 Semester in verschiedenen Modulen nach und nach unsere Cards-Counter-App entstanden, eine App, die das Zählen der Karten per KI-Bilderkennung übernimmt und dann Gewinner und Punkte berechnet und in einer Historie speichert.</p>\n<p>In der Campuswoche soll das ganze jetzt weiterentwickelt und vor allem praktischer gemacht werden, indem die Karten nicht mehr einzeln fotografiert, sondern per Raspberry-PI live im Spielverlauf&nbsp;erkannt&nbsp;werden.</p>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "Master Class 3D Druck",
+      "slug": "master-class-3d-druck",
+      "image": "/wp-content/uploads/2025/04/WhatsApp-Image-2025-04-17-at-19.06.10.jpeg",
+      "max": 6,
+      "description_html": "<p>Masterclass 3D Druck - günstig und schnell Barrierefreiheit schaffen</p>\n<p>Mithilfe von additiven Fertigungsverfahren sollen verschiedene barrierefreie opensource Projekte entstehen.<br />\nNach einem Crashkurs im CAD wird in die unterschiedlichen additiven Fertigungsverfahren reingeschnuppert. Methodische Kreativsessions und Austausch mit bspw. der Lebenshilfe sollen uns helfen, Bedarfe für barrierefreie Produkte zu finden. Das sind z.B. Spiele, aber auch Hilfsmittel für den Alltag.<br />\nDurch 3D Druck werden diese kostengünstig und dezentral hergestellt um unsere Welt ein Stück besser zu machen.</p>\n<p>Level: für alle lieben und coolen Leute<br />\nKurs: Montag bis Donnerstag (Freitag Fertigstellung der Drucke)</p>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "Noise Analyzer",
+      "slug": "noise-analyzer",
+      "image": "/wp-content/uploads/2024/04/img_5209-scaled-e1712260220409.jpeg",
+      "max": 6,
+      "description_html": "<div>Wolltest du schon immer mal Geräusche oder Musik sehen können? - Wir machen es möglich! </div>\n<div></div>\n<p>Beim Noise Analyzer handelt es sich um einen Spektrumanalysator, der die erkannten Geräusche durch eine Fourier-Analyse in sieben verschiedene Frequenzbänder aufteilt und visualisiert.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</p>\n<div>Die Intensität der Bänder wird durch LED-Stripes dargestellt, deren Farbe, Leuchtstärke und Muster variiert werden kann. Vor jede LED wird horizontal eine Plexiglasplatte montiert, die das Licht gleichmäßig verteilt und ein optisch anspruchsvolleres Erscheinungsbild garantiert. Insgesamt werden 140 Plexiglasplatten und LEDs verbaut. </div>\n<div></div>\n<p>Das Herz der Schaltung ist ein ESP32-Board, welches wir mit der Arduino-IDE programmieren. Die Programmiersprache ist C++. </p>\n<div>Ihr braucht keine Angst vor Mathematik oder Programmierung zu haben. Ein Prototyp des Programms ist bereits lauffähig, kann jedoch nach Belieben angepasst oder ergänzt werden. Ihr bekommt Einblicke in Elektrotechnik, Mechanik und Informatik. Löt- oder Programmierkenntnisse sind für dieses Projekt nicht erforderlich. </div>\n<div></div>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "Einstieg in die Mikrocontroller-Programmierung",
+      "slug": "einstieg-in-die-mikrocontroller-programmierung",
+      "image": "/wp-content/uploads/2025/05/ESP32_0429-scaled.jpg",
+      "max": 3,
+      "description_html": "<p>Wir werden uns mit dem Mikrocontroller ESP32 beschäftigen, der mit der Sprache \"C\" programmiert wird. Dieser Controller ist das Gehirn in vielen IoT-Produkten und Smart-Home-Geräten, die Ihr vielleicht schon zu Hause habt.<br />\nEr hat WLAN und Bluetooth an Bord, sodass wir drahtlos Vorgänge steuern und beobachten können.</p>\n<p>Wir starten mit ersten Schritten in der Programmierung, lernen den Umgang mit der Entwicklungsumgebung kennen und nutzen Bibliotheken, um einige Hardware-Experimente zu machen. Ihr werdet staunen, was man mit so einem kleinen und preiswerten Controller machen kann.</p>\n<p>Sobald wir etwas sattelfester sind, versuchen wir uns an den Grundlagen der Home-Automation und Ihr werdet sehen, dass es spaßig und lohnenswert ist, sich mit solchen Systemen zu beschäftigen.</p>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "Snake",
+      "slug": "snake",
+      "image": "/wp-content/uploads/2024/03/unnamed-e1711642365203.jpg",
+      "max": 0,
+      "description_html": "<p>Spielst du gerne? <br />Hast Du schon mal daran gedacht, Deine eigene Spielkonsole zu bauen?<br />\n<br />Dann bist Du bei uns genau richtig!</p>\n<p>Unser Projekt ist ein guter Einstieg.<br />\nWir bauen eine einfache Spielekonsole mit einem großen 32x32 RGB LED Display und einem Arduino Mega 2560 als Motor.<br />\nDie Idee hinter diesem verblüffend einfachen Konzept ist es, das Spielgeschehen auf das Wesentliche zu reduzieren, ohne dabei auf Action, Geschwindigkeit und Spaß zu verzichten.</p>\n<p>Einige Spiele sind bereits fertig. </p>\n<p>Noch nicht genug? Dann programmiere neue. Wir helfen Dir dabei.</p>\n<p>Inspiriert ist das Projekt von dieser Webseite:<br />\n<a title=\"smartCard-inline\" href=\"http://mithotronic.de/ledmeplay.php\" target=\"_blank\" rel=\"noopener noreferrer\">http://mithotronic.de/ledmeplay.php</a></p>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "Lavalampe",
+      "slug": "lavalampe",
+      "image": "/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-16-at-08.24.30.jpeg",
+      "max": 4,
+      "description_html": "<p>Wer hat nicht schon einmal minutenlang auf eine Lava-Lampe geschaut und gedankenversunken den meditativen Eindruck genossen?<br />\nVorbild ist das Projekt „Der LavaFrame“ aus der Make 3/23.<br />\nWir wollen in dieser Woche solch eine Lampe bauen und uns mit der Programmierung von Farbspielen beschäftigen.<br />\nBasis ist ein IKEA-Bilderrahmen SANNAHED 25x25, 169 farbige LEDs hinter einer Milchglasscheibe, ein ESP32-Board und etwas Kleinzeug.</p>\n<p>Ihr solltet Spaß am Tüfteln haben und bekommt einen Einblick in Elektronik und Programmierung. Die Lampe kann nach der Campuswoche mit nach Hause genommen werden.</p>\n<p>Ihr müsst keine Programmier- oder Lötkenntnisse mitbringen.</p>\n<div>Das Projekt wird ca. 2-3 Tage umfassen.</div>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "Cloud für Einsteiger: Kubernetes 1x1",
+      "slug": "cloud-fuer-einsteiger-kubernetes-1x1",
+      "image": "/wp-content/uploads/2024/03/k8s-workshop-logo.webp",
+      "max": 7,
+      "description_html": "<p>Ihr wolltet schon immer mal wissen, wie Facebook, Instagram und Netflix funktionieren? Taucht ein in die Welt der Cloud und entdeckt gemeinsam die Container von Kubernetes in unserem Workshop speziell für Schüler, Studenten und erfahrene Entwickler.</p>\n<p>Keine Sorge, ihr müsst keine Tech-Gurus oder Programmierprofis sein, um mitzumachen. Wir beginnen mit den Basics und zeigen euch, wie ihr eure eigene kleine Cloud erschafft. Danach lernen wir, wie man mithilfe von Kubernetes (sozusagen dem Kapitän der Container-Schifffahrt) die Kontrolle über unsere neu erstellte Container-Flotte erlangt.</p>\n<p>Erwartet Rätsel, Herausforderungen und spannende Mini-Projekte. Ihr werdet nicht nur dem Geheimnis von Skalierung und Automatisierung auf die Schliche kommen, sondern auch lernen, wie man Anwendungen so betreibt, dass sie möglichst immer laufen.</p>\n<p>Also, schnappt euch eure Tastaturen, und seid bereit für das Abenteuer mit der Cloud. Am Ende dieses Workshops werdet ihr sicherlich genauer wissen, wie die großen Netzwerke funktionieren und wie ihr eigene Anwendungen für die Cloud erstellt.</p>\n<p>Seid dabei und macht die Cloud zu eurem Heim!</p>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "Rust Einsteigerprojekt",
+      "slug": "rust-einsteigerprojekt",
+      "image": "/wp-content/uploads/2023/03/PastedGraphic-1.jpg",
+      "max": 0,
+      "description_html": "<p>Wenn du schon mal von Rust gehört hast, aber die Einstiegshürde immer zu hoch war, dann bist du hier genau richtig!</p>\n<p>In diesem Kurs lernen wir die Programmiersprache Rust kennen und programmieren damit Mikrocontroller.<br />\nZiel ist es, jedem Teilnehmer Rust beizubringen und am Ende eigene Ideen und Projekte mit Rust umzusetzen.<br />\nDabei beschränken wir uns nicht nur auf die Programmierung von Mikrocontrollern, sondern unterstützen euch auch bei der Umsetzung eurer Ideen.</p>\n<p>Du hast noch nie von Rust gehört, bist aber neugierig eine Programmiersprache zu lernen, die nicht so veraltet ist wie C oder so fehleranfällig wie Python?<br />\nRust setzt als moderne Programmiersprache genau hier an und bietet viele tolle Features, die man aus Python, Go, C#, ... kennt und trotzdem keine Komplexität versteckt.</p>\n<p>Wenn du dich noch nicht mit Mikrocontrollern auskennst, ist das kein Problem. Alles Nötige lernen wir nebenbei, hauptsächlich geht es um Rust.</p>\n<p>Das solltest du mitbringen:</p>\n<ul>\n<li>Etwas Erfahrung mit einer Programmiersprache deiner Wahl.</li>\n<li>Grundkenntnisse über Software-Architektur</li>\n<li>Etwas Ausdauer</li>\n<li>Kreativität</li>\n</ul>\n<p>Optional</p>\n<ul>\n<li>Eigener Laptop</li>\n<li>Eigene externe SSD für Linux</li>\n<li>Projektideen</li>\n</ul>\n<blockquote>\n<p dir=\"auto\">My biggest compliment to Rust is that it's boring, and this is an amazing compliment.</p>\n</blockquote>\n<p dir=\"auto\">Mein größtes Kompliment an Rust ist, dass es langweilig ist, und das ist ein unglaubliches Kompliment.</p>",
+      "status": "Geschlossenes Projekt"
+    },
+    {
+      "name": "Illumigon",
+      "slug": "illumigon",
+      "image": "/wp-content/uploads/2022/04/Illumigon.png",
+      "max": 8,
+      "description_html": "<p>Interessiert Ihr Euch für stimmungsvolle Beleuchtung?<br />\nWollt Ihr Eure eigene individualisierbare Lichtinstallation für Wohnzimmer, Partykeller oder Spielzimmer?</p>\n<p>Dann baut mit uns eine Reihe von steckbaren LED-Panels, die individuell per Smartphone-App in bis zu 16 Millionen Farben angesteuert werden können.<br />\nWir werden mit dem Laser schneiden und gravieren, 3D drucken, löten und programmieren.</p>\n<p>Das Projekt richtet sich an alle, die Spaß an Licht, Elektronik und Programmierung haben. Besondere Vorkenntnisse sind nicht erforderlich.</p>\n<p>Ablauf:</p>\n<ul>\n<li>Zuerst bereiten wir gemeinsam alle Bauteile vor, die wir zum Bau der LED-Panels benötigen</li>\n<li>Dann baut und lötet jeder seinen Satz LED-Panels zusammen</li>\n<li>Zum Schluss installieren wir die notwendige Software und konfigurieren die Panels so, dass wir sie per Smartphone-App mit verschiedenen Lichtmustern ansteuern können</li>\n</ul>",
+      "status": "Geschlossenes Projekt"
+    }
+  ]
+}

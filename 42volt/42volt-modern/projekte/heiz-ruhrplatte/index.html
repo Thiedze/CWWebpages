@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heiz-Rührplatte · 42Volt</title>
+<meta name="description" content="Die Heizrührplatte ist eine Heizplatte mit integriertem Magnetrührgerät. Die Idee zu diesem Projekt kam auf, da die Chemikalien für das Verzinnen von …">
+<link rel="canonical" href="https://42volt.de/projekte/heiz-ruhrplatte/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Heiz-Rührplatte · 42Volt">
+<meta property="og:description" content="Die Heizrührplatte ist eine Heizplatte mit integriertem Magnetrührgerät. Die Idee zu diesem Projekt kam auf, da die Chemikalien für das Verzinnen von …">
+<meta property="og:url" content="https://42volt.de/projekte/heiz-ruhrplatte/">
+<meta property="og:image" content="https://42volt.de/media/HeizRuehrer3.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-hardware">Hardware &amp; Mechanik</a></nav>
+  <h1>Heiz-Rührplatte</h1>
+  <div class="prose">
+<p>Die Heizrührplatte ist eine Heizplatte mit integriertem Magnetrührgerät. Die Idee zu diesem Projekt kam auf, da die Chemikalien für das Verzinnen von Platinen am besten bei einer Temperatur von 40 °C arbeiten. Damit wir eine möglichst homogene Erwärmung erzielen können, sollte das Chemikaliengemisch während des Erwärmungsvorgangs gerührt werden. Also kamen wir auf die Idee, die Heizplatte mit einem Rührsystem zu kombinieren. Nach einiger Überlegung haben wir uns für ein Magnetrührsystem entschieden, da dies mit den uns vorhandenen Mitteln am einfachsten realisierbar war.</p>
+<p>Zuerst haben wir das Rührsystem realisiert. Als Gegenpole zu den Rührmagneten in der Flüssigkeit sollten die in Massen vorhandenen Festplattenmagnete dienen. Nun war die Frage, wie wir diese in Rotation versetzen konnten. Nach längerem Überlegen erinnerten wir uns an das „Mach Schlott den Frott“-Projekt und daran, dass immer noch Lüfter übrig waren. Die Lösung war gefunden: Wir klebten die Magnete auf die Lüfter.</p>
+<figure class="img-right"><a href="/media/img/HeizRuehrer1-972.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/HeizRuehrer1-480.webp 480w, /media/img/HeizRuehrer1-960.webp 960w, /media/img/HeizRuehrer1-972.webp 972w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/HeizRuehrer1.jpg" width="300" height="200" alt="PC-Lüfter mit aufgeklebtem Magneten als Antrieb für den Rührfisch" loading="lazy" decoding="async"></picture></a><figcaption>Ein Antrieb</figcaption></figure>
+<p>Die geeignetsten Positionen und die beste Anzahl an Lüftern für die Platte waren auch schnell gefunden. Nun ging es darum, den Temperaturübergangswiderstand der Platte (aus Aluminium) zu errechnen, um die erforderliche elektrische Leistung zur Erhitzung dieser in einer adäquaten Zeit herauszufinden. Nach einiger Recherche und Rechnerei sind wir auf eine Leistung von ca. 500 Watt gekommen.</p>
+<p>Da im Labor noch einige 820-Ω-Lastwiderstände vorhanden waren, wurden diese als Wärmequellen genutzt. Eine passende Schaltung war schnell gefunden. Indem man aus 30 Widerständen eine Parallelschaltung von jeweils 2 in Reihe geschalteten Widerständen macht, kommt man auf eine elektrische Leistung von 402 Watt, welche den Ansprüchen genügt.</p>
+<figure class="img-left"><a href="/media/img/HeizRuehrer3-972.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/HeizRuehrer3-480.webp 480w, /media/img/HeizRuehrer3-960.webp 960w, /media/img/HeizRuehrer3-972.webp 972w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/HeizRuehrer3.jpg" width="300" height="200" alt="Innenleben der Heiz-Rührplatte: verkabelte Heizwiderstände im Blechgehäuse" loading="lazy" decoding="async"></picture></a><figcaption>Innenleben der Heiz-Rührplatte</figcaption></figure>
+<p>Der nächste Schritt war nun, die mechanischen Arbeiten an der Platte durchzuführen. Also das Bohren der Löcher für die Widerstände und Lüfter. Im Anschluss daran wurden dann die Widerstände eingeschraubt. Im Moment bin ich dabei, die Widerstände nach dem festgelegten Schaltplan zu verlöten.  </p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/getrankeautomat/"><span>Vorheriges Projekt</span>Getränkeautomat</a><a class="pager-next" href="/projekte/pa-anlage/"><span>Nächstes Projekt</span>PA-Anlage</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

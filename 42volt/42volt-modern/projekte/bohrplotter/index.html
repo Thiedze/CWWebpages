@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bohrplotter · 42Volt</title>
+<meta name="description" content="Wir haben schon viele interessante Projekte gemacht, aber es hat uns schon immer gestört, stupide und eintönige Arbeiten zu verrichten. Bei jeder selbst …">
+<link rel="canonical" href="https://42volt.de/projekte/bohrplotter/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Bohrplotter · 42Volt">
+<meta property="og:description" content="Wir haben schon viele interessante Projekte gemacht, aber es hat uns schon immer gestört, stupide und eintönige Arbeiten zu verrichten. Bei jeder selbst …">
+<meta property="og:url" content="https://42volt.de/projekte/bohrplotter/">
+<meta property="og:image" content="https://42volt.de/media/icon-192.png">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-hardware">Hardware &amp; Mechanik</a></nav>
+  <h1>Bohrplotter</h1>
+  <div class="prose">
+<p>Wir haben schon viele interessante Projekte gemacht, aber es hat uns schon immer gestört, stupide und eintönige Arbeiten zu verrichten. Bei jeder selbst erstellten Platine mussten wir jede Menge Löcher selber bohren. Diese Arbeit wollten wir uns sparen und haben einen Bohrplotter gebaut.</p>
+<p>Dazu haben wir eine Schrittmotoransteuerung auf Basis der L298- und L297-Chips entworfen. Für den XYZ-Tisch haben wir einen Bausatz gewählt. An diesem haben wir die Schrittmotoren adaptiert, eine Bohrspindel angebracht und den Tisch mit Endschaltern und Positionsschaltern versehen.</p>
+<p>Nach umfangreichen Justierungen war das Ergebnis sehr enttäuschend. Die X-Achse fuhr auf Grund des Eigengewichts der Z-Achse und der Bohrspindel einen leichten Bogen. Der instabile Bausatz hat uns entgegen der erwarteten Zeitersparnis viel Zeit gekostet. Erst nachdem wir eine robustere X-Achse neu gebaut hatten und die Konstruktion auf eine massive Platte montierten, konnten wir ausreichende Genauigkeiten erreichen.</p>
+<p>Für die Ansteuerung benutzen wir die alte DOS-Software PCNC. Damit können wir ohne zusätzliche Steuerkarte unsere Schrittmotorkarten ansteuern. Ein ausrangierter Industrie-PC kam uns gerade gelegen, um diese Funktion zu übernehmen. Leider ließ sich das DOS nicht mehr sauber in unsere Netzumgebung einbinden. Daher haben wir auf dem Bohrplotter-PC noch ein Linux-System installiert, welches die Job-Auswahl mit Zugriff auf unseren Server ermöglicht. Nun können unsere selbst erstellten Platinen auch automatisch gebohrt werden.</p>
+<p>Das Projekt hat ein Vielfaches der eingeplanten Zeit benötigt und wir hätten in dieser Zeit viele Platinen von Hand bohren können. Aber eigentlich ist ja der Weg zu neuen Lösungen unser Ziel. Wir haben jedenfalls viel dabei gelernt.</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/3d-drucker/"><span>Vorheriges Projekt</span>3D-Drucker</a><a class="pager-next" href="/projekte/getrankeautomat/"><span>Nächstes Projekt</span>Getränkeautomat</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

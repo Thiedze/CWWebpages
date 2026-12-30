@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🍺 Alfred alias R2Beer2 · 42Volt</title>
+<meta name="description" content="R2Beer2, genannt Alfred, ist unser neues Roboterprojekt: ein fahrender Getränkeservice, der Gäste selbstständig finden, zu ihnen fahren und ihnen ein …">
+<link rel="canonical" href="https://42volt.de/projekte/alfred-r2beer2/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="🍺 Alfred alias R2Beer2 · 42Volt">
+<meta property="og:description" content="R2Beer2, genannt Alfred, ist unser neues Roboterprojekt: ein fahrender Getränkeservice, der Gäste selbstständig finden, zu ihnen fahren und ihnen ein …">
+<meta property="og:url" content="https://42volt.de/projekte/alfred-r2beer2/">
+<meta property="og:image" content="https://42volt.de/media/alfred-r2beer2-chassis.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-hardware">Hardware &amp; Mechanik</a></nav>
+  <h1>🍺 Alfred alias R2Beer2</h1>
+  <div class="prose">
+<p>R2Beer2, genannt Alfred, ist unser neues Roboterprojekt: ein fahrender Getränkeservice, der Gäste selbstständig finden, zu ihnen fahren und ihnen ein Getränk (am liebsten ein kühles Bier) anbieten soll. Der Name ist Programm: R2Beer2 als Verbeugung vor dem wohl bekanntesten Droiden der Filmgeschichte, Alfred wie ein höflicher Butler. So spricht er auch mit seinen Gästen.</p>
+<h2>Das Chassis</h2>
+<p>Das Chassis besteht aus schwarzer Siebdruckplatte, also beschichtetem Birkensperrholz. Das passt zu einem Roboter, der mit Getränken unterwegs ist: Verschüttetes Bier lässt sich einfach abwischen.</p>
+<p>Die Platten sind CNC-gefräst und werden über Zapfen ineinandergesteckt. Die kleinen „Hundeknochen“ an den Ecken der Aussparungen sorgen dafür, dass die eckigen Zapfen trotz runden Fräsers sauber hineinpassen.</p>
+<p>Unter der großen, achteckigen Deckplatte sitzen seitlich luftbereifte Räder mit roten Felgen in eigenen Radkästen. Die Luftreifen schlucken Unebenheiten, damit auf dem Weg zum Gast nichts überschwappt.</p>
+<p><a href="/media/img/alfred-r2beer2-chassis-1600.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/alfred-r2beer2-chassis-480.webp 480w, /media/img/alfred-r2beer2-chassis-960.webp 960w, /media/img/alfred-r2beer2-chassis-1600.webp 1600w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 800px"><img src="/media/alfred-r2beer2-chassis.jpg" width="800" height="600" alt="Rohbau des Getränkeroboters Alfred: schwarzes Chassis aus Siebdruckplatte mit Luftreifen und roter Felge auf einer Werkbank" loading="lazy" decoding="async"></picture></a></p>
+<h2>Die erste Fahrt: Las Vegas</h2>
+<p>Lange stand Alfred nicht still: Noch am selben Tag ist er zum ersten Mal gefahren. Auf „Alfred, Las Vegas!“ startet sein Partymodus. Alfred spielt Musik und tanzt dazu, indem er sich abwechselnd nach links und rechts dreht. Die Musik hört man im Video nicht, der Ton ist entfernt.</p>
+<figure class="clip">
+<video src="/media/alfred-erste-fahrt.mp4" poster="/media/alfred-erste-fahrt.jpg" width="720" height="1280" controls playsinline muted preload="none">
+<track kind="captions" src="/media/alfred-erste-fahrt.vtt" srclang="de" label="Deutsch" default>
+</video>
+<figcaption>Alfred im Las-Vegas-Modus (ohne Ton, mit Untertitel)</figcaption>
+</figure>
+<h2>Ein Blick ins Innere</h2>
+<p>Ohne Deckplatte sieht man, was in Alfred steckt:</p>
+<ul>
+<li><strong>Gehirn:</strong> ein NVIDIA Jetson Orin Nano mit 8 GB im grünen Gehäuse aus dem 3D-Drucker. Die Software ist in Python geschrieben.</li>
+<li><strong>Energie:</strong> ein Lithium-Eisenphosphat-Akku (Accurat Traction T60) mit 25,6 V und 60 Ah, also gut 1,5 kWh. Sein Batteriemanagement funkt per Bluetooth, so kennt Alfred seinen Ladestand.</li>
+<li><strong>Antrieb:</strong> zwei Elektromotoren, je einer pro Rad. Dadurch kann Alfred auch auf der Stelle drehen. Der Jetson schickt die Fahrbefehle per USB an die Motorsteuerung. Die hat einen Watchdog: Kommen keine Befehle mehr an, bleiben die Motoren stehen.</li>
+<li><strong>Augen:</strong> vorne ein gelber Sicherheitslaserscanner von SICK (S300). Er tastet 190 Grad vor Alfred ab. Kommt ihm etwas näher als etwa 60 cm, schaltet er den Motoren direkt in der Hardware den Strom ab. Die Software bremst schon vorher: Ab 1,5 m wird Alfred langsamer, bei 80 cm hält er an.</li>
+<li><strong>Ohren und Stimme:</strong> oben auf dem Deckel ein ReSpeaker XVF3800 mit vier Mikrofonen (der leuchtende Ring im Video) und innen ein USB-Lautsprecher.</li>
+</ul>
+<p>Grüne Eckwinkel, ebenfalls aus dem 3D-Drucker, halten die Seitenwände zusammen.</p>
+<p><a href="/media/img/alfred-r2beer2-innenleben-1200.webp" class="zoom"><picture><source type="image/webp" srcset="/media/img/alfred-r2beer2-innenleben-480.webp 480w, /media/img/alfred-r2beer2-innenleben-960.webp 960w, /media/img/alfred-r2beer2-innenleben-1200.webp 1200w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 480px"><img src="/media/alfred-r2beer2-innenleben.jpg" width="480" height="640" alt="Alfred von oben ohne Deckplatte: Akku, zwei Motoren, Schaltkasten mit Einplatinencomputer und vorne der gelbe Laserscanner" loading="lazy" decoding="async"></picture></a></p>
+<h2>Sprachbefehle</h2>
+<p>Alfred hört aufs Wort, und zwar offline: Die Spracherkennung (Vosk) und seine deutsche Butlerstimme (Piper) laufen direkt auf dem Jetson. Damit Gespräche auf einer Party keine Befehle auslösen, reagiert er nur, wenn vorher sein Name fällt. Auf ein „Alfred“ piept er kurz und fragt: „Sie wünschen?“</p>
+<ul>
+<li><strong>„Beginne deine Arbeit“:</strong> Alfred fährt los und hält Ausschau nach durstigen Gästen.</li>
+<li><strong>„Las Vegas“:</strong> Partymodus mit Musik und Tanz.</li>
+<li><strong>„Benötigst du eine Pause?“:</strong> Alfred nennt seinen Ladestand.</li>
+<li><strong>„Hilfe“:</strong> Alfred zählt seine Befehle auf.</li>
+<li><strong>„Stopp“ oder „Halt“:</strong> Alfred bleibt stehen.</li>
+<li><strong>„Bier bitte“, „Folge mir“ und „Ladestation“</strong> versteht er schon, die passenden Fahrmodi kommen aber erst mit der Kamera.</li>
+</ul>
+<h2>Wie es weitergeht</h2>
+<p>Als Nächstes bekommt Alfred eine Kamera (Luxonis OAK-D Pro W). Mit ihr soll er Menschen erkennen, bis auf etwa 70 cm an sie heranfahren und per Handzeichen fragen, ob sie etwas trinken möchten: Daumen hoch heißt ja. Auf „Folge mir“ soll er seinem Gast in etwa einem Meter Abstand folgen, und auf „Ladestation“ findet er anhand von Markern selbst zurück zur Steckdose. Dazu kommt noch der Aufbau für die Getränke.</p>
+<p>Der Code liegt auf GitHub: <a href="https://github.com/Thiedze/CWR2Beer2" target="_blank" rel="noopener">Thiedze/CWR2Beer2</a>. Über die Fortschritte berichten wir hier.</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><span></span><a class="pager-next" href="/projekte/automatische-getraenke-dosiermaschine/"><span>Nächstes Projekt</span>Automatische Getränke-Dosiermaschine</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>

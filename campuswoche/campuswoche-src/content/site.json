@@ -1,0 +1,81 @@
+{
+  "event_date": "25. bis 30. Juli 2027",
+  "event_start": "2027-07-25T16:00:00+02:00",
+  "event_end": "2027-07-30T21:00:00+02:00",
+  "registration_opens": "ab Ostersonntag, 28. März 2027",
+  "accent": "#65a800",
+  "registration_open": false,
+  "registration_url": "https://eventfrog.de/de/p/campuswoche/anmeldung-7529288689089820077.html",
+  "newsletter_url": "/informationen/benachrichtigung/",
+  "contact_url": "/informationen/kontakt/",
+  "instagram": "https://www.instagram.com/campuswoche.de/",
+  "partners": [
+    [
+      "42Volt",
+      "https://42volt.de/"
+    ],
+    [
+      "42nibbles",
+      "http://www.42nibbles.de/"
+    ],
+    [
+      "et-tutorials",
+      "http://www.et-tutorials.de/"
+    ]
+  ],
+  "logo": "/wp-content/uploads/2024/01/campuswoche_neu.png",
+  "og_image": "/media/flyer/og-2027.jpg",
+  "flyer_pdf": "/media/flyer/Flyer_A6_2027.pdf",
+  "flyer_image": "/media/flyer/flyer-2027.jpg",
+  "banner": "/wp-content/uploads/2023/04/cropped-Banner.jpg",
+  "poster": "/wp-content/uploads/2026/03/Flyer_2026_A6-1.jpg",
+  "current_year": 2026,
+  "pages": {
+    "home": {
+      "title": "Projektwoche am Campus Bocholt",
+      "source": "/"
+    },
+    "teilnahmebedingungen": {
+      "title": "Teilnahmebedingungen",
+      "source": "/informationen/teilnahmebedingungen/"
+    },
+    "anfahrt": {
+      "title": "Anfahrt",
+      "source": "/informationen/anfahrt/"
+    },
+    "impressum": {
+      "title": "Impressum",
+      "source": "/informationen/impressum/"
+    },
+    "faq": {
+      "title": "FAQ",
+      "source": "/faq/"
+    },
+    "videos": {
+      "title": "Videos",
+      "source": "/videos/"
+    },
+    "anmeldung": {
+      "title": "Anmeldung",
+      "source": "/informationen/anmeldung/"
+    },
+    "rueckblicke": {
+      "title": "Rückblicke",
+      "source": "/gallery/"
+    },
+    "sponsoren": {
+      "title": "Sponsoren",
+      "source": "/sponsoren/"
+    },
+    "projekte": {
+      "title": "Projekte",
+      "source": "/projekte-2/"
+    },
+    "datenschutz": {
+      "title": "Datenschutzerklärung",
+      "source": null
+    }
+  },
+  "contact_email": "info@campuswoche.de",
+  "newsletter_form_action": "https://1c969710.sibforms.com/serve/MUIFABWA_91qA98_k7LngXJDOIntRsu6yoT5eK67bPZ6R0liR-XTyrwHgc_0LqmEJsrHYIJchruMhlMTX-nAIjG6S0mB13pjfcHnx_LkKbvHG9FCNLLZ3FmFVtm-Ogd2y-UpRo8IbXbNUp05clBgbwHuamznVZ1r-NJuAGTIobwr-p30eLR6sJCBP2Ao-Yvsy9EGmepWxhIlODs7kg=="
+}

@@ -1,0 +1,480 @@
+{
+ "sponsors": [
+  {
+   "name": "SBRS",
+   "years": [
+    2026
+   ],
+   "logo": "/wp-content/uploads/2026/07/nggallery_import/SBRS-Logo-1-400x90.png",
+   "url": "https://www.sbrs.com/"
+  },
+  {
+   "name": "d.velop",
+   "years": [
+    2026
+   ],
+   "logo": "/wp-content/uploads/2026/07/nggallery_import/dvelop-logo-grey-400x214.png",
+   "url": "https://www.d-velop.de/"
+  },
+  {
+   "name": "9 elements",
+   "years": [
+    2026
+   ],
+   "logo": "/wp-content/uploads/2026/04/nggallery_import/9elements-400x295.png",
+   "url": "https://9elements.com/de/"
+  },
+  {
+   "name": "finanz informatik",
+   "years": [
+    2026
+   ],
+   "logo": "/wp-content/uploads/2026/04/nggallery_import/finanz_informatic-400x120.jpg",
+   "url": "https://www.f-i.de/"
+  },
+  {
+   "name": "logata",
+   "years": [
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2026/04/nggallery_import/Logata_Logo-CMYK-05-scaled-400x331.png",
+   "url": "https://www.logata.com/"
+  },
+  {
+   "name": "Bußkamp & Becker GmbH & Co. KG",
+   "years": [
+    2025
+   ],
+   "logo": "/wp-content/uploads/2025/04/nggallery_import/busskamp-becker-2048x685-300x100.webp",
+   "url": null
+  },
+  {
+   "name": "Volksbank Bocholt",
+   "years": [
+    2025
+   ],
+   "logo": "/wp-content/uploads/2025/04/nggallery_import/125-Jahre-VB-bunt-300x104.png",
+   "url": "https://www.vb-bocholt.de/startseite.html"
+  },
+  {
+   "name": "inlight gmbh",
+   "years": [
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2025/04/nggallery_import/Logo-RZ-CMYK_Breite_250mm-300x140.png",
+   "url": "https://www.inlight-gmbh.de/"
+  },
+  {
+   "name": "Evosec GmbH & Co. KG",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2024/07/nggallery_import/WhatsApp-Image-2024-07-29-at-05.49.26-300x53.jpeg",
+   "url": "https://www.evosec.de/en/das-unternehmen/"
+  },
+  {
+   "name": "Lemken",
+   "years": [
+    2024
+   ],
+   "logo": "/wp-content/uploads/2024/04/nggallery_import/Lemken_Logo_TAC_sRGB-768x109.jpg",
+   "url": null
+  },
+  {
+   "name": "Feldhaus Uhlenbrock",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2024/03/nggallery_import/IMG-20240314-WA0000-300x71.jpg",
+   "url": "https://www.feldhaus-uhlenbrock.de/"
+  },
+  {
+   "name": "Antony Systemhaus",
+   "years": [
+    2024
+   ],
+   "logo": "/wp-content/uploads/2024/03/nggallery_import/ATT00001.png",
+   "url": null
+  },
+  {
+   "name": "brunel",
+   "years": [
+    2023
+   ],
+   "logo": "/wp-content/uploads/2023/04/nggallery_import/BRU_Logo_01_CMYK_gray_white-background-300x249.png",
+   "url": null
+  },
+  {
+   "name": "d.velop classification consulting GmbH",
+   "years": [
+    2023
+   ],
+   "logo": "/wp-content/uploads/2023/04/nggallery_import/Logo-classification-consulting_2-300x68.png",
+   "url": "https://www.d-velop.de/"
+  },
+  {
+   "name": "Flender",
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "logo": "/wp-content/uploads/2022/04/nggallery_import/FL-Logo-sRGB-freigestellt-768x124.png",
+   "url": null
+  },
+  {
+   "name": "Augenklinik Gerl & Kollegen",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2026/04/nggallery_import/Augenklinik-Ahaus_Fachkrankenhaus-Logo-gruen-cmyk-jpeg-1-400x213.jpg",
+   "url": "https://www.augenklinik.de/"
+  },
+  {
+   "name": "Lebbing Jagenberg",
+   "years": [
+    2018,
+    2019,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2026/05/nggallery_import/Jagenberg-Lebbing_Logo-RGB-400x220.png",
+   "url": "https://www.lebbing.com/de/"
+  },
+  {
+   "name": "Novoferm",
+   "years": [
+    2019,
+    2022
+   ],
+   "logo": "/wp-content/uploads/2019/07/novoferm_Logo-300x101.jpg",
+   "url": null
+  },
+  {
+   "name": "dvelop ag",
+   "years": [],
+   "logo": "/wp-content/uploads/2019/04/dvelop-logo-grey-300x160.png",
+   "url": null
+  },
+  {
+   "name": "Softwware Produktiv",
+   "years": [
+    2018,
+    2019,
+    2022
+   ],
+   "logo": "/wp-content/uploads/2019/04/3_SoftwareProduktiv_Logo_4c-300x130.jpg",
+   "url": null
+  },
+  {
+   "name": "NetGo",
+   "years": [
+    2018,
+    2019
+   ],
+   "logo": "/wp-content/uploads/ngg_featured/netgo_gruppe_logo_kachel-300x180.png",
+   "url": null
+  },
+  {
+   "name": "Westfälische Hochschule",
+   "years": [
+    2017,
+    2018,
+    2019
+   ],
+   "logo": "/wp-content/uploads/ngg_featured/Fachbereich-300x86.jpg",
+   "url": null
+  },
+  {
+   "name": "Capgemini",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022,
+    2023
+   ],
+   "logo": "/wp-content/uploads/ngg_featured/Capgemini_Logo_2017_CMYK-300x67.jpg",
+   "url": null
+  },
+  {
+   "name": "Augenärzte",
+   "years": [
+    2018
+   ],
+   "logo": "/wp-content/uploads/ngg_featured/Augenaerzte_Gerl_Kretz_und_Kollegen_Logo-300x270.jpg",
+   "url": null
+  },
+  {
+   "name": "Horstmann",
+   "years": [
+    2017
+   ],
+   "logo": "/wp-content/uploads/2017/03/LOGO_FINAL_KURVE-Horstmann-300x51.png",
+   "url": null
+  },
+  {
+   "name": "Gildhuis",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2017/03/Logo_Gildhuiswolke-278x300.jpg",
+   "url": "https://gildhuis-brot.de/"
+  },
+  {
+   "name": "Stadt Bocholt",
+   "years": [
+    2015,
+    2017,
+    2018,
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2026/04/nggallery_import/bocholt-400x116.jpg",
+   "url": "https://www.bocholt.de/"
+  },
+  {
+   "name": "Portswigger",
+   "years": [
+    2017
+   ],
+   "logo": "/wp-content/uploads/2017/03/portswigger-300x63.png",
+   "url": null
+  },
+  {
+   "name": "Grunewald",
+   "years": [
+    2016
+   ],
+   "logo": "/wp-content/uploads/2016/04/Grunewald-gross-2-150x59.jpg",
+   "url": null
+  },
+  {
+   "name": "Fördergesellschaft Westmünsterland",
+   "years": [
+    2015,
+    2016,
+    2018,
+    2019,
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2016/04/logo2013-300x95.png",
+   "url": "https://www.w-hs.de/hochschule/partner-und-foerderer/bocholtahaus/"
+  },
+  {
+   "name": "Stadtsparkasse Bocholt",
+   "years": [
+    2016
+   ],
+   "logo": "/wp-content/uploads/2016/04/151222_SSK_175Jahre_logo_positv_400px-300x94.png",
+   "url": null
+  },
+  {
+   "name": "Mamas Pizza Place",
+   "years": [
+    2016
+   ],
+   "logo": "/wp-content/uploads/2016/04/LogoMPP1-150x150.jpg",
+   "url": null
+  },
+  {
+   "name": "ABH",
+   "years": [
+    2016,
+    2017
+   ],
+   "logo": "/wp-content/uploads/2016/04/logo_abh_event_gastroservice_bocholt-254x300.png",
+   "url": null
+  },
+  {
+   "name": "Rechtsanwalt Nienhaus",
+   "years": [
+    2016
+   ],
+   "logo": "/wp-content/uploads/2016/04/logo-nienhaus-rechtsanwaelte-300x106.png",
+   "url": null
+  },
+  {
+   "name": "TÜV Rheinland",
+   "years": [
+    2016,
+    2017
+   ],
+   "logo": "/wp-content/uploads/2016/04/TUEVRL-515print_superhigh-300x77.jpg",
+   "url": null
+  },
+  {
+   "name": "Deutsche Glasfaser",
+   "years": [
+    2016,
+    2018,
+    2019
+   ],
+   "logo": "/wp-content/uploads/2016/04/DG004_Logo_DG_RGB_pos-300x105.png",
+   "url": null
+  },
+  {
+   "name": "Gigaset",
+   "years": [
+    2015
+   ],
+   "logo": "/wp-content/uploads/2016/02/gigaset-300x110.png",
+   "url": null
+  },
+  {
+   "name": "LVM",
+   "years": [
+    2015
+   ],
+   "logo": "/wp-content/uploads/2016/02/back_footer-300x147.jpg",
+   "url": null
+  },
+  {
+   "name": "Benning",
+   "years": [
+    2015,
+    2016,
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2016/02/benning-logo-300x69.jpg",
+   "url": "https://www.benning.de/benning-group.html"
+  },
+  {
+   "name": "tis",
+   "years": [
+    2015,
+    2016,
+    2018,
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2026/04/nggallery_import/tis-400x176.jpg",
+   "url": "https://www.tis-gmbh.de/"
+  },
+  {
+   "name": "Spaleck",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022,
+    2023
+   ],
+   "logo": "/wp-content/uploads/2016/02/Gruppe_dt_cmyk_farbig-300x89.jpg",
+   "url": null
+  },
+  {
+   "name": "Steffen und Partner",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2016/02/logo_steffen_und_partner_neu-300x119.png",
+   "url": "https://steffen-partner.de/"
+  },
+  {
+   "name": "d.velop",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "logo": "/wp-content/uploads/2016/06/dve_Wortmarke_anthrazit-300x107.png",
+   "url": "https://www.d-velop.de/"
+  },
+  {
+   "name": "Hoffmann",
+   "years": [
+    2015
+   ],
+   "logo": "/wp-content/uploads/2016/02/hoffmann-300x51.jpg",
+   "url": null
+  },
+  {
+   "name": "Volksbank Bocholt",
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2022,
+    2023,
+    2026
+   ],
+   "logo": "/wp-content/uploads/2016/02/volksbank_bocholt_logo_gross-300x114.jpg",
+   "url": "https://www.vb-bocholt.de/startseite.html"
+  },
+  {
+   "name": "Stadtsparkasse Bocholt",
+   "years": [
+    2015
+   ],
+   "logo": "/wp-content/uploads/2016/02/stadtsparkasse-300x107.jpg",
+   "url": null
+  },
+  {
+   "name": "3DIS",
+   "years": [
+    2015,
+    2016
+   ],
+   "logo": "/wp-content/uploads/2016/02/Logo_3D_Information_Systems_2048_1395-300x205.png",
+   "url": null
+  }
+ ]
+}

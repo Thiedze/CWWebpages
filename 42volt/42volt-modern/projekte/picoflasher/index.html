@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picoflasher · 42Volt</title>
+<meta name="description" content="Internet der Dinge am Beispiel des Picoflashers">
+<link rel="canonical" href="https://42volt.de/projekte/picoflasher/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="42Volt">
+<meta property="og:title" content="Picoflasher · 42Volt">
+<meta property="og:description" content="Internet der Dinge am Beispiel des Picoflashers">
+<meta property="og:url" content="https://42volt.de/projekte/picoflasher/">
+<meta property="og:image" content="https://42volt.de/media/Picoflasher.jpg">
+<link rel="icon" href="/media/icon-32.png" sizes="32x32">
+<link rel="icon" href="/media/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/media/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<script src="/assets/theme.js?v=10"></script>
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="42Volt Startseite"><span class="brand-num">42</span>VOLT</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/#projekte" aria-current="page">Projekte</a></li>
+        <li><a href="/#ueber-uns">Über uns</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell oder dunkel umschalten">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="/#projekte">Projekte</a><span aria-hidden="true">/</span><a href="/#projekte-hardware">Hardware &amp; Mechanik</a></nav>
+  <h1>Picoflasher</h1>
+  <div class="prose">
+<p><strong>Internet der Dinge am Beispiel des Picoflashers</strong></p>
+<p>Die Studenten am Campus Bocholt der Westfälischen Hochschule haben sich mit dem Internet der Dinge (englisch: Internet of Things) auseinandergesetzt und dazu den „Picoflasher“ entwickelt. Dieses Projekt ist unter professionellen Aspekten wie zum Beispiel Wartbarkeit und Kostenoptimierung konstruiert worden. Während der Campuswoche wurde eine kleine Serie der Picoflasher von einer Gruppe Studenten und Schülern produziert.</p>
+<p><a href="/media/img/Picoflasher-1024.webp" class="zoom img-right"><picture><source type="image/webp" srcset="/media/img/Picoflasher-480.webp 480w, /media/img/Picoflasher-960.webp 960w, /media/img/Picoflasher-1024.webp 1024w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 300px"><img src="/media/Picoflasher.jpg" width="300" height="200" alt="Vier Picoflasher-Module mit Kühlkörpern leuchten grün" loading="lazy" decoding="async"></picture></a>Fächerübergreifend konnten die im Studium erworbenen Kenntnisse aus Hardware-Entwurfstechniken, analoger und digitaler Schaltungsentwicklung, Programmiertechniken, Kommunikationstechnik und Konstruktionstechnik angewendet werden.</p>
+<p>Der Picoflasher besteht aus einer leistungsstarken 10-Watt-RGB-LED und einem ESP8266-WLAN-Modul. Für die Ansteuerung der LED wurde eine LED-Treiber-Platine designt.</p>
+<p><a href="/media/img/picoflasher_final-1024.webp" class="zoom img-left"><picture><source type="image/webp" srcset="/media/img/picoflasher_final-480.webp 480w, /media/img/picoflasher_final-960.webp 960w, /media/img/picoflasher_final-1024.webp 1024w" sizes="(max-width: 640px) calc(100vw - 2.5rem), 321px"><img src="/media/picoflasher_final.jpg" width="321" height="321" alt="Handskizze „Internet der Dinge“: Router, Cloud, WLAN und mehrere Picoflasher" loading="lazy" decoding="async"></picture></a>Für das ESP8266-Modul wurde eigene Software programmiert, um die Protokolle Art-Net und MQTT zu implementieren. Art-Net ist ein Protokoll, welches auch in der professionellen Bühnentechnik verwendet wird. MQTT ist ein seit 2013 standardisiertes Protokoll für das Internet der Dinge.</p>
+<p>Mittels eines Bedienelementes (Button / Taster / Schalter), welches auch im Internet der Dinge eingebunden ist, können Befehle an eine virtuelle Steuerung in der Cloud geschickt werden. Von da aus werden die Ansteuerinformationen an die entsprechenden Aktoren, in diesem Fall Picoflasher, versendet.</p>
+
+  </div>
+  <nav class="pager" aria-label="Weitere Projekte"><a class="pager-prev" href="/projekte/pa-anlage/"><span>Vorheriges Projekt</span>PA-Anlage</a><span></span></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-num">42</span>VOLT</p>
+      <p class="muted">Die Anlaufstelle für Projekte am Campus Bocholt.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Kontakt</h2>
+      <address><p>Westfälische Hochschule Campus Bocholt<br />
+Sebastian Thiems<br />
+Münsterstrasse 265<br />
+46397 Bocholt</p></address>
+    </div>
+    <div>
+      <h2 class="footer-title">Links</h2>
+      <ul class="footer-links">
+        <li><a href="/#projekte">Alle Projekte</a></li>
+        <li><a href="https://www.campuswoche.de" rel="noopener" target="_blank">Campuswoche</a></li>
+        <li><a href="https://moodle.w-hs.de/course/view.php?id=1022" rel="noopener" target="_blank">Kursanmeldung Ersties</a></li>
+        <li><a href="/impressum/">Impressum</a></li>
+        <li><a href="/datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>RT 42: <span class="rt42" data-rt42>&nbsp;</span></span>
+  </div>
+</footer>
+</body>
+</html>
